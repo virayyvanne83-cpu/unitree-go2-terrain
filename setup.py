@@ -8,5 +8,5 @@ setup(name='unitree_rl_gym',
       packages=find_packages(),
       author_email='support@unitree.com',
       description='Template RL environments for Unitree Robots',
-      extras_require={'sim2sim': ['pynput==1.7.7']},
+      extras_require={'sim2sim': ['glfw==2.11.0']},
       install_requires=['isaacgym', 'rsl-rl', 'matplotlib', 'numpy>=1.23.5,<1.24', 'tensorboard', 'mujoco==3.2.3', 'pyyaml'])

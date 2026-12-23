@@ -1,4 +1,4 @@
-> 本分支的 Go2 地形课程、环境安装与回放入口见 [GitHub 使用说明](README.github.md)。本机记录见 [README.local.md](README.local.md)。
+> 本地 Go2 扩展统一见 [Go2 使用说明](doc/go2.md)：项目结构、运行环境、平地训练、地形课程和键盘 MuJoCo 回放。下文保留官方通用指南。
 
 <div align="center">
   <h1 align="center">Unitree RL GYM</h1>
@@ -23,7 +23,7 @@
 
 ## 📦 安装配置
 
-安装和配置步骤请参考 [setup.md](/doc/setup_zh.md)
+安装和配置步骤请参考 [setup.md](doc/setup_zh.md)
 
 ## 🔁 流程说明
 
@@ -162,8 +162,3 @@ python deploy/deploy_real/deploy_real.py {net_interface} {config_name}
 3. 声明所有修改内容。
 
 详情请阅读完整 [LICENSE 文件](./LICENSE)。
-
-
-## 本机 Go2 地形课程
-
-本机已配置 48 维普通 MLP、独立 `go2_terrain` 课程和 48 维 MuJoCo 控制器。环境、预览、回放与验证见 [本机说明](README.local.md)。训练须另行明确启动，预览与回放不更新权重。

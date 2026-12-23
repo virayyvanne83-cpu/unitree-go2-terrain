@@ -1,0 +1,293 @@
+{
+  "passed": true,
+  "checks": {
+    "atlas": {
+      "passed": true,
+      "detail": {
+        "shape": [
+          8,
+          8,
+          81,
+          81
+        ],
+        "rough_peak_by_level": [
+          0.0,
+          0.019999999552965164,
+          0.029999999329447746,
+          0.03500000014901161,
+          0.044999998062849045,
+          0.054999999701976776,
+          0.05999999865889549,
+          0.07000000029802322
+        ],
+        "slope_up_max_by_level": [
+          0.0,
+          0.47999998927116394,
+          0.625,
+          0.7749999761581421,
+          0.9199999570846558,
+          1.0699999332427979,
+          1.225000023841858,
+          1.3799999952316284
+        ]
+      },
+      "seconds": 0.032
+    },
+    "mesh": {
+      "passed": true,
+      "detail": {
+        "vertices": 419904,
+        "triangles": 819200,
+        "x_range": [
+          0.0,
+          64.0
+        ],
+        "y_range": [
+          0.0,
+          64.0
+        ],
+        "z_range": [
+          -1.3799999952316284,
+          1.3799999952316284
+        ]
+      },
+      "seconds": 0.173
+    },
+    "config_and_rewards": {
+      "passed": true,
+      "detail": {
+        "active_reward_scales": [
+          "action_rate",
+          "ang_vel_xy",
+          "base_height",
+          "collision",
+          "diagonal_gait",
+          "dof_acc",
+          "dof_pos_limits",
+          "feet_air_time",
+          "feet_clearance",
+          "feet_slip",
+          "feet_stumble",
+          "joint_power",
+          "lin_vel_z",
+          "orientation",
+          "smoothness",
+          "termination",
+          "torques",
+          "tracking_ang_vel",
+          "tracking_lin_vel"
+        ],
+        "reward_scale_count": 19,
+        "only_positive_rewards": false,
+        "terrain_rows": 8,
+        "terrain_families": [
+          "flat",
+          "rough",
+          "slope_up",
+          "slope_down",
+          "stairs_up",
+          "stairs_down",
+          "obstacles",
+          "stepping_stones"
+        ]
+      },
+      "seconds": 0.0
+    },
+    "curriculum": {
+      "passed": true,
+      "detail": {
+        "promotion_streak": 3,
+        "flat_thresholds": [
+          0.7,
+          0.6
+        ],
+        "terrain_thresholds": [
+          0.55,
+          0.45
+        ],
+        "checked_scenarios": "promotion, boundary-success, physical demotion, thresholds, short episodes, max level, bounds, height query"
+      },
+      "seconds": 0.103
+    },
+    "exporter": {
+      "passed": true,
+      "detail": {
+        "exported_cases": [
+          {
+            "level": 0,
+            "family": "flat",
+            "max_abs_height_error_m": 0.0,
+            "robot_mass_kg": 15.018999999999998
+          },
+          {
+            "level": 1,
+            "family": "rough",
+            "max_abs_height_error_m": 5.397229330128539e-10,
+            "robot_mass_kg": 15.018999999999998
+          },
+          {
+            "level": 3,
+            "family": "slope_up",
+            "max_abs_height_error_m": 1.5580438272877473e-08,
+            "robot_mass_kg": 15.018999999999998
+          },
+          {
+            "level": 2,
+            "family": "stairs_up",
+            "max_abs_height_error_m": 1.9209345225590368e-10,
+            "robot_mass_kg": 15.018999999999998
+          },
+          {
+            "level": 2,
+            "family": "obstacles",
+            "max_abs_height_error_m": 1.3517365005100146e-10,
+            "robot_mass_kg": 15.018999999999998
+          },
+          {
+            "level": 2,
+            "family": "stepping_stones",
+            "max_abs_height_error_m": 6.285105769165966e-11,
+            "robot_mass_kg": 15.018999999999998
+          }
+        ],
+        "full_atlas": {
+          "max_abs_height_error_m": 1.508562537111402e-07,
+          "heightfield_dims": [
+            641,
+            641
+          ],
+          "sampled_tiles": 64,
+          "spawn_xy": [
+            4.0,
+            28.0
+          ]
+        }
+      },
+      "seconds": 0.892
+    },
+    "course": {
+      "passed": true,
+      "detail": {
+        "levels": 8,
+        "rays": 3240,
+        "max_height_error_m": 1.7731779811125392e-07
+      },
+      "seconds": 0.346
+    },
+    "course2": {
+      "passed": true,
+      "detail": {
+        "levels": 16,
+        "rays": 6480,
+        "max_height_error_m": 3.077485799529711e-07
+      },
+      "seconds": 0.649
+    },
+    "terrain3": {
+      "passed": true,
+      "detail": {
+        "rows": 16,
+        "stairs_step_height": [
+          0.0,
+          0.035,
+          0.045000000000000005,
+          0.0575,
+          0.0675,
+          0.07999999999999999,
+          0.09,
+          0.1,
+          0.11,
+          0.12,
+          0.13,
+          0.13999999999999999,
+          0.15000000000000002,
+          0.16,
+          0.17,
+          0.18000000000000002
+        ],
+        "active_reward_scales": [
+          "action_rate",
+          "ang_vel_xy",
+          "base_height",
+          "collision",
+          "diagonal_gait",
+          "dof_acc",
+          "dof_pos_limits",
+          "feet_air_time",
+          "feet_clearance",
+          "feet_slip",
+          "feet_stumble",
+          "joint_power",
+          "lin_vel_z",
+          "orientation",
+          "smoothness",
+          "stairs_progress",
+          "termination",
+          "torques",
+          "tracking_ang_vel",
+          "tracking_lin_vel"
+        ],
+        "reward_scale_count": 20,
+        "clearance_reward_stairs_flat": [
+          4.0,
+          2.0
+        ],
+        "pure_turn_promotes": true,
+        "metrics": [
+          "terrain_boundary_rate",
+          "terrain_demotion_rate",
+          "terrain_directed_progress_mean",
+          "terrain_failure_rate",
+          "terrain_flat_fraction",
+          "terrain_level_max",
+          "terrain_level_mean",
+          "terrain_promotion_rate",
+          "terrain_replay_fraction",
+          "terrain_stairs_progress_rate",
+          "terrain_success_rate",
+          "terrain_tracking_ang",
+          "terrain_tracking_lin"
+        ]
+      },
+      "seconds": 0.108
+    },
+    "terrain4": {
+      "passed": true,
+      "detail": {
+        "rows": 24,
+        "curriculum_rows": 16,
+        "stairs_step_height": [
+          0.0,
+          0.18000000000000002,
+          0.26
+        ],
+        "prefix_rows_equal": 16,
+        "commands_named_fraction": 0.7,
+        "active_reward_scales": [
+          "action_rate",
+          "ang_vel_xy",
+          "base_height",
+          "collision",
+          "diagonal_gait",
+          "dof_acc",
+          "dof_pos_limits",
+          "feet_air_time",
+          "feet_clearance",
+          "feet_slip",
+          "feet_stumble",
+          "joint_power",
+          "lin_vel_z",
+          "orientation",
+          "smoothness",
+          "stairs_progress",
+          "termination",
+          "torques",
+          "tracking_ang_vel",
+          "tracking_lin_vel"
+        ]
+      },
+      "seconds": 0.049
+    }
+  },
+  "errors": []
+}

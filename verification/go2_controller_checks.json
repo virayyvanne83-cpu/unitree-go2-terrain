@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "weights_updated": false,
+  "checks": [
+    "press/release command",
+    "space blocks held keys until repress",
+    "speed bounds",
+    "pause toggle",
+    "GLFW direction keys, repeat and focus loss",
+    "48-D observation slices",
+    "COM velocity agrees with native mj_objectVelocity",
+    "23.7/35.55 torque saturation",
+    "50 Hz policy timing",
+    "finite MuJoCo state",
+    "reset clears actions and joints"
+  ]
+}

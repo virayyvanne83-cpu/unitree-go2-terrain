@@ -17,5 +17,20 @@ task_registry.register( "h1_2", H1_2Robot, H1_2RoughCfg(), H1_2RoughCfgPPO())
 task_registry.register( "g1", G1Robot, G1RoughCfg(), G1RoughCfgPPO())
 
 from .go2.go2_terrain_config import GO2TerrainCfg, GO2TerrainCfgPPO
-from .go2.go2_terrain import GO2Terrain
-task_registry.register("go2_terrain", GO2Terrain, GO2TerrainCfg(), GO2TerrainCfgPPO())
+from .go2.go2_terrain import Go2Terrain
+task_registry.register("go2_terrain", Go2Terrain, GO2TerrainCfg(), GO2TerrainCfgPPO())
+from .go2.go2_terrain2_config import GO2Terrain2Cfg, GO2Terrain2CfgPPO
+task_registry.register("go2_terrain2", Go2Terrain, GO2Terrain2Cfg(), GO2Terrain2CfgPPO())
+from .go2.go2_terrain3_config import GO2Terrain3Cfg, GO2Terrain3CfgPPO
+from .go2.go2_terrain3 import Go2Terrain3
+task_registry.register("go2_terrain3", Go2Terrain3, GO2Terrain3Cfg(), GO2Terrain3CfgPPO())
+from .go2.go2_terrain4_config import GO2Terrain4Cfg, GO2Terrain4CfgPPO
+from .go2.go2_terrain4 import Go2Terrain4
+task_registry.register("go2_terrain4", Go2Terrain4, GO2Terrain4Cfg(), GO2Terrain4CfgPPO())
+
+from .go2.go2_flat_v2_config import GO2FlatV2Cfg, GO2FlatV2CfgPPO
+from .go2.go2_flat_v2 import Go2FlatV2
+task_registry.register("go2_flat_v2", Go2FlatV2, GO2FlatV2Cfg(), GO2FlatV2CfgPPO())
+
+from .go2.go2_flat_v2_nodiag_config import GO2FlatV2NoDiagCfg, GO2FlatV2NoDiagCfgPPO
+task_registry.register("go2_flat_v2_nodiag", Go2FlatV2, GO2FlatV2NoDiagCfg(), GO2FlatV2NoDiagCfgPPO())

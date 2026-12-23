@@ -71,18 +71,14 @@ def parse_sim_params(args, cfg):
     return sim_params
 
 def get_load_path(root, load_run=-1, checkpoint=-1):
-    try:
-        runs = os.listdir(root)
-        #TODO sort by date to handle change of month
-        runs.sort()
-        if 'exported' in runs: runs.remove('exported')
-        last_run = os.path.join(root, runs[-1])
-    except:
-        raise ValueError("No runs in this directory: " + root)
-    if load_run==-1:
-        load_run = last_run
-    else:
+    if load_run != -1:
+        # An absolute run can belong to a different task on the first resume.
         load_run = os.path.join(root, load_run)
+    else:
+        runs = sorted(run for run in os.listdir(root) if run != 'exported')
+        if not runs:
+            raise ValueError("No runs in this directory: " + root)
+        load_run = os.path.join(root, runs[-1])
 
     if checkpoint==-1:
         models = [file for file in os.listdir(load_run) if 'model' in file]
@@ -134,6 +130,14 @@ def get_args():
         {"name": "--num_envs", "type": int, "help": "Number of environments to create. Overrides config file if provided."},
         {"name": "--seed", "type": int, "help": "Random seed. Overrides config file if provided."},
         {"name": "--max_iterations", "type": int, "help": "Maximum number of training iterations. Overrides config file if provided."},
+        {"name": "--terrain-level", "type": int, "default": None, "help": "Fixed terrain curriculum level for playback/evaluation."},
+        {"name": "--terrain-family", "type": str, "default": None, "help": "Fixed terrain family for playback/evaluation."},
+        {"name": "--terrain-seed", "type": int, "default": None, "help": "Override terrain atlas seed."},
+        {"name": "--cmd-vx", "type": float, "default": None, "help": "Fixed forward velocity command for playback."},
+        {"name": "--cmd-vy", "type": float, "default": None, "help": "Fixed lateral velocity command for playback."},
+        {"name": "--cmd-yaw", "type": float, "default": None, "help": "Fixed yaw-rate command for playback."},
+        {"name": "--play-duration", "type": float, "default": 10.0, "help": "Terrain playback duration in seconds."},
+        {"name": "--report", "type": str, "default": None, "help": "Write a JSON playback/evaluation report to this path."},
     ]
     # parse arguments
     args = gymutil.parse_arguments(

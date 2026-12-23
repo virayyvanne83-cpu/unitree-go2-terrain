@@ -1,72 +1,80 @@
-"""Bounded terrain atlas/start distribution viewer using standing PD, not a policy."""
+"""Render a top-down preview of the deterministic terrain atlas."""
 import argparse
 import json
-from pathlib import Path
+import os
 import sys
-import isaacgym
-import torch
-from legged_gym.envs import *
-from legged_gym.utils import get_args, task_registry
-from legged_gym.utils.terrain_playback import place_environments, configure_evaluation
+
+import numpy as np
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+
+from legged_gym.terrain_curriculum import TERRAIN_TASKS, TerrainAtlas
+
+
+def parse_args():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--task", choices=TERRAIN_TASKS, default="go2_terrain")
+    parser.add_argument("--output")
+    parser.add_argument("--summary", default=None)
+    parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--terrain-seed", type=int, default=None)
+    parser.add_argument("--num-rows", type=int, default=None)
+    parser.add_argument("--families", nargs="+", default=None)
+    return parser.parse_args()
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--mode', choices=['atlas', 'start'], default='atlas')
-    parser.add_argument('--num-envs', type=int)
-    parser.add_argument('--mesh-type', choices=['trimesh', 'heightfield'], default='trimesh')
-    parser.add_argument('--duration', type=float, default=10.)
-    parser.add_argument('--report')
-    parser.add_argument('--screenshot', help='Save the native viewer image; requires graphics mode')
-    options, rest = parser.parse_known_args()
-    sys.argv = [sys.argv[0]] + rest
-    args = get_args()
-    args.task = 'go2_terrain'
-    args.num_envs = options.num_envs or args.num_envs or (200 if options.mode == 'atlas' else 4096)
-    cfg, _ = task_registry.get_cfgs(args.task)
-    configure_evaluation(cfg)
-    cfg.terrain.mesh_type = options.mesh_type
-    env, _ = task_registry.make_env(args.task, args=args, env_cfg=cfg)
-    try:
-        ids = torch.arange(env.num_envs, device=env.device)
-        if options.mode == 'atlas':
-            env.terrain_types[:] = (ids // cfg.terrain.num_rows) % cfg.terrain.num_cols
-        place_environments(env, -1 if options.mode == 'atlas' else 0)
-        env.fixed_command = torch.zeros(3, device=env.device)
-        env.capture_evaluation = True
-        env.reset_idx(ids)
-        initial_levels = torch.bincount(env.terrain_levels, minlength=10).tolist()
-        env.compute_observations()
-        center = env.env_origins[0].cpu().numpy()
-        if env.viewer:
-            env.set_camera(center + [-8., -10., 7.], center)
-        min_relative_z = float('inf')
-        steps = max(1, round(options.duration / env.dt))
-        for _ in range(steps):
-            obs, _, rew, _, _ = env.step(torch.zeros(env.num_envs, 12, device=env.device))
-            assert obs.shape == (env.num_envs, 48)
-            assert torch.isfinite(obs).all() and torch.isfinite(rew).all() and torch.isfinite(env.root_states).all()
-            assert torch.isfinite(env.evaluation_state).all()
-            min_relative_z = min(min_relative_z, float(env.evaluation_state[:, 3].min()))
-        assert min_relative_z > -0.5, 'Robot fell below the sampled terrain: {}'.format(min_relative_z)
-        report = dict(mode=options.mode, mesh_type=options.mesh_type, num_envs=env.num_envs,
-            initial_level_counts=initial_levels, observation_shape=list(obs.shape), steps=steps,
-            gpu_tensor_device=str(obs.device), min_relative_base_height=min_relative_z,
-            weights_updated=False, note='Standing PD preview; not locomotion performance.')
-        if options.screenshot:
-            if env.viewer is None:
-                raise ValueError('--screenshot requires graphics mode')
-            dest = Path(options.screenshot).resolve(); dest.parent.mkdir(parents=True, exist_ok=True)
-            env.gym.write_viewer_image_to_file(env.viewer, str(dest))
-        if options.report:
-            dest = Path(options.report); dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_text(json.dumps(report, indent=2))
-        print(json.dumps(report, indent=2))
-    finally:
-        if env.viewer:
-            env.gym.destroy_viewer(env.viewer)
-        env.gym.destroy_sim(env.sim)
+    args = parse_args()
+    args.output = args.output or os.path.join(ROOT, "logs", args.task, "terrain_preview.png")
+    geometry = TERRAIN_TASKS[args.task]()
+    if args.num_rows is not None:
+        geometry.num_rows = args.num_rows
+    if args.families:
+        geometry.families = list(args.families)
+    seed = args.seed if args.terrain_seed is None else args.terrain_seed
+    atlas = TerrainAtlas(geometry=geometry, seed=seed)
+    os.makedirs(os.path.dirname(os.path.abspath(args.output)), exist_ok=True)
+    summary = atlas.summary()
+    summary_path = args.summary or os.path.splitext(args.output)[0] + ".json"
+    with open(summary_path, "w") as f:
+        json.dump(summary, f, indent=2)
+
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from matplotlib.colors import Normalize
+    from matplotlib.cm import ScalarMappable
+
+    all_heights = atlas.heights
+    vmax = float(np.abs(all_heights).max())
+    vmax = max(vmax, 0.05)
+    norm = Normalize(vmin=-vmax, vmax=vmax)
+    fig, axes = plt.subplots(atlas.num_rows, atlas.num_cols,
+                             figsize=(2.1 * atlas.num_cols, 1.9 * atlas.num_rows),
+                             squeeze=False)
+    extent = [-atlas.tile_length / 2, atlas.tile_length / 2,
+              -atlas.tile_width / 2, atlas.tile_width / 2]
+    for row in range(atlas.num_rows):
+        level = row / (atlas.num_rows - 1) if atlas.num_rows > 1 else 0.0
+        for col, family in enumerate(atlas.families):
+            ax = axes[row][col]
+            ax.imshow(atlas.heights[row, col].T, origin="lower", cmap="RdYlBu_r",
+                      norm=norm, extent=extent)
+            ax.set_xticks([])
+            ax.set_yticks([])
+            ax.set_title(f"L{row} d={level:.2f} {family}", fontsize=8)
+    fig.suptitle(f"Go2 terrain atlas (seed={seed}, tile={atlas.tile_length:g}m)", fontsize=12)
+    fig.tight_layout(rect=[0, 0, 0.92, 0.97])
+    sm = ScalarMappable(norm=norm, cmap="RdYlBu_r")
+    sm.set_array([])
+    fig.colorbar(sm, ax=axes.ravel().tolist(), label="height (m)", fraction=0.025, pad=0.02)
+    fig.savefig(args.output, dpi=150)
+    plt.close(fig)
+    print(f"Saved terrain preview: {args.output}")
+    print(f"Saved terrain summary: {summary_path}")
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

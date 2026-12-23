@@ -1,0 +1,30 @@
+<mujoco model="Go2 practice course">
+  <include file="go2.xml"/>
+  <visual>
+    <headlight diffuse=".55 .55 .55" ambient=".38 .38 .38" specular="0 0 0"/>
+    <rgba haze=".76 .83 .88 1"/>
+    <global azimuth="0" elevation="-32"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".42 .61 .77" rgb2=".85 .9 .94" width="256" height="1536"/>
+    <texture name="grid" type="2d" builtin="checker" rgb1=".31 .38 .44" rgb2=".34 .41 .47"
+             mark="edge" markrgb=".49 .56 .61" width="256" height="256"/>
+    <material name="ground" texture="grid" texuniform="true" texrepeat="1 1"/>
+    <!-- 10 cm spacing matches TerrainAtlas. deploy_go2 fills these at runtime. -->
+    <hfield name="slope" nrow="15" ncol="29" size="1.4 .7 .80 .01"/>
+    <hfield name="stairs" nrow="15" ncol="29" size="1.4 .7 .95 .01"/>
+    <hfield name="stepping_stones" nrow="15" ncol="29" size="1.4 .7 .40 .01"/>
+    <hfield name="rough" nrow="15" ncol="29" size="1.4 .7 .40 .01"/>
+    <hfield name="obstacles" nrow="15" ncol="29" size="1.4 .7 .40 .01"/>
+  </asset>
+  <worldbody>
+    <light pos="1 -2 5" dir="-.35 .45 -1" directional="true" diffuse=".55 .54 .5"/>
+    <geom name="floor" type="plane" size="0 0 .05" material="ground"/>
+    <!-- Flat samples sit just below the floor so there is only one contact surface. -->
+    <geom name="slope" type="hfield" hfield="slope" pos="2.4 1.8 -.005" rgba=".19 .61 .59 1"/>
+    <geom name="stairs" type="hfield" hfield="stairs" pos="2.4 0 -.005" rgba=".84 .55 .26 1"/>
+    <geom name="stepping_stones" type="hfield" hfield="stepping_stones" pos="2.4 -1.8 -.005" rgba=".49 .64 .78 1"/>
+    <geom name="rough" type="hfield" hfield="rough" pos="6 1.8 -.005" rgba=".55 .70 .36 1"/>
+    <geom name="obstacles" type="hfield" hfield="obstacles" pos="6 0 -.005" rgba=".89 .38 .23 1"/>
+  </worldbody>
+</mujoco>

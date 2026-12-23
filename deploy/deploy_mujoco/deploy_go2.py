@@ -1,4 +1,4 @@
-"""Go2 flat-ground MuJoCo sim2sim: hold WASD/arrows to move, E/Q to turn, release to stop.
+"""Go2 MuJoCo sim2sim: hold WASD/arrows to move, E/Q to turn, release to stop.
 
 Keyboard: [/] speed, Space stop, P pause, R reset, Esc exit.
 Headless example: --headless --cmd 0.4 0 0 --duration 5 --fast
@@ -12,9 +12,9 @@ from contextlib import nullcontext
 import json
 import math
 from pathlib import Path
-import threading
 import time
 
+import glfw
 import mujoco
 import numpy as np
 import torch
@@ -51,61 +51,131 @@ def rpy(matrix):
 
 
 class KeyboardState:
-    """Thread-safe press/release state; discrete commands ignore key autorepeat."""
+    """Window-local controls. GLFW repeat events must not re-trigger toggles."""
+    codes = {getattr(glfw, "KEY_" + c): c.lower() for c in
+             ("W", "A", "S", "D", "Q", "E", "P", "R", "UP", "LEFT", "DOWN", "RIGHT", "SPACE")}
+    codes.update({glfw.KEY_ESCAPE: "esc", glfw.KEY_LEFT_BRACKET: "[",
+                  glfw.KEY_RIGHT_BRACKET: "]", glfw.KEY_COMMA: ",", glfw.KEY_PERIOD: "."})
+
     def __init__(self):
-        self._lock = threading.Lock()
         self.held = set()
         self.blocked = set()
         self.events = []
-        self.listener = None
 
-    @staticmethod
-    def code(key):
-        char = getattr(key, "char", None)
-        return char.lower() if char else getattr(key, "name", None)
-
-    def press(self, code):
+    def on_key(self, window, key, scancode, action, mods):
+        code = self.codes.get(key)
         if code is None:
             return
-        with self._lock:
-            if code in self.held:
-                return
-            self.held.add(code)
-            if code in ("esc", "space", "p", "r", "[", "]"):
-                self.events.append(code)
+        if action == glfw.PRESS:
+            self.press(code)
+        elif action == glfw.RELEASE:
+            self.release(code)
+
+    def on_focus(self, window, focused):
+        if not focused:
+            self.held.clear()
+            self.blocked.clear()
+            self.events.clear()
+
+    def press(self, code):
+        if code in self.held:
+            return
+        self.held.add(code)
+        if code in ("esc", "space", "p", "r", "[", "]", ",", "."):
+            self.events.append(code)
 
     def release(self, code):
-        with self._lock:
-            self.held.discard(code)
-            self.blocked.discard(code)
+        self.held.discard(code)
+        self.blocked.discard(code)
 
     def snapshot(self):
-        with self._lock:
-            keys, events = self.held - self.blocked, self.events[:]
-            self.events.clear()
-            if "space" in keys or "space" in events:
-                # Forget held directions too: Space actually stops until a new press.
-                self.blocked.update(self.held & {"w", "s", "a", "d", "e", "q", "up", "down", "left", "right"})
-                keys = set()
-            return keys, events
+        keys, events = self.held - self.blocked, self.events
+        self.events = []
+        if "space" in keys or "space" in events:
+            # Forget held directions too: Space actually stops until a new press.
+            self.blocked.update(self.held & {"w", "s", "a", "d", "e", "q", "up", "down", "left", "right"})
+            keys = set()
+        return keys, events
 
-    def start(self):
+
+class Go2Window:
+    """Render through MuJoCo with a single GLFW input handler for keyboard driving."""
+    def __init__(self, sim, keyboard):
+        self.sim = sim
+        self.keyboard = keyboard
+        self.window = self.context = None
+        self.pan = np.zeros(3)
+
+    def __enter__(self):
+        if not glfw.init():
+            raise RuntimeError("GLFW needs a desktop session. Use --headless with --cmd for batch runs.")
         try:
-            from pynput import keyboard
-            self.listener = keyboard.Listener(
-                on_press=lambda key: self.press(self.code(key)),
-                on_release=lambda key: self.release(self.code(key)))
-            self.listener.start()
-            self.listener.wait()
-        except Exception as exc:
-            self.stop()
-            raise RuntimeError("Keyboard unavailable; install .[sim2sim] and use a desktop, or pass --cmd VX VY YAW") from exc
+            self.window = glfw.create_window(1200, 760, "Go2 | MuJoCo", None, None)
+            if not self.window:
+                raise RuntimeError("Cannot create the Go2 OpenGL window")
+            glfw.make_context_current(self.window)
+            glfw.swap_interval(0)
+            self.cam = mujoco.MjvCamera()
+            self.opt = mujoco.MjvOption()
+            self.scene = mujoco.MjvScene(self.sim.model, maxgeom=2000)
+            self.context = mujoco.MjrContext(self.sim.model, mujoco.mjtFontScale.mjFONTSCALE_100)
+            self.cursor = glfw.get_cursor_pos(self.window)
+            glfw.set_key_callback(self.window, self.keyboard.on_key)
+            glfw.set_window_focus_callback(self.window, self.keyboard.on_focus)
+            glfw.set_cursor_pos_callback(self.window, self.on_drag)
+            glfw.set_scroll_callback(self.window, self.on_scroll)
+            return self
+        except BaseException:
+            self.close()
+            raise
 
-    def stop(self):
-        if self.listener is not None:
-            self.listener.stop()
-            self.listener.join(timeout=1)
-            self.listener = None
+    def close(self):
+        if self.context is not None:
+            self.context.free()
+        if self.window:
+            glfw.destroy_window(self.window)
+        glfw.terminate()
+
+    def __exit__(self, *args):
+        self.close()
+
+    def is_running(self):
+        glfw.poll_events()
+        return not glfw.window_should_close(self.window)
+
+    def on_drag(self, window, x, y):
+        last_x, last_y = self.cursor
+        self.cursor = (x, y)
+        shift = glfw.get_key(window, glfw.KEY_LEFT_SHIFT) or glfw.get_key(window, glfw.KEY_RIGHT_SHIFT)
+        mouse = mujoco.mjtMouse
+        if glfw.get_mouse_button(window, glfw.MOUSE_BUTTON_LEFT):
+            action = mouse.mjMOUSE_ROTATE_H if shift else mouse.mjMOUSE_ROTATE_V
+        elif glfw.get_mouse_button(window, glfw.MOUSE_BUTTON_RIGHT):
+            action = mouse.mjMOUSE_MOVE_H if shift else mouse.mjMOUSE_MOVE_V
+        elif glfw.get_mouse_button(window, glfw.MOUSE_BUTTON_MIDDLE):
+            action = mouse.mjMOUSE_ZOOM
+        else:
+            return
+        height = max(glfw.get_window_size(window)[1], 1)
+        before = self.cam.lookat.copy()
+        mujoco.mjv_moveCamera(self.sim.model, action, (x-last_x)/height, (y-last_y)/height, self.scene, self.cam)
+        self.pan += self.cam.lookat - before
+
+    def on_scroll(self, window, dx, dy):
+        mujoco.mjv_moveCamera(self.sim.model, mujoco.mjtMouse.mjMOUSE_ZOOM, 0, .05*dy, self.scene, self.cam)
+
+    def sync(self):
+        width, height = glfw.get_framebuffer_size(self.window)
+        if not width or not height:
+            return
+        self.cam.lookat[:] = self.sim.data.qpos[:3] + self.pan
+        mujoco.mjv_updateScene(self.sim.model, self.sim.data, self.opt, None, self.cam,
+                               mujoco.mjtCatBit.mjCAT_ALL, self.scene)
+        mujoco.mjr_render(mujoco.MjrRect(0, 0, width, height), self.scene, self.context)
+        glfw.swap_buffers(self.window)
+
+    def update_hfield(self, field_id):
+        mujoco.mjr_uploadHField(self.sim.model, self.context, field_id)
 
 
 class MotionCommands:
@@ -206,7 +276,11 @@ class Go2Simulation:
 
     def reset(self):
         mujoco.mj_resetData(self.model, self.data)
-        self.data.qpos[:3] = [0, 0, self.cfg["init_height"]]
+        # Optional spawn_xy lets a full-atlas scene start on any tile's fixed
+        # spawn pad. It defaults to the origin used by single-tile scenes.
+        spawn_xy = self.cfg.get("spawn_xy", [0.0, 0.0])
+        self.data.qpos[:3] = [float(spawn_xy[0]), float(spawn_xy[1]),
+                              self.cfg["init_height"]]
         self.data.qpos[3:7] = [1, 0, 0, 0]
         self.data.qpos[self.qidx] = self.default_angles
         mujoco.mj_forward(self.model, self.data)
@@ -263,7 +337,17 @@ class Go2Simulation:
 
 def parse_args(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
+    scene = parser.add_mutually_exclusive_group()
+    scene.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
+    scene.add_argument("--course", action="store_const", const="go2_terrain",
+                       help="Use the compact practice course and newest exported go2_terrain policy")
+    scene.add_argument("--course2", dest="course", action="store_const", const="go2_terrain2",
+                       help="Use the L0-L15 course and the newest selected (else latest exported) terrain2 policy")
+    scene.add_argument("--course3", dest="course", action="store_const", const="go2_terrain3",
+                       help="Use the L0-L15 course and the newest selected (else latest exported) terrain3 policy")
+    scene.add_argument("--course4", dest="course", action="store_const", const="go2_terrain4",
+                       help="Use the L0-L23 course and the newest selected (else latest exported) terrain4 policy")
+    parser.add_argument("--level", type=int, help="Initial level for --course (0-7), --course2/--course3 (0-15) or --course4 (0-23)")
     parser.add_argument("--policy", type=Path, help="Override go2.yaml's policy_path")
     parser.add_argument("--cmd", nargs=3, type=float, metavar=("VX", "VY", "YAW"), help="Fixed command; disables keyboard")
     parser.add_argument("--headless", action="store_true")
@@ -271,6 +355,8 @@ def parse_args(argv=None):
     parser.add_argument("--fast", action="store_true", help="Run fixed-command simulation without wall-clock pacing")
     parser.add_argument("--report", type=Path, help="Write run summary JSON")
     args = parser.parse_args(argv)
+    if args.level is not None and not args.course:
+        parser.error("--level requires --course, --course2, --course3 or --course4")
     if (args.headless or args.fast) and args.cmd is None:
         parser.error('--headless/--fast requires --cmd VX VY YAW')
     return args
@@ -278,6 +364,31 @@ def parse_args(argv=None):
 
 def run(args):
     cfg = yaml.safe_load(args.config.read_text())
+    if args.course:
+        from deploy.deploy_mujoco.export_go2_terrain import set_course_level
+        from legged_gym.terrain_curriculum import TERRAIN_TASKS, TerrainAtlas
+        atlas = TerrainAtlas(geometry=TERRAIN_TASKS[args.course])
+        level = atlas.num_rows // 2 if args.level is None else args.level
+        require(0 <= level < atlas.num_rows, f"{args.course} supports levels 0-{atlas.num_rows-1}")
+        cfg.update(xml_path=ROOT / "resources/robots/go2/mujoco/course.xml",
+                   terrain=True, simulation_duration=3600.0)
+        if args.policy is None:
+            exports = (ROOT / "logs" / args.course).glob("*/exported/model_*/policy_1.pt")
+            selected = None
+            if args.course in ("go2_terrain2", "go2_terrain3", "go2_terrain4"):
+                candidates = [path for path in
+                              (ROOT / "logs" / args.course).glob("*/exported/selected.pt")
+                              if path.is_file()]
+                selected = max(candidates, key=lambda path: path.stat().st_mtime_ns,
+                               default=None)
+            if selected is not None:
+                cfg["policy_path"] = selected
+            else:
+                latest = max(exports, key=lambda path: path.stat().st_mtime_ns, default=None)
+                if latest is None:
+                    raise FileNotFoundError(
+                        f"No exported {args.course} policy found. Pass --policy /path/to/policy_1.pt")
+                cfg["policy_path"] = latest
     duration = args.duration if args.duration is not None else cfg["simulation_duration"]
     require(math.isfinite(duration) and duration > 0, "Duration must be finite and positive")
     policy_path = resolve(args.policy or cfg["policy_path"])
@@ -286,10 +397,17 @@ def run(args):
             f"Policy not found: {policy_path}. First run export_go2_policy.py --checkpoint /path/to/model_N.pt")
     torch.set_num_threads(1)
     sim = Go2Simulation(cfg, policy_path)
+    if args.course:
+        set_course_level(sim.model, atlas, level)
+        sim.reset()
+        print(f"[sim2sim] 地形等级 L{level}，逗号降级，句号升级，切换后回到起点", flush=True)
     motion = MotionCommands(cfg)
     command = motion.clamp(args.cmd if args.cmd is not None else [0, 0, 0])
     keyboard = KeyboardState() if args.cmd is None else None
     settings = sim.physical_settings()
+    if args.course:
+        settings["course_level"] = level
+        settings["task"] = args.course
     print("[sim2sim] policy:", policy_path, flush=True)
     print("[sim2sim] physics:", json.dumps(settings), flush=True)
     target_steps = int(math.ceil(duration / sim.dt))
@@ -300,17 +418,20 @@ def run(args):
     min_height, max_torque_ratio = float(sim.data.qpos[2]), 0.0
     previous, reason = None, "duration"
     context = nullcontext(None)
-    if not args.headless:
+    if keyboard is not None:
+        context = Go2Window(sim, keyboard)
+    elif not args.headless:
         from mujoco import viewer as mj_viewer
         context = mj_viewer.launch_passive(sim.model, sim.data)
     try:
         with context as viewer:
             if viewer is not None:
-                with viewer.lock():
-                    viewer.cam.distance, viewer.cam.azimuth, viewer.cam.elevation = (
-                        (5.0, 135, -30) if cfg.get('terrain') else (2.5, 135, -20))
+                with nullcontext() if keyboard is not None else viewer.lock():
+                    camera = (5.0, 135, -30) if cfg.get('terrain') else (2.5, 135, -20)
+                    if args.course:
+                        camera = (4.5, 0, -32)
+                    viewer.cam.distance, viewer.cam.azimuth, viewer.cam.elevation = camera
             if keyboard is not None:
-                keyboard.start()
                 print("[sim2sim] 键盘已就绪: WASD/方向键移动, E左转/Q右转, [/]调速, 空格停, P暂停, R重置, Esc退出", flush=True)
             while count < target_steps:
                 start = time.monotonic()
@@ -327,6 +448,15 @@ def run(args):
                         event_counts[name] += events.count(event)
                     if "r" in events:
                         sim.reset()
+                    if args.course and ("," in events or "." in events):
+                        new_level = min(atlas.num_rows - 1, max(0, level + events.count(".") - events.count(",")))
+                        if new_level != level:
+                            set_course_level(sim.model, atlas, new_level)
+                            sim.reset()
+                            for field_id in range(sim.model.nhfield):
+                                viewer.update_hfield(field_id)
+                            level = settings["course_level"] = new_level
+                            print(f"[sim2sim] 地形等级 L{level}", flush=True)
                     if "esc" in events:
                         reason = "keyboard_exit"
                         break
@@ -349,8 +479,9 @@ def run(args):
                         stats += [velocity[0], velocity[1], sim.data.qvel[5], sim.data.qpos[2], tilt]
                         samples += 1
                 if viewer is not None and (motion.paused or count % sim.decimation == 0):
-                    with viewer.lock():
-                        viewer.cam.lookat[:] = sim.data.qpos[:3]
+                    if keyboard is None:
+                        with viewer.lock():
+                            viewer.cam.lookat[:] = sim.data.qpos[:3]
                     viewer.sync()
                 if motion.paused:
                     time.sleep(0.02)
@@ -358,9 +489,6 @@ def run(args):
                     time.sleep(max(0, sim.dt - (time.monotonic() - start)))
     except KeyboardInterrupt:
         reason = "interrupt"
-    finally:
-        if keyboard is not None:
-            keyboard.stop()
     result = dict(status="completed", reason=reason, policy=str(policy_path), physics=settings,
                   physics_steps=count, policy_steps=sim.policy_calls, simulation_seconds=count * sim.dt,
                   finite_state=True, min_height=min_height, max_torque_ratio=max_torque_ratio,

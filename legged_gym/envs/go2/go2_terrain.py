@@ -1,266 +1,311 @@
-"""Go2 terrain loading and reset-based difficulty curriculum.
+"""Blind 48D Go2 terrain curriculum task.
 
-The layout/origin scheme follows upstream legged_gym, with a flat qualification
-gate and bounded episodes added here. Plane Go2 continues to use LeggedRobot
-directly, including its original observations.
+Extends Go2FlatV2 with a deterministic trimesh terrain atlas, local
+ground-height queries, terrain-aware rewards, and a per-environment
+difficulty curriculum. The observation/action interface is unchanged from
+flat v2 so exported policies deploy with the existing MuJoCo controller.
 """
+import numpy as np
 import torch
-from isaacgym import gymapi
-from isaacgym.torch_utils import quat_rotate_inverse
+from isaacgym import gymapi, gymtorch
+from isaacgym.torch_utils import torch_rand_float
 
-from legged_gym.envs.base.legged_robot import LeggedRobot
-from legged_gym.utils.terrain import Terrain
+from legged_gym.envs.go2.go2_flat_v2 import Go2FlatV2
+from legged_gym.utils.terrain_curriculum import TerrainAtlas
 
 
-class Go2Terrain(LeggedRobot):
-    def _init_buffers(self):
-        super()._init_buffers()
-        self.last_last_actions = torch.zeros_like(self.actions)
-        self.rigid_body_states = self.gym.acquire_rigid_body_state_tensor(self.sim)
-        from isaacgym import gymtorch
-        self.rigid_body_states = gymtorch.wrap_tensor(self.rigid_body_states).view(self.num_envs, -1, 13)
-        self.flat_success_streak = torch.zeros(self.num_envs, device=self.device, dtype=torch.long)
-        # elapsed seconds, xy tracking, yaw tracking, commanded distance, forward progress
-        self.curriculum_stats = torch.zeros(self.num_envs, 5, device=self.device)
-        self.curriculum_failure = torch.zeros(self.num_envs, dtype=torch.bool, device=self.device)
-        self.terrain_boundary = torch.zeros_like(self.curriculum_failure)
-        offsets = torch.tensor([-0.2, 0.0, 0.2], device=self.device)
-        xx, yy = torch.meshgrid(offsets, offsets, indexing='ij')
-        self.ground_offsets = torch.stack((xx.flatten(), yy.flatten()), dim=-1)
-        self.local_ground_height = torch.zeros(self.num_envs, device=self.device)
-        self.last_curriculum_update = dict(promoted=0.0, demoted=0.0)
-        # Local inference/reporting hooks; the supplied curriculum remains below.
-        self.freeze_curriculum = False
-        self.fixed_command = None
-        self.capture_evaluation = False
-        self.reward_terms = {}
-
-    def _post_physics_step_callback(self):
-        # Evaluate the command that produced this transition, before command resampling.
-        cmd = self.commands[:, :2]
-        speed = torch.norm(cmd, dim=1)
-        progress = torch.sum(self.base_lin_vel[:, :2] * cmd, dim=1) / speed.clamp(min=1e-6)
-        self.curriculum_stats[:, 0] += self.dt
-        self.curriculum_stats[:, 1] += self._reward_tracking_lin_vel() * self.dt
-        self.curriculum_stats[:, 2] += self._reward_tracking_ang_vel() * self.dt
-        self.curriculum_stats[:, 3] += speed * self.dt
-        self.curriculum_stats[:, 4] += progress.clamp(min=0) * self.dt
-        self.gym.refresh_rigid_body_state_tensor(self.sim)
-        points = self.root_states[:, None, :2] + self.ground_offsets[None]
-        self.local_ground_height[:] = self._sample_ground_height(points).mean(dim=1)
-        if self.capture_evaluation:
-            self.evaluation_state = torch.stack((self.base_lin_vel[:, 0], self.base_lin_vel[:, 1],
-                self.base_ang_vel[:, 2], self.relative_base_height(),
-                torch.acos((-self.projected_gravity[:, 2]).clamp(-1., 1.))), dim=1).clone()
-            self.evaluation_command = self.commands[:, :3].clone()
-        super()._post_physics_step_callback()
-
-    def _sample_ground_height(self, points):
-        """Bilinear height lookup for rewards only; not an actor/critic input."""
-        pixels = (points + self.cfg.terrain.border_size) / self.cfg.terrain.horizontal_scale
-        x = pixels[..., 0].clamp(0, self.height_samples.shape[0] - 1.001)
-        y = pixels[..., 1].clamp(0, self.height_samples.shape[1] - 1.001)
-        ix, iy = x.long(), y.long()
-        fx, fy = x - ix, y - iy
-        h = ((1-fx) * (1-fy) * self.height_samples[ix, iy] +
-             fx * (1-fy) * self.height_samples[ix+1, iy] +
-             (1-fx) * fy * self.height_samples[ix, iy+1] +
-             fx * fy * self.height_samples[ix+1, iy+1])
-        return h * self.cfg.terrain.vertical_scale
-
-    def check_termination(self):
-        super().check_termination()
-        self.curriculum_failure[:] = (
-            torch.any(torch.norm(self.contact_forces[:, self.termination_contact_indices], dim=-1) > 1, dim=1) |
-            (self.rpy[:, 0].abs() > .8) | (self.rpy[:, 1].abs() > 1.0))
-        displacement = (self.root_states[:, :2] - self.env_origins[:, :2]).abs()
-        half_size = torch.tensor([self.cfg.terrain.terrain_length, self.cfg.terrain.terrain_width],
-                                 device=self.device) / 2 - self.cfg.terrain.boundary_margin
-        self.terrain_boundary[:] = torch.any(displacement >= half_size, dim=1)
-        # Crossing the tile boundary ends an episode before touching a different level.
-        # It is a truncation (PPO bootstraps), unless the robot also physically failed.
-        self.time_out_buf |= self.terrain_boundary & ~self.curriculum_failure
-        self.time_out_buf &= ~self.curriculum_failure
-        self.reset_buf |= self.terrain_boundary
-        if self.capture_evaluation:
-            self.evaluation_failure = self.curriculum_failure.clone()
-            self.evaluation_boundary = (self.terrain_boundary & ~self.curriculum_failure).clone()
-            self.evaluation_timeout = (self.time_out_buf & ~self.terrain_boundary).clone()
-
-    def post_physics_step(self):
-        previous_actions = self.last_actions.clone()
-        super().post_physics_step()
-        self.last_last_actions[:] = previous_actions
-        self.last_last_actions[self.reset_buf.bool()] = 0
-
+class Go2Terrain(Go2FlatV2):
     def create_sim(self):
         self.up_axis_idx = 2
-        self.sim = self.gym.create_sim(
-            self.sim_device_id, self.graphics_device_id, self.physics_engine, self.sim_params)
-        mesh_type = self.cfg.terrain.mesh_type
-        if mesh_type not in ('heightfield', 'trimesh'):
-            raise ValueError('go2_terrain requires heightfield or trimesh; use task go2 for plane')
-        self.terrain = Terrain(self.cfg.terrain, self.num_envs)
-        if mesh_type == 'heightfield':
-            self._create_heightfield()
-        else:
-            self._create_trimesh()
-        self.height_samples = torch.from_numpy(self.terrain.heightsamples).to(self.device)
+        self.sim = self.gym.create_sim(self.sim_device_id, self.graphics_device_id,
+                                       self.physics_engine, self.sim_params)
+        if self.sim is None:
+            raise ValueError("Failed to create terrain simulation")
+        self.terrain_atlas = TerrainAtlas(self.cfg,
+                                          seed=getattr(self.cfg.terrain, "seed", 0))
+        vertices, triangles = self.terrain_atlas.build_mesh()
+        mesh_params = gymapi.TriangleMeshParams()
+        mesh_params.nb_vertices = vertices.shape[0]
+        mesh_params.nb_triangles = triangles.shape[0]
+        mesh_params.transform.p.x = 0.0
+        mesh_params.transform.p.y = 0.0
+        mesh_params.transform.p.z = 0.0
+        mesh_params.static_friction = self.cfg.terrain.static_friction
+        mesh_params.dynamic_friction = self.cfg.terrain.dynamic_friction
+        mesh_params.restitution = self.cfg.terrain.restitution
+        self.gym.add_triangle_mesh(self.sim,
+                                   vertices.flatten().astype(np.float32),
+                                   triangles.flatten().astype(np.uint32),
+                                   mesh_params)
         self._create_envs()
-
-    def _create_heightfield(self):
-        params = gymapi.HeightFieldParams()
-        params.column_scale = self.cfg.terrain.horizontal_scale
-        params.row_scale = self.cfg.terrain.horizontal_scale
-        params.vertical_scale = self.cfg.terrain.vertical_scale
-        # Isaac's binding names these axes opposite to the NumPy map axes.
-        params.nbRows = self.terrain.tot_cols
-        params.nbColumns = self.terrain.tot_rows
-        self._set_contact_params(params)
-        # Preview 4 consumes x-fast samples: transpose the [x,y] NumPy map's
-        # memory order, not its world coordinates. Verified with non-square ramps
-        # and first-contact probes; C order here produces striped/misaligned ground.
-        self.gym.add_heightfield(self.sim, self.terrain.heightsamples.ravel(order='F'), params)
-
-    def _create_trimesh(self):
-        params = gymapi.TriangleMeshParams()
-        params.nb_vertices = len(self.terrain.vertices)
-        params.nb_triangles = len(self.terrain.triangles)
-        self._set_contact_params(params)
-        self.gym.add_triangle_mesh(
-            self.sim, self.terrain.vertices.ravel(order='C'),
-            self.terrain.triangles.ravel(order='C'), params)
-
-    def _set_contact_params(self, params):
-        params.transform.p.x = -self.cfg.terrain.border_size
-        params.transform.p.y = -self.cfg.terrain.border_size
-        params.static_friction = self.cfg.terrain.static_friction
-        params.dynamic_friction = self.cfg.terrain.dynamic_friction
-        params.restitution = self.cfg.terrain.restitution
 
     def _get_env_origins(self):
         self.custom_origins = True
-        cfg = self.cfg.terrain
-        max_initial = cfg.max_init_terrain_level if cfg.curriculum else cfg.num_rows - 1
-        if not 0 <= max_initial < cfg.num_rows:
-            raise ValueError('max_init_terrain_level must index an existing terrain row')
-        self.terrain_levels = torch.randint(0, max_initial + 1, (self.num_envs,), device=self.device)
-        # Integer arithmetic supports 4096/20 and small previews without divisibility constraints.
-        self.terrain_types = torch.arange(self.num_envs, device=self.device) * cfg.num_cols // self.num_envs
-        self.max_terrain_level = cfg.num_rows
-        self.terrain_origins = torch.from_numpy(self.terrain.env_origins).to(self.device, dtype=torch.float)
-        self.env_origins = self.terrain_origins[self.terrain_levels, self.terrain_types].clone()
+        self.env_origins = torch.zeros(self.num_envs, 3, device=self.device,
+                                       requires_grad=False)
+        atlas = self.terrain_atlas
+        fixed_family = getattr(self.cfg.terrain, "fixed_family", None)
+        if fixed_family is not None:
+            family = atlas.family_index(fixed_family)
+            self.terrain_types = torch.full((self.num_envs,), family,
+                                            dtype=torch.long, device=self.device)
+        else:
+            self.terrain_types = torch.arange(self.num_envs, device=self.device,
+                                              dtype=torch.long) % atlas.num_cols
+        fixed_level = getattr(self.cfg.terrain, "fixed_level", None)
+        if fixed_level is not None:
+            level = int(fixed_level)
+            if not 0 <= level < atlas.num_rows:
+                raise ValueError(f"Terrain level out of range: {level}")
+            self.terrain_levels = torch.full((self.num_envs,), level,
+                                             dtype=torch.long, device=self.device)
+        else:
+            level = int(np.clip(getattr(self.cfg.terrain, "init_level", 0),
+                                0, atlas.num_rows - 1))
+            self.terrain_levels = torch.full((self.num_envs,), level,
+                                             dtype=torch.long, device=self.device)
+        self._update_env_origins(torch.arange(self.num_envs, device=self.device))
 
-    def reset_idx(self, env_ids):
+    def _update_env_origins(self, env_ids):
+        atlas = self.terrain_atlas
+        rows = self.terrain_levels[env_ids].float()
+        cols = self.terrain_types[env_ids].float()
+        self.env_origins[env_ids, 0] = rows * atlas.tile_length + atlas.tile_length / 2
+        self.env_origins[env_ids, 1] = cols * atlas.tile_width + atlas.tile_width / 2
+        self.env_origins[env_ids, 2] = 0.0
+
+    def _init_buffers(self):
+        super()._init_buffers()
+        atlas = self.terrain_atlas
+        self._heights_flat = torch.from_numpy(atlas.heights.reshape(-1)).to(
+            self.device).float()
+        self._boundary_buf = torch.zeros(self.num_envs, dtype=torch.bool,
+                                         device=self.device)
+        self._physical_fail_buf = torch.zeros(self.num_envs, dtype=torch.bool,
+                                              device=self.device)
+        self.episode_track_lin_sum = torch.zeros(self.num_envs, device=self.device)
+        self.episode_track_ang_sum = torch.zeros(self.num_envs, device=self.device)
+        self.episode_active_steps = torch.zeros(self.num_envs, device=self.device)
+        if getattr(self.cfg.terrain, "curriculum_min_travel", 0):
+            self.max_excursion = torch.zeros(self.num_envs, device=self.device)
+        self.episode_success_streak = torch.zeros(self.num_envs, dtype=torch.long,
+                                                  device=self.device)
+        self._last_curriculum_metrics = self._empty_metrics()
+
+    @staticmethod
+    def _empty_metrics():
+        return {
+            "terrain_level_mean": 0.0,
+            "terrain_level_max": 0.0,
+            "terrain_flat_fraction": 0.0,
+            "terrain_success_rate": 0.0,
+            "terrain_failure_rate": 0.0,
+            "terrain_boundary_rate": 0.0,
+            "terrain_promotion_rate": 0.0,
+            "terrain_demotion_rate": 0.0,
+            "terrain_tracking_lin": 0.0,
+            "terrain_tracking_ang": 0.0,
+        }
+
+    def _tile_ids(self):
+        return (self.terrain_levels * self.terrain_atlas.num_cols +
+                self.terrain_types).long()
+
+    def _ground_height(self, xy, tile_ids):
+        atlas = self.terrain_atlas
+        nx, ny, cols = atlas.nx, atlas.ny, atlas.num_cols
+        length, width, scale = atlas.tile_length, atlas.tile_width, atlas.h
+        row = (tile_ids // cols).float()
+        col = (tile_ids % cols).float()
+        u = (xy[:, 0] - row * length) / scale
+        v = (xy[:, 1] - col * width) / scale
+        u = torch.clamp(u, 0.0, nx - 1.0 - 1e-4)
+        v = torch.clamp(v, 0.0, ny - 1.0 - 1e-4)
+        i0 = torch.floor(u).long()
+        j0 = torch.floor(v).long()
+        i1 = i0 + 1
+        j1 = j0 + 1
+        fx = u - i0.float()
+        fy = v - j0.float()
+        base = tile_ids.long() * (nx * ny)
+        flat = self._heights_flat
+        h00 = flat[base + i0 * ny + j0]
+        h10 = flat[base + i1 * ny + j0]
+        h01 = flat[base + i0 * ny + j1]
+        h11 = flat[base + i1 * ny + j1]
+        return ((h00 * (1.0 - fx) + h10 * fx) * (1.0 - fy) +
+                (h01 * (1.0 - fx) + h11 * fx) * fy)
+
+    def _base_ground_height(self):
+        return self._ground_height(self.root_states[:, :2], self._tile_ids())
+
+    def _foot_ground_height(self):
+        feet_xy = self.rigid_body_states[:, self.feet_indices, :2]
+        num_feet = feet_xy.shape[1]
+        flat_xy = feet_xy.reshape(-1, 2)
+        tiles = self._tile_ids().unsqueeze(1).expand(-1, num_feet).reshape(-1)
+        return self._ground_height(flat_xy, tiles).view(self.num_envs, num_feet)
+
+    def _reset_root_states(self, env_ids):
+        env_ids = torch.as_tensor(env_ids, device=self.device, dtype=torch.long)
         if len(env_ids) == 0:
             return
-        if self.cfg.terrain.curriculum:
-            self._update_terrain_curriculum(env_ids)
-        super().reset_idx(env_ids)
-        self.last_last_actions[env_ids] = 0
-        self.last_contacts[env_ids] = False
-        self.curriculum_stats[env_ids] = 0
-        self.base_lin_vel[env_ids] = quat_rotate_inverse(self.base_quat[env_ids], self.root_states[env_ids, 7:10])
-        self.base_ang_vel[env_ids] = quat_rotate_inverse(self.base_quat[env_ids], self.root_states[env_ids, 10:13])
-        self.projected_gravity[env_ids] = quat_rotate_inverse(self.base_quat[env_ids], self.gravity_vec[env_ids])
-        episode = self.extras['episode']
-        episode['terrain_level'] = self.terrain_levels.float().mean()
-        episode['flat_fraction'] = (self.terrain_levels == 0).float().mean()
-        episode['flat_success_streak'] = self.flat_success_streak.float().mean()
-        episode['terrain_promoted_fraction'] = self.last_curriculum_update['promoted']
-        episode['terrain_demoted_fraction'] = self.last_curriculum_update['demoted']
-        for level in range(self.max_terrain_level):
-            episode['terrain_level_{}_fraction'.format(level)] = (self.terrain_levels == level).float().mean()
-
-    def _update_terrain_curriculum(self, env_ids):
-        if not self.init_done or len(env_ids) == 0 or getattr(self, 'freeze_curriculum', False):
+        if not self.custom_origins:
+            super()._reset_root_states(env_ids)
             return
-        cfg = self.cfg.terrain
-        stats = self.curriculum_stats[env_ids]
-        elapsed = stats[:, 0]
-        xy_tracking = stats[:, 1] / elapsed.clamp(min=self.dt)
-        yaw_tracking = stats[:, 2] / elapsed.clamp(min=self.dt)
-        informative = (elapsed >= cfg.flat_min_episode_s) & (stats[:, 3] >= cfg.flat_min_command_distance)
-        progress_ok = stats[:, 4] >= cfg.min_progress_ratio * stats[:, 3]
-        failed = self.curriculum_failure[env_ids] & (elapsed > 0)
-        flat = self.terrain_levels[env_ids] == 0
-        flat_success = (informative & ~failed & progress_ok &
-                        (xy_tracking >= cfg.flat_tracking_threshold) & (yaw_tracking >= cfg.flat_tracking_threshold))
-        streak = self.flat_success_streak[env_ids]
-        streak = torch.where(flat & flat_success, streak + 1, streak)
-        # Short initial runner phases / pure turning do not count as walking failures.
-        streak = torch.where(flat & (failed | (informative & ~flat_success)), 0, streak)
-        move_up_flat = flat & (streak >= cfg.flat_success_episodes)
-        move_up_terrain = (~flat & informative & ~failed & progress_ok & self.terrain_boundary[env_ids] &
-                           (xy_tracking >= cfg.terrain_tracking_threshold) & (yaw_tracking >= cfg.terrain_tracking_threshold))
-        move_up = move_up_flat | move_up_terrain
-        move_down = ~flat & (failed | (informative & ~progress_ok)) & ~move_up
-        self.flat_success_streak[env_ids] = torch.where(move_up | move_down, 0, streak)
-        levels = self.terrain_levels[env_ids] + move_up.long() - move_down.long()
-        self.terrain_levels[env_ids] = torch.where(
-            levels >= self.max_terrain_level,
-            torch.randint_like(levels, low=1, high=self.max_terrain_level), levels.clamp(min=0))
-        self.env_origins[env_ids] = self.terrain_origins[self.terrain_levels[env_ids], self.terrain_types[env_ids]]
-        self.last_curriculum_update = dict(promoted=move_up.float().mean().item(),
-                                           demoted=move_down.float().mean().item())
+        self.root_states[env_ids] = self.base_init_state
+        self.root_states[env_ids, :3] += self.env_origins[env_ids]
+        jitter = float(getattr(self.cfg.terrain, "spawn_jitter", 0.15))
+        if jitter > 0.0:
+            self.root_states[env_ids, :2] += torch_rand_float(
+                -jitter, jitter, (len(env_ids), 2), device=self.device)
+        ground = self._ground_height(self.root_states[env_ids, :2],
+                                     self._tile_ids()[env_ids])
+        self.root_states[env_ids, 2] = ground + self.base_init_state[2]
+        self.root_states[env_ids, 7:13] = torch_rand_float(
+            -0.5, 0.5, (len(env_ids), 6), device=self.device)
+        env_ids_int32 = env_ids.to(dtype=torch.int32)
+        self.gym.set_actor_root_state_tensor_indexed(
+            self.sim, gymtorch.unwrap_tensor(self.root_states),
+            gymtorch.unwrap_tensor(env_ids_int32), len(env_ids_int32))
+
+    def _post_physics_step_callback(self):
+        super()._post_physics_step_callback()
+        sigma = float(self.cfg.rewards.tracking_sigma)
+        lin_error = torch.sum(
+            torch.square(self.commands[:, :2] - self.base_lin_vel[:, :2]), dim=1)
+        ang_error = torch.square(self.commands[:, 2] - self.base_ang_vel[:, 2])
+        lin_score = torch.exp(-lin_error / sigma)
+        ang_score = torch.exp(-ang_error / sigma)
+        active = self._gait_command_active().float()
+        self.episode_track_lin_sum += lin_score * active
+        self.episode_track_ang_sum += ang_score * active
+        self.episode_active_steps += active
+        if hasattr(self, "max_excursion"):
+            distance = (self.root_states[:, :2] - self.env_origins[:, :2]).abs().amax(dim=1)
+            torch.maximum(self.max_excursion, distance, out=self.max_excursion)
+
+    def check_termination(self):
+        super().check_termination()
+        physical_fail = self.reset_buf & (~self.time_out_buf)
+        boundary = self._out_of_bounds()
+        self._boundary_buf[:] = boundary
+        self._physical_fail_buf[:] = physical_fail
+        # Leaving the tile is a timeout-like reset, not a physical failure.
+        self.time_out_buf |= boundary
+        self.reset_buf |= boundary
+
+    def _out_of_bounds(self):
+        atlas = self.terrain_atlas
+        margin = float(getattr(self.cfg.terrain, "boundary_margin", 0.6))
+        center_x = self.terrain_levels.float() * atlas.tile_length + atlas.tile_length / 2
+        center_y = self.terrain_types.float() * atlas.tile_width + atlas.tile_width / 2
+        rel_x = self.root_states[:, 0] - center_x
+        rel_y = self.root_states[:, 1] - center_y
+        return ((rel_x.abs() > atlas.tile_length / 2 - margin) |
+                (rel_y.abs() > atlas.tile_width / 2 - margin))
+
+    def _update_curriculum(self, env_ids):
+        terrain = self.cfg.terrain
+        steps = self.episode_length_buf[env_ids].float()
+        active = self.episode_active_steps[env_ids]
+        active_safe = active.clamp(min=1.0)
+        mean_lin = self.episode_track_lin_sum[env_ids] / active_safe
+        mean_ang = self.episode_track_ang_sum[env_ids] / active_safe
+        valid = steps > 0
+        timeout = self.time_out_buf[env_ids]
+        boundary = self._boundary_buf[env_ids]
+        fail = valid & self._physical_fail_buf[env_ids]
+        # A completed episode is either a full timeout or a clean boundary
+        # traversal (leaving the tile is treated as a timeout-like reset).
+        # Both can count as curriculum progress; physical failures cannot.
+        completed = valid & timeout
+        levels = self.terrain_levels[env_ids]
+        flat = levels == 0
+        lin_thresh = torch.where(
+            flat,
+            torch.full_like(mean_lin, float(terrain.curriculum_flat_lin_threshold)),
+            torch.full_like(mean_lin, float(terrain.curriculum_terrain_lin_threshold)))
+        ang_thresh = torch.where(
+            flat,
+            torch.full_like(mean_ang, float(terrain.curriculum_flat_ang_threshold)),
+            torch.full_like(mean_ang, float(terrain.curriculum_terrain_ang_threshold)))
+        min_steps = float(terrain.curriculum_min_episode_s) / self.dt
+        min_active = float(terrain.curriculum_min_active_s) / self.dt
+        success = (completed & (steps >= min_steps) &
+                   (active >= min_active) & (mean_lin >= lin_thresh) &
+                   (mean_ang >= ang_thresh))
+        if getattr(terrain, "curriculum_min_travel", 0):
+            # A well-tracked turn on the spawn pad cannot clear an advanced tile.
+            needs_travel = (levels >= terrain.resume_level) & (self.terrain_types[env_ids] != 0)
+            success &= ~fail & (~needs_travel | (self.max_excursion[env_ids] >= terrain.curriculum_min_travel))
+        required = int(terrain.curriculum_success_streak)
+        zeros = torch.zeros_like(levels)
+        old_streak = self.episode_success_streak[env_ids]
+        streak = torch.where(
+            success, old_streak + 1,
+            torch.where(valid, zeros, old_streak))
+        streak = torch.clamp(streak, max=max(1, required))
+        can_promote = (success & (streak >= required) &
+                       (levels < self.terrain_atlas.num_rows - 1))
+        new_levels = levels
+        promote = zeros.new_zeros(levels.shape, dtype=torch.bool)
+        demote = zeros.new_zeros(levels.shape, dtype=torch.bool)
+        if terrain.curriculum:
+            new_levels = torch.where(can_promote, levels + 1, levels)
+            demote = fail & (new_levels > 0) & bool(terrain.demote_on_failure)
+            new_levels = torch.where(demote, new_levels - 1, new_levels)
+            streak = torch.where(can_promote, zeros, streak)
+            self.terrain_levels[env_ids] = new_levels
+            self.episode_success_streak[env_ids] = streak
+            self._update_env_origins(env_ids)
+        promote = can_promote & bool(terrain.curriculum)
+        valid_count = valid.float().sum().clamp(min=1.0)
+        level_after = self.terrain_levels[env_ids].float()
+        valid_lin = torch.where(valid, mean_lin, torch.zeros_like(mean_lin))
+        valid_ang = torch.where(valid, mean_ang, torch.zeros_like(mean_ang))
+        self._last_curriculum_metrics = {
+            "terrain_level_mean": float(level_after.mean().item()),
+            "terrain_level_max": float(level_after.max().item()),
+            "terrain_flat_fraction": float((level_after == 0).float().mean().item()),
+            "terrain_success_rate": float(success.float().sum().item() / valid_count.item()),
+            "terrain_failure_rate": float(fail.float().sum().item() / valid_count.item()),
+            "terrain_boundary_rate": float((valid & boundary).float().sum().item() / valid_count.item()),
+            "terrain_promotion_rate": float(promote.float().sum().item() / valid_count.item()),
+            "terrain_demotion_rate": float(demote.float().sum().item() / valid_count.item()),
+            "terrain_tracking_lin": float(valid_lin.sum().item() / valid_count.item()),
+            "terrain_tracking_ang": float(valid_ang.sum().item() / valid_count.item()),
+        }
+
+    def reset_idx(self, env_ids):
+        env_ids = torch.as_tensor(env_ids, device=self.device, dtype=torch.long)
+        if len(env_ids) == 0:
+            return
+        self._update_curriculum(env_ids)
+        super().reset_idx(env_ids)
+        self.episode_track_lin_sum[env_ids] = 0.0
+        self.episode_track_ang_sum[env_ids] = 0.0
+        self.episode_active_steps[env_ids] = 0.0
+        if hasattr(self, "max_excursion"):
+            self.max_excursion[env_ids] = 0.0
+        self._boundary_buf[env_ids] = False
+        self._physical_fail_buf[env_ids] = False
+        episode_extras = self.extras.setdefault("episode", {})
+        for key, value in self._last_curriculum_metrics.items():
+            episode_extras[key] = value
 
     def _reward_base_height(self):
-        height = self.root_states[:, 2] - self.local_ground_height
-        return ((height - self.cfg.rewards.base_height_target) * self.cfg.rewards.height_error_scale).square()
+        ground = self._base_ground_height()
+        error = ((self.root_states[:, 2] - ground -
+                  self.cfg.rewards.base_height_target) *
+                 self.cfg.rewards.height_error_scale)
+        return error.square()
 
-    def _reward_joint_power(self):
-        return (self.dof_vel * self.torques).abs().sum(dim=1)
-
-    def _reward_smoothness(self):
-        return (self.actions - 2 * self.last_actions + self.last_last_actions).square().sum(dim=1)
-
-    def _reward_feet_slip(self):
-        contact = self.contact_forces[:, self.feet_indices, 2] > 1
-        velocity = self.rigid_body_states[:, self.feet_indices, 7:9]
-        return (velocity.square().sum(dim=-1) * contact).sum(dim=1)
-
-    def _reward_feet_stumble(self):
-        return self._reward_stumble().float()
-
-    def _reward_feet_air_time(self):
-        contact = self.contact_forces[:, self.feet_indices, 2] > 1
-        filtered = contact | self.last_contacts
-        first_contact = (self.feet_air_time > 0) & filtered
-        self.feet_air_time += self.dt
-        reward = ((self.feet_air_time - self.cfg.rewards.air_time_target) * first_contact).sum(dim=1)
-        reward *= torch.norm(self.commands[:, :2], dim=1) > .1
-        self.feet_air_time *= ~filtered
-        self.last_contacts[:] = contact
-        return reward
-
-    def relative_base_height(self):
-        points = self.root_states[:, None, :2] + self.ground_offsets[None]
-        return self.root_states[:, 2] - self._sample_ground_height(points).mean(dim=1)
-
-    def _resample_commands(self, env_ids):
-        if getattr(self, 'fixed_command', None) is None:
-            super()._resample_commands(env_ids)
-        else:
-            self.commands[env_ids, :3] = self.fixed_command
-
-    def compute_reward(self):
-        # Evaluate stateful rewards (air time) exactly once; retain terms for reports.
-        self.rew_buf[:] = 0.
-        for name, fn in zip(self.reward_names, self.reward_functions):
-            rew = fn() * self.reward_scales[name]
-            self.rew_buf += rew
-            self.episode_sums[name] += rew
-            if self.capture_evaluation:
-                self.reward_terms[name] = rew.clone()
-        if self.cfg.rewards.only_positive_rewards:
-            self.rew_buf.clamp_min_(0.)
-        if 'termination' in self.reward_scales:
-            rew = self._reward_termination() * self.reward_scales['termination']
-            self.rew_buf += rew
-            self.episode_sums['termination'] += rew
-            if self.capture_evaluation:
-                self.reward_terms['termination'] = rew.clone()
-
-
-# Retain the local public name used by task registration and verification tools.
-GO2Terrain = Go2Terrain
+    def _reward_feet_clearance(self):
+        clearance = (self.rigid_body_states[:, self.feet_indices, 2] -
+                     self._foot_ground_height() - float(self.cfg.rewards.foot_radius))
+        contact = self.contact_forces[:, self.feet_indices, 2] > 1.0
+        target = float(self.cfg.rewards.feet_clearance_target)
+        sigma = float(self.cfg.rewards.feet_clearance_sigma)
+        height_reward = torch.exp(-((clearance - target) / sigma).square()) * (~contact)
+        return height_reward.sum(dim=1) * self._gait_command_active()

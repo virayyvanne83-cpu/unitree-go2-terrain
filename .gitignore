@@ -183,3 +183,8 @@ logs
 /verification/source_logs/
 /verification/smoke_training/
 /verification/source_alignment/
+
+# Keep the vendored PPO implementation available in the public source snapshot.
+!/rsl_rl/
+/rsl_rl/.git/
+/rsl_rl/*.egg-info/

@@ -2,6 +2,6 @@
 
 Source: https://github.com/google-deepmind/mujoco_menagerie/tree/370c43965323c0944b433b202aac5058b5f907a9/unitree_go2
 
-The MJCF, scene, assets and BSD 3-Clause license come from this public reference. The only robot XML adaptation is naming the existing free joint `root`, as required by the supplied 48-D controller. Inertias and joint/contact defaults are retained. The controller applies the supplied 23.7 / 35.55 N m torque limits and disables robot self-collisions while retaining ground contact.
+The visual meshes, scene and BSD 3-Clause license come from this public reference. The robot uses a named free joint `root`. Masses, local centers of mass, full inertia tensors, joint frames, angle and torque limits, and collision primitives follow [the Go2 training URDF](../urdf/go2.urdf). The head and feet are fixed bodies. Collision cylinders use capsules as in the Isaac Gym asset options.
 
-Compiled mass: 15.206408 kg. Original CLT/Lain XML/assets were not supplied, so matching mass does not establish per-body inertia, joint damping or contact equivalence. The legacy `../mjcf` path is a symlink to this directory for earlier generated assets.
+Compiled mass: 15.019 kg. The 12 joints have zero passive damping, armature and friction loss. The controller supplies PD damping. Contact uses nominal friction 1 and three contact dimensions. PhysX and MuJoCo contact solvers differ. Terrain tiles are exported from the deterministic `TerrainAtlas` height field by `deploy/deploy_mujoco/export_go2_terrain.py`; independently exported scenes capture the robot snapshot at export time.

@@ -1,4 +1,6 @@
-> 本分支的 Go2 地形课程、环境安装与回放入口见 [GitHub 使用说明](README.github.md)。本机记录见 [README.local.md](README.local.md)。
+> 完整项目快照（2026-12-23）包含全部 463 个模型文件及历史训练记录。模型与运行环境请从 [GitHub Release](https://github.com/virayyvanne83-cpu/unitree-go2-terrain/releases/tag/snapshot-20261223) 下载。接手前请阅读 [AI 内部交接](doc/AI_HANDOFF_INTERNAL.md) 和 [快照恢复说明](doc/RESTORE_SNAPSHOT.md)。Isaac Gym SDK 需自行按 NVIDIA 许可获取。
+
+> Local Go2 additions: see the [Go2 guide](doc/go2.md) for architecture, environment, flat-ground training, diagonal-gait ablation, terrain curriculum (terrain2, stair-focused terrain3, and 24-row omni-directional terrain4), keyboard MuJoCo playback, and single-tile/full-atlas terrain sim2sim export/evaluation and blind-walking limit benchmarks. The official guide follows below.
 
 <div align="center">
   <h1 align="center">Unitree RL GYM</h1>
@@ -23,7 +25,7 @@
 
 ## 📦 Installation and Configuration
 
-Please refer to [setup.md](/doc/setup_en.md) for installation and configuration steps.
+Please refer to [setup.md](doc/setup_en.md) for installation and configuration steps.
 
 ## 🔁 Process Overview
 
@@ -199,8 +201,3 @@ This project is licensed under the [BSD 3-Clause License](./LICENSE):
 3. Any modifications must be disclosed.
 
 For details, please read the full [LICENSE file](./LICENSE).
-
-
-## 本机 Go2 地形课程
-
-本机已配置 48 维普通 MLP、独立 `go2_terrain` 课程和 48 维 MuJoCo 控制器。环境、预览、回放与验证见 [本机说明](README.local.md)。训练须另行明确启动，预览与回放不更新权重。

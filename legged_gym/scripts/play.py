@@ -1,7 +1,4 @@
-import sys
-from legged_gym import LEGGED_GYM_ROOT_DIR
 import os
-import sys
 from legged_gym import LEGGED_GYM_ROOT_DIR
 
 import isaacgym
@@ -47,12 +44,9 @@ if __name__ == '__main__':
     EXPORT_POLICY = True
     RECORD_FRAMES = False
     MOVE_CAMERA = False
-    terrain_task = any(x == '--task=go2_terrain' for x in sys.argv) or any(
-        x == '--task' and i + 1 < len(sys.argv) and sys.argv[i+1] == 'go2_terrain'
-        for i, x in enumerate(sys.argv))
-    if terrain_task:
-        from legged_gym.utils.terrain_playback import main
-        main()
+    args = get_args()
+    if args.task in ('go2_terrain', 'go2_terrain2', 'go2_terrain3', 'go2_terrain4'):
+        from legged_gym.utils.terrain_playback import run_playback
+        run_playback(args)
     else:
-        args = get_args()
         play(args)

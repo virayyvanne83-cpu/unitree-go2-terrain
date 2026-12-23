@@ -1,0 +1,2323 @@
+{
+  "model_file_count": 463,
+  "files": [
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-38-33_smoke_test/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "4ee3d9b11d7a398a0165988ac44e1b924e165d3fd449d9c1185179a031927551"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-38-33_smoke_test/model_1.pt",
+      "bytes": 4583001,
+      "sha256": "095ba38160547eedaba33d9fd64c2cdadcb4433bc4881e88221d0e88ee11fe02"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/exported/model_1500/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "57bad526aadd390a046384b564ec83d8a32d96ef9c74bc3cb46b9bcdb59ca17e"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "3f64bf310e99708ef0300c1f3fdc07edf4554d4a619a0eb042db865d7f83ce12"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_100.pt",
+      "bytes": 4583333,
+      "sha256": "54639cd99ca39aba51b4d14278b4d730cecfb95138b885265a21f1f903bea791"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1000.pt",
+      "bytes": 4583403,
+      "sha256": "864bdd9368b35e1545cec9e112778504674bcd9c6c77f56f6cdcdb0674f686a6"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1050.pt",
+      "bytes": 4583403,
+      "sha256": "b06762bf1b25e2247116ee5eaa76da26d4b20a77e63f8fa1a457e20cc060616a"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1100.pt",
+      "bytes": 4583403,
+      "sha256": "ddfe414407306f22f07995ecbb06e1b99e52f5f8abdce56c403ddecdfb2fc788"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1150.pt",
+      "bytes": 4583403,
+      "sha256": "45aa082b625f81c5bb15656f78fd468e08a96005aab849b274a5dcdc9d5fd105"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1200.pt",
+      "bytes": 4583403,
+      "sha256": "16355f9cab2695ca3dbd7352c32a5709e0b61bea6efc408be4e0fdff03a451d8"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1250.pt",
+      "bytes": 4583403,
+      "sha256": "6f7632ceda31db55d0becf8d6218c165063dc9de6056e3d58ba6882d28d7b7d2"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "ac71d87ab2335e0aca30363a2f963aec8967e18fd4b53ff46de1db45b3af0e29"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "7fb43d878a5fb3208e41dbec83bd31c818cf17c729d76bf1fca48209a24bdefd"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "1b7748cd512cf2b9dcc0f436779984161f7915147cf5e26e664356aff393c594"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "79c145f402273dbcb0280a36d15a0922c7523f480026686fb43fe4723a4c608b"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_150.pt",
+      "bytes": 4583333,
+      "sha256": "3e73f1d273c2d5b223f50e3590a159936b812e9b828f881c4977036e9f132eb0"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "47f9d20a9a7a43a470bfbff90b04d2e2f36c41daceec617c805e66f4a972bd41"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_200.pt",
+      "bytes": 4583333,
+      "sha256": "c5480da80f01847e80013815e00a9352b22e707034ed2d769d19661f7f765cc1"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_250.pt",
+      "bytes": 4583333,
+      "sha256": "93cb4336f02e22c516d720efde12eab66c49179b906010307bc698e90fcc5452"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_300.pt",
+      "bytes": 4583333,
+      "sha256": "1bdfcb1f3dad0f56ad3ad8a7526c07c9e4a7319f9769b4f558e1a4182e1cb016"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_350.pt",
+      "bytes": 4583333,
+      "sha256": "4ff6b67469f2d4525b3f16cb0f0c511d47fe87f819c740d9b9f9796b45fb4572"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_400.pt",
+      "bytes": 4583333,
+      "sha256": "f8ab6c26b69f80b16c91e80732cc6405ec9eecb3a8b1cc78c5313462d1beb6ba"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_450.pt",
+      "bytes": 4583333,
+      "sha256": "8f723088664381ab20cd004296e200c253168df835843677a857b60c91544396"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_50.pt",
+      "bytes": 4583263,
+      "sha256": "2751fed6f062ed628b6a840e3acdb853ce0785d0e362234c7d37bc8ec4248e54"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_500.pt",
+      "bytes": 4583333,
+      "sha256": "1c4364debe802f0eee9102f059bacda72823ffc72ebfdb8b859013576c72e6bd"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_550.pt",
+      "bytes": 4583333,
+      "sha256": "c833c37f76c7215eea84fbfddbfe34b3fa3c2134de3976309c045245c95f6b00"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_600.pt",
+      "bytes": 4583333,
+      "sha256": "62f246f182a993c2c574e963751313c31f9c2af8e58af6e6e4d2c705b845f936"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_650.pt",
+      "bytes": 4583333,
+      "sha256": "7b8807b2df3c00c2546c08156ace9c255d127709589309215b85386fd6a1c7c9"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_700.pt",
+      "bytes": 4583333,
+      "sha256": "91eb0842a6e5630e23f0340bc162c68144010307952f083d22b669de1258fd20"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_750.pt",
+      "bytes": 4583333,
+      "sha256": "000edd0d44fcb7f03a97fbe3f1f0411b346bf4cc9e8a7c119a949ebb005c9af3"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_800.pt",
+      "bytes": 4583333,
+      "sha256": "e9aaeecdd14aec0a68c3f74ed7657a29465a1c067fd03829b57fca74236b3d2b"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_850.pt",
+      "bytes": 4583333,
+      "sha256": "050e6314b17c0794bf31118ddc87ad85a21c688f4fb2d94df16bf46cd90783af"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_900.pt",
+      "bytes": 4583333,
+      "sha256": "2502c0540d11b6058b48a83af4865699054184e1e97dbe1f5ce76303085dd9b8"
+    },
+    {
+      "path": "logs/go2_flat_v2/Dec15_10-39-42_flat_v2/model_950.pt",
+      "bytes": 4583333,
+      "sha256": "98d4ac5e39cb8e8cb62b334ae19b402867d9fde2a641a9468031a618f7ebc381"
+    },
+    {
+      "path": "logs/go2_flat_v2/exported/policies/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "2e39ba54f8a0efec2fb1065fe408486d347291de94fe35c29016c26db8bbad63"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-08_smoke_test/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "3ad3c80b68dcfa76633e01ad54f0ab11d978a85042db8b9bd875afb5b769d4d9"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-08_smoke_test/model_1.pt",
+      "bytes": 4583001,
+      "sha256": "b9a0145d9ac99bc6ac52a3cce912554fb662f08aaa1d5d0168ac9019168fea30"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/exported/model_1500/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "d83b6105ec3bebea7db0315d72ed48c72e66427d5e0864d0892fb877b9a48741"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "07d9d895c00ccdcf0827ec6c611965ca1ac45a5a5ddae26d6528aa46bec8abe2"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_100.pt",
+      "bytes": 4583333,
+      "sha256": "73b9553d43931c0560a9ff1e8a1ae8460d2475dfc11d05ae2485e494730ebe28"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1000.pt",
+      "bytes": 4583403,
+      "sha256": "c9f406eb2865c2d36d13a9c6dd95450e2de2325a6044d627fa027a26afcdb324"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1050.pt",
+      "bytes": 4583403,
+      "sha256": "2512c7d59783b230ba4b957bda8de9c11395a0e9f05532f6d2d4690fda3c2028"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1100.pt",
+      "bytes": 4583403,
+      "sha256": "ce075704a80ef30e1d42c4f9ba75be51b45ea9f856470572753679ce302dabd6"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1150.pt",
+      "bytes": 4583403,
+      "sha256": "745ef1086470477cd57901a3cf09a01942d27a921dd2666f48afc5cf1b512841"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1200.pt",
+      "bytes": 4583403,
+      "sha256": "c80cfcef1505706af94798d9a9aa890ee09061b400d975303f98612557746b56"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1250.pt",
+      "bytes": 4583403,
+      "sha256": "d2eee274ebcff7a4d8cea7923afd16d84cfc2852d50e4fe977e4b68ec4eba440"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "5bdcc91ecdbc627601c4d2a944cbb33281ec114b04beb9d6126a322c84f44193"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "e000ed4d60e9260cf48449fc61e4b1e599e418e2720148c2ea399f44d128dba2"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "3d7e3b197eff39f3cc1c965803d25f8b6d6fd513365b637c489232d8eb757994"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "427a6401a510caa21caa36f6f2f8442d4ddd7fdc7c0d4536fbef6b895e0b268c"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_150.pt",
+      "bytes": 4583333,
+      "sha256": "f7c869c213854e985cc7c7e22d20a310c9018f6538107c4875b80586a992f9ee"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "ad9c05da2ad1772c4543e0accd4ef4944547ace617e42732f8a8a805e2e4540d"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_200.pt",
+      "bytes": 4583333,
+      "sha256": "07c0136499fe734b0b990c9b66c34e8418837935e47ce2db5185b5a96eca4680"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_250.pt",
+      "bytes": 4583333,
+      "sha256": "af461b98bad67f01f4359aae990752c69f9d855ff0263d358c4e7db03383cb7b"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_300.pt",
+      "bytes": 4583333,
+      "sha256": "e46b40b2823064bdde041384e0b61247acb41ac60e309ace71368dcce1369bc9"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_350.pt",
+      "bytes": 4583333,
+      "sha256": "0eb41221fa52e3654327ab6ef2fba193a8e5da2baec46a12eb4922bf6ed0d1cb"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_400.pt",
+      "bytes": 4583333,
+      "sha256": "9ae99d28819999f4de480fa55ad5aee0db1f0ff5008a6d31fb6f1d4fae85b173"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_450.pt",
+      "bytes": 4583333,
+      "sha256": "b66502a4a3dc8f2a3730e5bc36a52bf10f64e92359eeb5e8b105663d4446a08f"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_50.pt",
+      "bytes": 4583263,
+      "sha256": "883b6bdc3c1886a37a8377cd8ee4d394838d7a499ac5204cde8591f86f42c2b2"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_500.pt",
+      "bytes": 4583333,
+      "sha256": "4e8db95a229bc39672551132f58bd81c456e84b5bf3cdc5cf52de76421f4d776"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_550.pt",
+      "bytes": 4583333,
+      "sha256": "efd60ca12a88184c84054859d5259b64d8197493c5295f4db2cec15fcb88735a"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_600.pt",
+      "bytes": 4583333,
+      "sha256": "16a839e511b97b70695b10e8d98011ca5967c4d979da7cbd44664a948bf35808"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_650.pt",
+      "bytes": 4583333,
+      "sha256": "0d4483ca1d7aba736c50d5da33bf9489b682e82f49e565e40cabc046645694fb"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_700.pt",
+      "bytes": 4583333,
+      "sha256": "75451f64b1023abde315e144945942c8fcbded59244c6b8e89debad9f3be9ff0"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_750.pt",
+      "bytes": 4583333,
+      "sha256": "a13388bfa3c6add9856db9e6f2b2ee03a611defc301524441c033b82bfe20765"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_800.pt",
+      "bytes": 4583333,
+      "sha256": "d786ef72f650539896770e63279211a48b747692d9be30d268a8245a32279412"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_850.pt",
+      "bytes": 4583333,
+      "sha256": "db09a19a979a428e942fd5c7d0ab1a8a79af42166679a398e274a424f51225d7"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_900.pt",
+      "bytes": 4583333,
+      "sha256": "941d0055321f57bda393a43c1927675d6877e020ca419a367c5977c27c96f058"
+    },
+    {
+      "path": "logs/go2_flat_v2_nodiag/Dec15_11-09-17_nodiag/model_950.pt",
+      "bytes": 4583333,
+      "sha256": "e43757a98ac7418d5eea8e027db92fe92d29782b13f4a35baa2e662ff75235ad"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-39-08_smoke_test/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "19391ebc2b53a277ce5290c0af07d211e975e56814030cd6bc45a788b1c7bf53"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-39-08_smoke_test/model_1.pt",
+      "bytes": 4583001,
+      "sha256": "6b4ce59985c71e29a75333732cc688c154d9507b3f82989523fc2e019699cdb1"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-40-20_smoke2/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "7a73094d54e9c20d7e43bfbb0a111c02e54649c22f65b8668ab1049258083531"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-40-20_smoke2/model_8.pt",
+      "bytes": 4583001,
+      "sha256": "4968204065e7331839ec37c577d69f212b7cc4812037e96718fdd6d1a42736b1"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-41-19_smoke3/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "62918ca05c64c04ded99da62dd128e51a876263a919a3c93033ec6aac524b3d5"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-41-19_smoke3/model_6.pt",
+      "bytes": 4583001,
+      "sha256": "7a5b7d52623a03e3536d883debbf4869e928b742b715538ec7b16d4efd0759aa"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-41-28_curriculum_v1/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "fcc29cebcffdeeb4d799e7c2a289f4b1e92eaa8b137356466e74c1008bd40da3"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-41-28_curriculum_v1/model_100.pt",
+      "bytes": 4583333,
+      "sha256": "1901f276e8795063042ea1f85f7a8f5f700525da4502ce1e51c2d46c6d8a4590"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-41-28_curriculum_v1/model_150.pt",
+      "bytes": 4583333,
+      "sha256": "4e71bb5d3d40fda61e52f7d12a3f6ecc18fa452996cf1cb3f9ff2b3064113616"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-41-28_curriculum_v1/model_200.pt",
+      "bytes": 4583333,
+      "sha256": "76dd1081786f391a37e76eb8f22b35f077a99872b5edf89cbdc7478aa334c45e"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-41-28_curriculum_v1/model_50.pt",
+      "bytes": 4583263,
+      "sha256": "39a714e99391cde40a79839d7ae4cc901a84e89231a91fdbe9369d7c8c37f0a0"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/exported/model_1300/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "d5fa16d3d3768758e5d56e4df4972a0f1ae06f667dd42eacd945edf05b5083ae"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "5d563f2970c3190552d4d713d593e1650edcdd726d13efbf7af2b16650837987"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_100.pt",
+      "bytes": 4583333,
+      "sha256": "68925bf82e1d05efb4cb2db269225941e3402fa2ae35033663bb47e3f7e6b671"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_1000.pt",
+      "bytes": 4583403,
+      "sha256": "db10e894737441f15d3279f28942650946a5f31fb698d3b2f706e4aa63ac5d59"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_1050.pt",
+      "bytes": 4583403,
+      "sha256": "a93f3e124caf03d44a45c2e8e41f3684c8acb1fdade137abc9f1d980d2c91b4d"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_1100.pt",
+      "bytes": 4583403,
+      "sha256": "53126c1b972a8c3af239739a9716c2ed3f63b9470384886c65538ffe87371a9d"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_1150.pt",
+      "bytes": 4583403,
+      "sha256": "0de985f38f12f518d748efbd2e8f8859348c1686b7b8d520cd1bbcf6a437c93d"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_1200.pt",
+      "bytes": 4583403,
+      "sha256": "6878802f13c449df15dd41c201bed320293ca890820d3a666c2120dee51b8157"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_1250.pt",
+      "bytes": 4583403,
+      "sha256": "7232d37c31f25a4fd60baeb6257b507e4feb333fbcdcbb1faa64253b3961889e"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "8da7f326339c38272ddfafc3d5961b0dcb2dd923e4b03b7e48779a4ac3bff112"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_150.pt",
+      "bytes": 4583333,
+      "sha256": "a2693237bcc0679f081fe482d1424e8a876c223d2ab9e067487e72e8b95b4a2c"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_200.pt",
+      "bytes": 4583333,
+      "sha256": "ba345cd892f44ec8670277f3bf678fa904d5b6034ffbb6aca0e9560864cacbc5"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_250.pt",
+      "bytes": 4583333,
+      "sha256": "8ae77b2e591f4fffdd82c95a9df8a09638a087c85a7483af7e0c2e663b3983c7"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_300.pt",
+      "bytes": 4583333,
+      "sha256": "5d572cc94aa6b91d52e082c0898893ffb4d781550958dc914603aa206b4bd7aa"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_350.pt",
+      "bytes": 4583333,
+      "sha256": "e09caca701ab616c27c7e2e3da04759ce1dd86b1ec7ae3f48809401d9dbe6558"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_400.pt",
+      "bytes": 4583333,
+      "sha256": "9fb0afa3f3de619711a6f2d1e4ad05d4a340ebbdd1f5d120e8693ec01cbc872d"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_450.pt",
+      "bytes": 4583333,
+      "sha256": "fc6d587025db7578078436a9a2819cca885d94f65e11ba68966824c527e883c1"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_50.pt",
+      "bytes": 4583263,
+      "sha256": "92f1ce53b367c1d77c9027969813b9ebdddd0c088b5de87de0f392ea1dff2937"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_500.pt",
+      "bytes": 4583333,
+      "sha256": "3bcb476357702b1855355c150ba01d91a6197618caa231f2924c5495d42be23c"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_550.pt",
+      "bytes": 4583333,
+      "sha256": "6fe73af307f369a935d8700aabbff3e40dc18623e688f883da46644c095d46f0"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_600.pt",
+      "bytes": 4583333,
+      "sha256": "8630ee21d09aee837b651ee9acd9b5edf98a360b60389324d26867157ca13a01"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_650.pt",
+      "bytes": 4583333,
+      "sha256": "d7e5f590ce6326b6e5a096ce36546e7d3edb4e49dee29d61d1aaa5b4bde36491"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_700.pt",
+      "bytes": 4583333,
+      "sha256": "928cb1d207bceb3757dec18f962a944c4fc9e539231084d19ac8ccfa15f0148f"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_750.pt",
+      "bytes": 4583333,
+      "sha256": "cd6382a30b9d1aa04de4a0e98bdb4237493f1fc595d640f4f3b8a7c89388ecc0"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_800.pt",
+      "bytes": 4583333,
+      "sha256": "fee2cb4df7998f721355b24400ef8a29f3a14f0dbdd209ba314c552a1f90c1cd"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_850.pt",
+      "bytes": 4583333,
+      "sha256": "1889f1ecf27ed410c0c92f1bf2affb5fa52a2caed1b648488e92e02de0d2c8eb"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_900.pt",
+      "bytes": 4583333,
+      "sha256": "a084f56db9006bf27c55b0fb4c4d0415ed524b7f722abde678b489558506aeb8"
+    },
+    {
+      "path": "logs/go2_terrain/Dec15_12-58-47_curriculum_v2/model_950.pt",
+      "bytes": 4583333,
+      "sha256": "dcb090e68fb1bb5380fd32442789903595671006c5dcc87b9d4c49958e970763"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_20-59-16_from_terrain_L7/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "1f99c224bb17a027d74cc70ee7e2efc4648a1b991eb3c13a973fa979acb68c01"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/exported/model_1400/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "e8e0d3b42d5a1c1d36e24fa4800a9068d952178589c6036e9c5b0f8898da5ee5"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/exported/model_1650/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "0614ab77a8685c15f996eae503af294f03368f4c60d59a51c60b8e994d05dcab"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/exported/model_1700/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "0deacea91d19c5321a204d7bc55a201dbcde449eaa2aa95a143d2e1e2f4f683a"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/exported/model_1800/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "4e49659502073d715c18ff0089b769e11075c1b87a6c9a0778d8f2dcbc2f3d30"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/exported/model_2000/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "86ca26add79c82bbe590596d16a2c94b18f572d68cf7b0134fd51dbf94683b2e"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/exported/model_2500/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "64040574cd6ac2fc11b599af872724eaf7f603cb3ccfb7ae0bd2c4931cd645ac"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/exported/selected.pt",
+      "bytes": 774293,
+      "sha256": "0614ab77a8685c15f996eae503af294f03368f4c60d59a51c60b8e994d05dcab",
+      "symlink": "model_1650/policy_1.pt"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "fd4b354af737c5c50c26e4d7b0a01f9d60a952356c2db3bc9d06ec94848048e4"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "fca319ee79033d789637255e4c844da5ba17cc12a269b004e1fd60fe89092466"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "9025803e235bca5e948807d1a1072a7b594f799588f87cf30a9fbc3972ded2e5"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "f1c9d19fadcafcdec7114de57590978bd8702a9bebff6bf144609f1d078e1801"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "a85cf0d38395063af4fd9e39482457f40782563911dc289425175fc75c9de7c0"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "75dd3fb4d7d641e5d88a6a4076e131443d735c9ce15b31a91768b477623e75a6"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "629617e8e896e97a59d4ff40076ccaa81bafe4de3805e2e8c38ecf8d5f872c23"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "62f713ad0b82a797e1e2daa2b477991531d34049b618c1f5108cf6f6742bb7ed"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "aff30939c2c6f1e69830087e041085203d50fdeb69cf42f82a6aa3b8e4610f49"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "df28fb949a41f8e37184361655c8d00eed53cd8b65619d1e2f072b31ebe5aa47"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "25e7de4462bc6178ac005948b03a31d72616ec4f292c2c27e3ad5066f0fb855c"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "8a4bda08dad14e2be0e218d312337c9e9467e2968ca5884541ed537f784227e1"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "6db5d83b3ea24ad005fd27b0dde294bc90812e3c667960d62ea3829ec5827146"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "817504f8632edd02aba66ddb30cf113c3f458c4c05f9455a667cee37584d5631"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "b1ce748eaa3eafda2c07905c6eb79f90cfda2f396d5c900338909dfef0f57a92"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "c528c3f887243d178a4c19b647c8ecb3372e4ef3cfe674dcbec3d35dbe488179"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "5a5354a1160b034e3c2e2f885df128e5ef3fdae60efdb3c4a16b43b39b9e7db5"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2150.pt",
+      "bytes": 4583403,
+      "sha256": "1e240ebe970ee544a47f1d9c83ffbd3a8b52588f3f35c45e967ab9eba99a8dbb"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2200.pt",
+      "bytes": 4583403,
+      "sha256": "8fec636a4242f738de4ab52bec612bebdddb9cf734c93a0280b129e5bf3edac1"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2250.pt",
+      "bytes": 4583403,
+      "sha256": "80fbe1600be0049a7b3664005cf5ef301b4dd724a8c0a6ed106713fac4319b58"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2300.pt",
+      "bytes": 4583403,
+      "sha256": "4776cc3879208187501d4484a6ed4c41e7fba8b3650ef94525d08c7e3886e6cb"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2350.pt",
+      "bytes": 4583403,
+      "sha256": "966f823c3bb1d10a43bfa0e3ca0b5d207d64ccafd6087234c1080575a2663840"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2400.pt",
+      "bytes": 4583403,
+      "sha256": "b9e1b5a7bb29ee861a37e5eb2a9afc3a28db35c51924ee3709083325f16c0e5a"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2450.pt",
+      "bytes": 4583403,
+      "sha256": "399fc7f3ea24792e80372119e1cb3baf121bba7373d61ba74886a1a0ec75d2b1"
+    },
+    {
+      "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/model_2500.pt",
+      "bytes": 4583403,
+      "sha256": "417debae02e88c5ca4c6f1031d53d2bc345b450c3ec2ac7e03d2a034228a79b2"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-54-35_smoke3/exported/model_2/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "3f8d0e5344195d4d1da053c4e86c32da5cc33c507b8782f4a2dd1539101a14e8"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-54-35_smoke3/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "c4b6e1723a66d3a58e8b33c24c2db9a0f226de9100c26a9ec06672952a14ed12"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-54-35_smoke3/model_2.pt",
+      "bytes": 4583001,
+      "sha256": "35b7edd4fbd62dadde1d448ec7e6176bd7130c2000c3bb9c130555b1034f9985"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-54-47_terrain3_v1/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "93913f2c4f8a8394b2ce7b85a0080b4079084524236b759578b212163ceb4336"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-16_smoke4/exported/model_70/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "9a54783927655d66fd4d81f1ca871a4948c9115195511c92488501a137648ac9"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-16_smoke4/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "35e4e5a4de0e0a0e8d32aae499cdb784a8f4a5b3c4957c393dbee3c97606dae1"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-16_smoke4/model_50.pt",
+      "bytes": 4583263,
+      "sha256": "4324e6bda06ae67a9aa0396b7359c68791a8e14a24e085e7df0b530918bd6043"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-16_smoke4/model_70.pt",
+      "bytes": 4583263,
+      "sha256": "99d8f41beedb1477ae7fa4e7a15ab07f4bd4634011bf9192af9c1156050dd8c6"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/exported/model_2300/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "a4b387be63020a2fdd500624631e977a877136770255d4a7f871a10760ad1fe4"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "8267ab48badb23e628e207c23f59aaf3f6a4ea910a87b6594b7a75bd00492650"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "c2f8578705f7348450e91671f87efd879492e40d3a405c31cafedfba4d62229d"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "d690c3723c63050fb487b27e1e2a8c5469c9bc82d78d1410465680470c2769a5"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "5c6f1d602fb78f4306b423fa7af5a4e332df79a90e776fabd22322d252f1b147"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "8e98dbb3686f21bcabb24179f223f3e0472335ee8438b11edf1edb9e2bd09e78"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "c609b5f2defc9c2a005eec84945e678b157c082612ca8d4987866f48fd209cb3"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "e30f344fe190bb72a21de93cc7c42ab87e2171c9f8def2aa457ce6b3026c146d"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "c7be00456c40b3c1599181ba98977a8f149732ddb6e400c8b0019bebb02c1b56"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "2a196c783ab4a28cc1b9e6f2e3b6829d5c804ba8da1ca17d9a4d0b3473483dfb"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "fd93b70cd9530232ad60bb66a6dfdcf96560e5b65a7c83e4f14b905ffd807e86"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "fb8940b45374d085823df3191f4358293cd56a67810d55f2abe09ba4ab9b4432"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "d167d831cf8f2d7cad8488bd67cb6deff12e4a4f2500beefc463ec1a129d81d9"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "e1a8ada7373e1637b6f6bb56b33c6d79901240fcc71c17bd96786fed5935626a"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "baaf54acc725b386650aca0b36ad61e2f4421df71c263bc18435d91280278026"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "203a89bf0373c7c6a4b7a4fef81396cebcc65c714ff88a75688089a46e1a96fc"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "ef8f1ede35487c036c8a252b71c7bd841120e166098b70b7962f6889a6ab4f6d"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "c0e1aa00a50f76c2fcb8370bb0b9d9084b40b922593e4f6a5b18e67fe5c99350"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_2150.pt",
+      "bytes": 4583403,
+      "sha256": "1fdf3ca1c4db1fb910ac9efa70455d6a8174585ee124ea4dd1810067e4d6c0be"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_2200.pt",
+      "bytes": 4583403,
+      "sha256": "2229acc4cdfdcf034a8fdeaa73675ede38260f83d854ed09febc181240181f4e"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_2250.pt",
+      "bytes": 4583403,
+      "sha256": "e3148957a037de28e23b570ede8078867d579c6565a69f548a150b234000e9ad"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_00-55-55_terrain3_v1/model_2300.pt",
+      "bytes": 4583403,
+      "sha256": "aaaeb28553bc568c03282416a5cf4e78d8ffdce257e48c2ce24d23155969cdf7"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-03_smoke_rewardfix/exported/model_5/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "260edeff7bc09df1f2894702062b9bdfb525fe465c6c95320c79dc2084857fe1"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-03_smoke_rewardfix/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "adccb1f78e2826941a5f176cde4771f16190d6bf0eb8545c0c41bb3cb2544b89"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-03_smoke_rewardfix/model_5.pt",
+      "bytes": 4583001,
+      "sha256": "6fdc6954cdf8ca7cc4b90b8e4cb7d66708e42f3a9462d1b1330fcb25c3bfda41"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/exported/model_2500/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "87306d1c8c0e4bfc6b2b53d34b42f2243454ca05ef72f24178c108d99333e226"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "d2aaa71707aa9dcbec6174a64ea985c18228f73835e655019c7f1d21629c663b"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "52c80ac6c6a90ddfc621b1502896ab7c718a925751f8e508ceb6d566d5917d79"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "ae1489f42f7a71fc69b3ea69e7cfcfacb7df8d7b10a10450c1b2e1ae587136d6"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "d0224679bca79f7ff8deaa8d001e8527d0aab128da2a75b97917eb302200a003"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "d70039963ccb192e016ef8eb31e44fe6af53518c7e3b41acbac92d2444bfd027"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "abbb9db0e6e78578cae459d4e459ce02c1d3522f6e702c5bfa6f266988375bf9"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "2b5b3ebe50051aa47f9018e7d45d0f81ea0a5916e4b94ffe9b4f7b4dd9cd4dc0"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "16a7d1b132208ae20d4b1fe899de24690b2a808850b9b57f92db86de07862a17"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "ec0a1023e33a25b6796a30f162528562526790464476ee2c1b5fefdea77d20c0"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "2adc10a7cbf86bf157b3cfe5a88abc7c7364cf731b54af5e84bc59cd2e3bc0cb"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "1242e86cdd0b416b78317387a7914a33b427986328a97e41bc89ff72daf35ff1"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "15425a8d05b6ef2927200db001cbff9a3bc6218f8269e491c142137ba12b6f2e"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "880484cfe17b10c7eb0f3b3fbd1c4d8783dd7fd378b2dea8b7c9d9866e59ba70"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "5439cbde8ef400315c1eb0e4799fc3039369c4bb60b63514e252bcd964ac379f"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "273e73158521d8c53607d04aeab979e9c496a6d283f5b9a9490272bcfb3820eb"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "bb2c0a1df58a63a9530bf8c75955d2aa6a18f751bbe71ef9d9e4178f5f5ada76"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "3e78e6b81d3252a13c840f24645784c980c152f31986abd1360ec3e207d96cef"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2150.pt",
+      "bytes": 4583403,
+      "sha256": "c8b94db7e7649c5fcf30250c964e28f1020d64381ee0b7006457126898a7817d"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2200.pt",
+      "bytes": 4583403,
+      "sha256": "fee05e5dbae37a80602eb66ca2f9b9142b26c1e9a328e7862e4854f3a4010225"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2250.pt",
+      "bytes": 4583403,
+      "sha256": "d184cc673121b1a619d39ecabbf129b9cf1b0263d34d39a248c1fb1a0e221588"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2300.pt",
+      "bytes": 4583403,
+      "sha256": "3940c77d93aeae639fbd08fa11091d397d283edbfbc5e8abb8ab764357971b84"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2350.pt",
+      "bytes": 4583403,
+      "sha256": "0b184f752161c1fff3cd3eebae5454a8f9d76527eb3a6d85d418567b926727da"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2400.pt",
+      "bytes": 4583403,
+      "sha256": "2b302c8500fcee05bea0aca725f02ab02b6237c92f78a30d7c2e2ff0adeb2c1c"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2450.pt",
+      "bytes": 4583403,
+      "sha256": "e5a0838ec6cdfa9416134c688643d1c99671b8bb3dde6a36523cdffe22b76ec7"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-13-36_terrain3_v2_rewardfix/model_2500.pt",
+      "bytes": 4583403,
+      "sha256": "be2e7c387b17890406b2b1c28c61ea2aade50213dfb81e12910036d9e23395d6"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-00_smoke_lookahead/exported/model_5/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "77b431cb1747c502f2306984a9ec097103b45b813731013b670ef3ed7acb2a85"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-00_smoke_lookahead/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "6c3b85eefe3012a26243a5d91ef7984d008916c47c45d1758f3c2c963e8cc261"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-00_smoke_lookahead/model_5.pt",
+      "bytes": 4583001,
+      "sha256": "50d23d44312175df2bddd4effb53c8c867395c920ab0c94fa0f13f8785471e56"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/exported/model_2800/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "33a31cc6c11d53c94e652c25cdcec04dfc6743bc69fef1398877f35d6e2fbec5"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "149eba2e6d79a470a26c00ebe40e7e5f9b245a5c54bf5f99c1b8b61a5b2ab4e8"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "657cf6bdf6d04b6ba26653965493328ba1f374f413cd9c9f0ec339d5b43b2a3c"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "e44a851c1644997c48dbfb854afb5781679e9357367e96f575a0cba51d3b5d66"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "c39222d14cf7ba870eccda16fecab9fd1761682593caa5e6f08b430a55d6ea4b"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "9b2681fb5816f325c159d12ba10735979fa649fe7f55b628d3e45084259f026f"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "5a24f45292ba54104d59f0a062f950283914e8fbfe8e3dc306635da73500741b"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "10c96699046d546192f3cae78b7a0155e34f94c9bb98d434ae9fc0a0eae18cc3"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "ba6dead6aa30ee8b97784b70a67f9bfc4742231e588c69fef7edc968b10ee847"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "cb8b160c324df9079dc266a2c82496faf5457782aba38a02b418fb307c90ed10"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "5c5ac25beab5df70bf7b31cf97a6f900ebd7118b4a50d98cdd08f60d2b3e35e9"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "893ad41ce29571aba22104c03e6edc2a92e0bf8a3b05c99c0625cce139749268"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "7d31c32be0dd5b2d3d39612e71e4549de45b702ae3dc6f2096de022fbbe540c8"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "8508b4a8aaac08a0a8e246b3622a3b5731607b750345e4fd862c883f18a2d83d"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "6115117cdf4dee82f2a7c99d0dc82768eacfb697ddfbe98d1f2b678f40827320"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "84dcb1c52cbe996c35c4e4c3f3d481f9c11c16e310c778017243d9114c4aab11"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "f46ca320235477900dd1127073fb36a5118c0d36e47593e6e8520c67fd99e718"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "6382ea7689a0a2b30b8060b673c568189e8c81ff6d10a8d113bea2bd8a851bcd"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2150.pt",
+      "bytes": 4583403,
+      "sha256": "2d0c487f309b2344bb9425eebb1b8a6011cf1b94dab6a4f5eca2f869efc3fcc5"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2200.pt",
+      "bytes": 4583403,
+      "sha256": "1c9d9866bf34a173a43f38401666b82b5719e4fa168fd509a072839d223fef6f"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2250.pt",
+      "bytes": 4583403,
+      "sha256": "a88c7ab2de2d451a80dec18bb585ddfd6f907e7b016ea321575b6dbf106edc1b"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2300.pt",
+      "bytes": 4583403,
+      "sha256": "25a679e82c32899f4107a5b7def1531eb50378160d082f3088def2a49991feac"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2350.pt",
+      "bytes": 4583403,
+      "sha256": "4de7444a46b56b8703a7f009504a50e60090dbab78c76005330c4d8cb08fbc41"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2400.pt",
+      "bytes": 4583403,
+      "sha256": "ae5f83ffffc142a1a696f3d9b0e5ea489ac0f2917fc2bbba7e1c9c288e850ca6"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2450.pt",
+      "bytes": 4583403,
+      "sha256": "5ba12416b3ade403375ea217bdfaa91de89db91296ba42292e03eab1580f3da5"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2500.pt",
+      "bytes": 4583403,
+      "sha256": "2b8c98625a390097db08425e8e3cd58f2402a6dc3cdf13b2cf8b9f10f2150443"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2550.pt",
+      "bytes": 4583403,
+      "sha256": "231de517b9cdb0989db0a2b14e40d421e5c983094ad797b464ee31ec8cfa9113"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2600.pt",
+      "bytes": 4583403,
+      "sha256": "8ca74ea4c056622824adf73260c6a2e8acb691b59da8be0fb025022f76f30b5f"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2650.pt",
+      "bytes": 4583403,
+      "sha256": "6475702387ce5ac03b8fbf70c4c66a19178786a8dbf32a47e6c657c9292ac487"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2700.pt",
+      "bytes": 4583403,
+      "sha256": "e8be214698e4d9f6bafcbfdbc54642d3a509913aa7c53d8816809aa2449bb788"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2750.pt",
+      "bytes": 4583403,
+      "sha256": "65a632b0a040d4f367eefbcd81551b952c0aada7f0e6a622448b48a34f838db3"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-32-13_terrain3_v3_lookahead/model_2800.pt",
+      "bytes": 4583403,
+      "sha256": "db132a0b6133a35e5e346616746ae10d989596ddec6d63fd177f0bbbb23ca6c3"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-55-37_smoke_v4/exported/model_5/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "8bfdcea0b0f0228df5355471f950239bb070ac67a595429c0a7ed97f7d626c73"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-55-37_smoke_v4/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "cb4f4d923f6c035fae831695027cc3929fe91957f89054a32fa21d3ecdc60b3b"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-55-37_smoke_v4/model_5.pt",
+      "bytes": 4583001,
+      "sha256": "8fc6b2aa582d2d7bf24ff6b0bc03882ddf9f7cd42ca9a34d0a30ca54e6cba97b"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-56-01_terrain3_v4_ramp/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "91598e0b9908d1a7b3f7ac117beb968be512aad3cd80744aa33d69f868d9abb1"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/exported/model_2600/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "bc61699412370fa949301ef2c257775f0e4aa3f6cd7b2f725306fa4cbc7bf14e"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/exported/model_2800/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "7d535e2e563d9a764b99055ca98a38ba8df1665bcc670cdeeabc093e65f47198"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/exported/selected.pt",
+      "bytes": 774293,
+      "sha256": "bc61699412370fa949301ef2c257775f0e4aa3f6cd7b2f725306fa4cbc7bf14e",
+      "symlink": "model_2600/policy_1.pt"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "4721a3458a6ec33966de1dd8c9180f0579ba58d28a463c0ebbe80b43c5388e8d"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "8324d33a5791af3f808b995f8357f2cec834499d5c6e1fea6c23edb24c4831c1"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "c135282ed14ac9be91c61a71d734cc693f44d900cc28cad893524b21f34b64e1"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "6a8517b10748769bd277aced7772a82541ac1388082a99c199194132b5e8895c"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "1ccf65c506c0bbcb4645c46ab6af438c6432846c772c2be567a55fb45547af64"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "136356aacfad60ec1a0bbcf5c01622102c30258e04958164f6e0019c9ab208ec"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "832152f67c394cb5c7e9046f2ce765c23a0c4e5f9d84ed3ea5b948b6e3eb58fc"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "f6de8901d341a48f4b6ca02125cfe7d145112e3ab902cabd0f9b50fd729b7496"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "afc2caefbe023be0adc35176b7df261f2232bf62c0a60faf8cf9f28b8549a855"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "d19d7361dc23e72e60e51b2627912b178a1bf3288cedd4712e084b38abca115e"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "becf3c643cbf1f4301e6289158fa1455bcbcf932b2ef90c226b7dba9a3a5a74e"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "033f86f5ae497d2af598e83f8ca62a10fe832a09b1e1e33574a9378e1be886ec"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "037036ffa4ec30fe2e174da1d47a5774397d074f18d40211f935518f8028c3ab"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "cf6e0e50ab1f650999af79eabd2a873ab63ed0ddc6a86ec436635d5f4eaabc39"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "64302a81550d8589265c7dc15075b73c521a7b3aaeb0284dcce4d1a25a9bcbd5"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "e59ba74ed1186a65a01cb99d88744393d418dd01e961c901106120a22f0d0cfd"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "4d21f98fdedf7c5a63c0f97c8ce439884b154324efc77aab192f1f8936fc203b"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2150.pt",
+      "bytes": 4583403,
+      "sha256": "f7edb59dac643a3828b22cbcf3cfb9ced61fa80621b8adccd76fd4f2e89b96b6"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2200.pt",
+      "bytes": 4583403,
+      "sha256": "020bc2c9e544cdfd5c4f016065221157cc1810a9bc41f2ca1b4f4d5731d41693"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2250.pt",
+      "bytes": 4583403,
+      "sha256": "f23c5a155a5d1018624e2a28b7cb19b8a1949104b4c9283a0215a8ce4be5d08c"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2300.pt",
+      "bytes": 4583403,
+      "sha256": "b6cdef94427b86d982efed3a1641af44f47cea127a49a62429936f1010e1f930"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2350.pt",
+      "bytes": 4583403,
+      "sha256": "878e89b86f0219d1ed403821ad838c7fac524443e23cce3bacb1fc5dd21bbd02"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2400.pt",
+      "bytes": 4583403,
+      "sha256": "3230c9eaa22bb8b9ad4a86ba67e529f0d3f8398a7a0270209dda60d0b924da7f"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2450.pt",
+      "bytes": 4583403,
+      "sha256": "27ee0c4c8b54841cc6ccff647fec54803392d15672da226a36204a9a1d6e21ea"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2500.pt",
+      "bytes": 4583403,
+      "sha256": "08d3c67330c8c696ada42082840569b0d3877644d052ea7fbc95facbe17cd008"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2550.pt",
+      "bytes": 4583403,
+      "sha256": "5a1877535d4c042e6f4730a805b694f1e46dfde2ef80e11ae848aa249ed94ce3"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2600.pt",
+      "bytes": 4583403,
+      "sha256": "5ce3773bd147f4acba0a6c781837d28419b77bc8911a49475c2434090e6ba2dd"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2650.pt",
+      "bytes": 4583403,
+      "sha256": "b8a742a44c6eb09810ea93115f3c9f4992538c54c202d815c1b148f3e407c7a0"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2700.pt",
+      "bytes": 4583403,
+      "sha256": "285321aa94e54d74267a1a156df3d55496688a9919c79fcce6153da9c931b330"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2750.pt",
+      "bytes": 4583403,
+      "sha256": "f55dc213a4981091006781c71a9e0aae54a5822df63f7409f9078440e99f31df"
+    },
+    {
+      "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/model_2800.pt",
+      "bytes": 4583403,
+      "sha256": "6a4bcc7906b7b8ca916bd62e60a252dcfd3eb68faf9d242e87401dbe3d1876ce"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/exported/model_2300/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "585e6f12954d6f23a59fa906ba04f77e8f6b000b6cd450411a1b15c6a4352e70"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "401dcc0f64514fe7cedd1dc7da3850435ca8b37e6a76bb51c8790e983c53f615"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "964f28528df26046ca4e5fa8af8080dfa79ce398be14e28e8a542a095094f21d"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "49e24d95305acfe79ff3e474b824d4a584c6ffe749f04e649ba67899299809a2"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "2e915bd7e8cab5ba75d1ed5337677b811cb32f27ff1d537f5f8b680dfda16c45"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "de6e8a65abf2caf60df38ae0bd9418eca9729ac08ae4e35162996b73318d4777"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "4c13782dd5a0a74af2cea6f2748c78d7d342c1aa1bb15c11d194b0b18e867d36"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "435817e6c0c66e188639156b6ff40966dfdb802a70219d99baf92c81f270b9c6"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "21f436c4e999657f74c42899d4a471b921a5bc047a380aa06ca195d01b04d289"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "a40282bca771caae5a0e1cfd5cb616c767bc5594d8559472cfc73fe576fe9011"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "af1cffe84c6f0dcb607f23d54eefa12d678507170ff7d345e3823f21594a912e"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "faa2c86cfa8ea1c52515024abd475ce188a03ba06dd9d06f91aabf59f3017cf0"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "725b07a6774c9ec508554dc57718bd82e3c738e48184c38e9c6f64a6a54ffbe0"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "02793c4e1ab9e227f30fe90da040c15f35aae288a38149f7231ea0d31293448c"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "f1567234bfede5487c6849ba8a87a6f3a7bb4a0db892816e8c2ebec0fe3352d3"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "af19fc665a91062854e2837bfd7d22dcf779d973f3b3f82ee1096783390f4219"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "557b8fac824df56521d0e474b5fd88f9a5442ba0b62800b2774fd294070f208b"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "f6f1e48f3d2157c0de3da4a60fa760d54040765e03363eb93f35d7528df2f345"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_2150.pt",
+      "bytes": 4583403,
+      "sha256": "e59c1d5e6d863b9e5fda79f5548830c7c554e3c24766a849319839f1f48e9fe8"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_2200.pt",
+      "bytes": 4583403,
+      "sha256": "059cdfe7f8e62d36efaf99481a30e2f3672f757e234ead0639ea9bc8e22a9f89"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_2250.pt",
+      "bytes": 4583403,
+      "sha256": "d7cd3575f6d82ff947d0a5a46f2d638c89a0b577dfe54b9e6137128e07525240"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-25-59_terrain4_v1/model_2300.pt",
+      "bytes": 4583403,
+      "sha256": "8762764e113a2b5cc9cba4c10cec9a9747bd0d7bc3e1e59d3718e955b8e39a3a"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/exported/model_2700/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "9a63f1036568e68bad581cce79e28c8d7ad1b3259e88f13c27c4e6602c3fd9aa"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/exported/model_2800/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "ae3bf2daba9553c837e7103f5c5434f8ab5e25d21711f27f7c7e24901eaabfc3"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/exported/selected.pt",
+      "bytes": 774293,
+      "sha256": "9a63f1036568e68bad581cce79e28c8d7ad1b3259e88f13c27c4e6602c3fd9aa",
+      "symlink": "model_2700/policy_1.pt"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "ccb378263daffe076477444babfc4b88c06b3b30998a8e0ede9516423aa5fd10"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "7822ed4508712a53c7d0f416cdaeb205869d00bebd161ed302ceeb4342e91bf1"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "4e9514db89e0c314bcffc202446ca660670b6e066d2ba2ba7c6409e4468e2d4d"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "5972cd05ee4e0fb4fdb91cec6cb3119eac0e0d62c41eefd6ae2ba36098b12751"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "6e94fdaa173d3bea448147d21fb6e8883e62430671357b0223f32131b21aa382"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "636e048d98d4051e6fd232f89a4dc7f86da6a64f3b979286a22716be5f86588a"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "6ba395839ec55b92fda69e762d1c1bbf71da687dc2cff8ba47a59072d2c7aff6"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "be67c307737893c92f7e5cd5302a9d4be87ecd486e99c419e9014f73941aa463"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "9e6f767431b5b6c65e000cf6421faceee23d3da2bfd0ed311ab9b6a30441214b"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "f862fbc13ceee3b9b3ea8a468cc0c157099d3cb8033fddd81d449724e97d4bec"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "334cf0ac235eebebbc2fefe69c44c69bb7bc39f684310d848783054b3dcaf214"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "3c546054576fa95763b82391e982c939950542b895328bd50c21ae1a72e16afc"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "e1b8cbfcaf266cb622b2db6ea1eb8349a82744a911fbbf0787df17a80bae8a9c"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "01ede366e5e4397461a2ac1eb10ae9f16de1e5e3cff638766962d56593d1e9fa"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "e7db512a7e550f07a416c9ebdefe5446c77b63e21d89cf46d45d8d19c98d357d"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "c1237d2f71622bbc6e630f9545e390f86da3faac04d9d7f253a06e7dad96e84d"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "c701d4e5d74bfd1a8188c47d79696cf1f4a2806f4dc124856285a60d8f24353c"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2150.pt",
+      "bytes": 4583403,
+      "sha256": "3dbf42c0b88348190000c3e8abf8f7f77c8369d173792fa25304c8199a7aec63"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2200.pt",
+      "bytes": 4583403,
+      "sha256": "c0b800ae2eb43a20e95f1bc8fa73f72bf3482d0b0dc0fe40e729d326e89c8c29"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2250.pt",
+      "bytes": 4583403,
+      "sha256": "a1b1eb11bd53bb48ef0411526c24e3be4a8737a4269b612b600e18e4f8c0d900"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2300.pt",
+      "bytes": 4583403,
+      "sha256": "43584ed57a6bf9860a408dbda2c13903f9448686b6a0bf2ffbd2c3002e1384fd"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2350.pt",
+      "bytes": 4583403,
+      "sha256": "1784f6e4e95a69e6a699799572ed8c0dc0a40941ca92fe4bb8bdc720bdeb5ea1"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2400.pt",
+      "bytes": 4583403,
+      "sha256": "289afceb277aea65da2f8f3d8ccc4e540c00116f43093016f8f2905fb3c19035"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2450.pt",
+      "bytes": 4583403,
+      "sha256": "68ed1e98c0bf3fcb07f83968174f4043dc87b7321499edd1b7358311108e2a30"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2500.pt",
+      "bytes": 4583403,
+      "sha256": "279706b62b6e2485a0592567912effda0f331cb07f5fb5dad60da6b24cf387e5"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2550.pt",
+      "bytes": 4583403,
+      "sha256": "beee01ffc04cba2364372618e375e0e02ab115d747ee46dbee7710ae1f7f9910"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2600.pt",
+      "bytes": 4583403,
+      "sha256": "15e2a53a3271ec0520f98ed387ec49fde48183a52c8a8f784602d89ac5b81769"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2650.pt",
+      "bytes": 4583403,
+      "sha256": "d34748649873f6dd8ca676ed3216af3eb91fc652bdf529f9f4f618dd4018b713"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2700.pt",
+      "bytes": 4583403,
+      "sha256": "0d4b4ef09664a57f1ac4e8167e6685e2a90db43317b767c578566f2dfe9204ce"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2750.pt",
+      "bytes": 4583403,
+      "sha256": "de4a2592df2e629a04cc717d07e92e05815d261b0efffbbda5b4fca6d6b8a3f7"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/model_2800.pt",
+      "bytes": 4583403,
+      "sha256": "e11d5fe6ac9754441acdbdb40e594da0b7369468708237d133e8609964c5a81a"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-53-43_terrain4_foot_smoke/exported/model_5/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "7d377aeea95a36afd000dd3e501bbb1bec94bb09420d79c1a946251ac6ce9622"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-53-43_terrain4_foot_smoke/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "75dad8a1a1906c650722840feac06aaee000a349771dbb307f136ab8f193e8e5"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-53-43_terrain4_foot_smoke/model_5.pt",
+      "bytes": 4583001,
+      "sha256": "b80b8c14cee7d04c1b107a639b0efa6690f62ce02de43a1b2e416801875f75d4"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/exported/model_2100/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "d1f5641c4ee14dd4089d65c25b3def7355519e87ba2dd0406581655ac1fdaf9f"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "85e289f66890ec1ce189ef5a3acd12f9ab57c5c751174e7f359ce03a101127f9"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "666731c4772bf2eb6e0cd5991325bb1cf9fd1a762beca04080dd6bde3255d559"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "8ca1fda097c38abb3054ff07725d277ec6b097fc95ccb3915af122ee9957a653"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "5a1a85382a66f07e71bb8ade8294c0c400ddd7a2d7f2c8c318e349f74f4f50af"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "35b440b74d1bd013143ab9a0c1a654d43344bc43ddcef88883ca798bff323c93"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "b6a7c4a50a9b1d691ee63a301c85acc9e585dab47d458db640eac60c7b60f1e8"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "902cfd155952cded423d69acb91baa9e10957ec41cc4f445de6a428958387bc9"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "b9392189ab628285d9a7300932d4abedc149bee1edac32514407277c920a6d9d"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "9b0865aa82013277957dfcdebb320ba8c33693f1fd1155671707abd269660e77"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "6270e0e6b0328eb2e809ff3a0b17e936411a6acb4f6f46691ce2fa757955965d"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "d1c97829ca49b0b0da3d6ba7fa7977c96eeeca82b5bb493985a5ccd5709aa86e"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "91883116626b08a3577115d814205848050903c65f9ba46c137391c867529476"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "8b097742e24086d4311fd53e79d7e893814ef37422b6dabc79f0763bab03da97"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "b590e239a34f764f3b3405de0a0db57168a52fe42bac0b10c493b148807cd0d9"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "00c8506f7c131ad8eb08ff9684618a09eb6513afcc9d3f539edc4b3a96f11198"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "2b06489bfbba5428eab25c3d7a2e30045d6d40d6bc39d3e7f79a16b15a2223f7"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_02-58-53_terrain4_v3_footprogress/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "8f76da9281210e0ce2754427cbd479fe6cd1b4297c4102c905ab9de841633842"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/exported/model_2100/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "c789a0d4a92272c10c49b6bfad350f6e5e0691517a684b515a700c3073927679"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "3aa43135b8cefddd17b5f6777fc2f13d22f3f55b7ad3f6398e0510e3c5a4289d"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "214fc7d4660588ab0c2a91fc73ba9119bf7df7cd295e81be56a70bda419d0679"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "fe717cea8b39c6a06a7cc741e908f4b7dcfddc124bc3bcf148a848a4b9c060b8"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "b10668b03ade5c26f175f307bd44b2471e5d9245863d24db58ee7ebe3a76f280"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "3d51188db3d2548364e62ed498be793fe64af7070f27bd55602b62c174347c8e"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "9f043d1deb283968fa074a3099e7db6a27a24b3a870dfadc5e67286e0e4960de"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "6bd2f995ca3433d26df0fb9c684327b5e82c8056691b4c12533e4346b02d1932"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "f8d56abcf5d82a7721b30b1dad9c12532364aaa74a13fbecc5810780fa9bdf14"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "06f2a970a84bebaabddf37ae9a666704398092f5b0390f3c4e2aec342ebb68fb"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "1669e516042ea1c9070ec1c54cb7a256126cc538268bcdc8c39ee9c0ab2b947a"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "5545a7cf8ec513f93883f077e22a9ccb49946ac55dac3e07663af9d913d81465"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "4cfd12a8384d9edecfd5b8eda7f09bd3ec7f07daea5d718bf526078603e55d1b"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "60e257f9e516b411560d348eecad34201c5cff4c188499cd574c41f1810feb5c"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "ce98ba41c0c0bb98e84d913620bbe767ec9f5faea8a27605ea8f9b58f62abddc"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "87d21631537de557090da840eee539361b18f98cefab1d631c87d8f4443a5923"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "b07aaceee719dbea3397853da7645fdfd16e90e312098460fcb915ed65661a14"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-11-57_terrain4_v4_stairfocus/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "d153f724eb22dda8fe52cb50a24a7b7e423163009c0b67a08ba0f07b49e54b20"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/exported/model_2300/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "217ef946ed065224f8e0765d74006a68de929d6e86fa9e746e8e548a2e8d059d"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "f3d9922304bcaf871671d97f6e651e87111ad714e45088744756c320ec20070d"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "36fe569716a7fdca8e1f487101f95de7e5276fa427b04e8eea819da1b7ce2f58"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "23a478b970bef150fac85dcaee1ad3b8f0397bd63146b64c9635a86cc28850e0"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "58d5057175b1145847083dbb8a0616e714dc3ca3573290c8f1b984055b19abbe"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "998415acb9ff8e0954f74777ca6e48051dd98d49cb741fcaddc69a5c23be31b7"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "bdab42c5abf96ead62ee9e003e430cb7c259191bacf86878cb875cd06bb95330"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "fdbb905f132b48694a344631c521bc7c3138d189ff6450f78f10b283bb141963"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "e8fe554922da36fdfc32744784744ea848e683956c58367b9c8ad25258c3c211"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "211aad97bd9a618402740e301db8fce5ff03eaf06eea9fea88525ac9e9e89c2b"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "6253acc4077836fdedd7386a6112cb2530165f966ec62165e015423bade9f35f"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "0ce5751d6527eef44c6e60274db6e69132bb51bc958427c3b478d0bb91965e98"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "c68f5c9b4a70c442f2475625998e47134e4491a748222d2011322a09dffd25a2"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "175e4b952657cf731bb8d71056d1804b8fd4f5d2a3c9e9d136be28e719586413"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "d17d51fece9d05550de389027a152a4d85cbc0344820aa79017f33a65ff08edb"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "81626fc57461f0d25f68bc96eb9e7e7f4d67af980505b1067c7e1d2770d485c3"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "5ee22d27d63a1cc05e6ffd6fecffd8447e10658da005d5c82ef2e894f61ed9bb"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "e6d76f21b1f6eb71b9d73c6156ad7b7a97819690ebd18ceb14b28f5616ac0616"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_2150.pt",
+      "bytes": 4583403,
+      "sha256": "4d2ec7cb75695900803a767f276cd79cccfc4e64a7d173321e00e1011defcb5b"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_2200.pt",
+      "bytes": 4583403,
+      "sha256": "bec8297f8bccb6e5e585387aaa2989b340ebc6b3a923bebdc361a0d1df9664ca"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_2250.pt",
+      "bytes": 4583403,
+      "sha256": "545d74857e5ce52da06edc6e15cb8acc736fce641a4be0363c50b5ca9922f559"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-23-03_terrain4_v5_clear24/model_2300.pt",
+      "bytes": 4583403,
+      "sha256": "7f3010123372d39a5d5860fa331c4b579120e6b3387444a8cb91f6097408d9ac"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/exported/model_2100/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "9498188ee7a3dc1eb7a57a426b72eb081b5cdc11b239717d82d9bd78619417c6"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "6ecbb076caaf76503df3a7065a17e311fbf6f194770a60f0fb95c0445bb0433c"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "8b81a39c368970a548e6b705daa933085d1a07f7516625d59385ea90a5487f61"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "8ed55bf8004dd5b6bb8cfb3cd4b914ccff1a9c6fbc6e3b4ee74bed30313b64e1"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "db100a7751c08b46d54295e604064df214b4a7e0621fa38dbc8493a5c1d274d4"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "acb8980974433cfd802eb062127b3e5b3a9d642ac2d70ca7c9812411e0b18561"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "c7302218e8d284ed94a216b6bad3dda981df9792dcaaf57d1afd1a0919904982"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "48fdcf78db7ebf2d65cc18c0b2da306b890b578a1b1d2f58327b3756c6e13603"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "774132923a45b675a8e5883d76d8ee73782c728ee19cf34467984ed74e9a041e"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "871cc159ff88847823a4f964d425a0ddd73cea1f25d98c4417ab9b727a6e20fd"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "865e57bb40bf9f8cd28ea6d539b8795df046be5cea48dd6a11d8c1b6c79a7ac4"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "f6e42ae6ba206f5c94dfb5c6ef4707b1d0e50e045d446a5ac3dc0fd674f46daa"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "564a9500f63a7b486db94c11d0a1594e8a271f59666e4c6f17ac09333d797082"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "ece532d89ecda0eb070becc0828d314cf14f24d31777f2a5a7ea3518562d6673"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "7fb7171a5e3fe2a6df5978dc540783750b55fb5cfcbf332c255b2b48642386de"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "27470aa3945a55248bc92c396ab47c248bab5a64e4a4050f5a4286d362dc0481"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "68566653764afabfb4fc152a55fba0904c47bf580bf6e4b50b03a70d4b50c499"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_03-37-38_terrain4_v6_clear28_nofoot/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "23ac94f4b66497750c5738226a1f1548968d62fd52b1f54c16560e9e67c37ad4"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-06_smoke_backward/exported/model_1304/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "c8b0085a3b73baed6b9748783222c9bf11403d7ae5480414b07244eabb7fd5af"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-06_smoke_backward/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "53d4e1474f1853369a0d77c7f43d6a92886bf0e8e9110cddb35aa9bd9e949431"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-06_smoke_backward/model_1304.pt",
+      "bytes": 4583403,
+      "sha256": "c1f61eebdd521dfb2706f8fa3e6b78243ae5de03bd110871c18919ce67898be4"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/exported/model_1900/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "de20c44fb5462440f4e438b0ad5e0f9ab6032bda4848e65978587a89aa435995"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/exported/model_2100/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "ed5056a543dfdbe2532ed095c03089cfd86fd8fe1fb664ac44ca03a7813224c6"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "ff794917ac85c730b2276d7dd44385c6d0c34815067368d044f3bb7796575790"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "a4a71d89a163e906a59f9e427f8093595413d5ba8eac85d743c2991db0fc3ea4"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "152c256267c43fce1852576cb75ace71e6618d7d24dc6a84dd1dc09553a218f2"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "b72c434c6d689d8ea7b16a5bb6e3d9450b670b1efc9dbdb96dc31cfac4902757"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "6b28ff7f1f1ae334dcd7774c17432462e99691e49ddd9147173c8f8187c98174"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1550.pt",
+      "bytes": 4583403,
+      "sha256": "171e3cdc1667dded66aa9f86d87651457d0f1ccd8395bb128426a420da570491"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1600.pt",
+      "bytes": 4583403,
+      "sha256": "7c6569a09947d9a6f100475432ce16d04802bbc7da76428da14b4d003449f63a"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1650.pt",
+      "bytes": 4583403,
+      "sha256": "d827db50943f7f19433918ef94048c48b7f6cd951cae4b8fec7af4a5f3b6780c"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1700.pt",
+      "bytes": 4583403,
+      "sha256": "88e7e7bb3411ea8662dabe8ef42fcf5689fc319f879ae3dab8d6464340771f15"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1750.pt",
+      "bytes": 4583403,
+      "sha256": "cf1dc979b05af800d4b48136b5a61030747b5cf033b382061bf733628aca8020"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1800.pt",
+      "bytes": 4583403,
+      "sha256": "c44415c6493572fde7bb049ab73e5a510b60d37bcfca70a14cc117ac39651344"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1850.pt",
+      "bytes": 4583403,
+      "sha256": "cdafddbf82840dcdf8648b452362bb6b65c0e85336a115c660876667155c5575"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1900.pt",
+      "bytes": 4583403,
+      "sha256": "c186e5d4b4778dd85a21f06cdc8ae36505e81ca5b6e7c65a73cb220f0c6db5cc"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_1950.pt",
+      "bytes": 4583403,
+      "sha256": "eeebb963d2c81e0463aad7ee53b8a2fc0b7de6e103c8be28a3a108b865f7e586"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_2000.pt",
+      "bytes": 4583403,
+      "sha256": "148d2f3504156f64ab86050a7a83d0c72fc980eabba589a97c9376bc9fbce887"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_2050.pt",
+      "bytes": 4583403,
+      "sha256": "f06a693f5f8dcef89e7fcb6b5d157db620e5ab30b9350b20327977acb86f70b1"
+    },
+    {
+      "path": "logs/go2_terrain4/Dec16_04-00-18_terrain4_v7_backward/model_2100.pt",
+      "bytes": 4583403,
+      "sha256": "be5e98cbd423a48f3d9fc4478572b574ce670e4c5635ac8111f724f7b6734db7"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/exported/model_1500/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "af51beb80b8d8fdcefd188e2d2a6871365cf44104f6667dd66128865073a5d11"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_0.pt",
+      "bytes": 4583001,
+      "sha256": "000565980c0336121eb00fe8d3807bd9c915fb5a7e077d789f115e3816bdd870"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_100.pt",
+      "bytes": 4583333,
+      "sha256": "f92ed4d6b8ec2cdca2201deed8ed29be458c7fdb4ef82ce75997b6e75f4bb46b"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1000.pt",
+      "bytes": 4583403,
+      "sha256": "184227afc530791a599f1b35a2b10fb4496b2bc23967ab74abb7076c3bed8dfb"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1050.pt",
+      "bytes": 4583403,
+      "sha256": "a67c8acd3e82bb4759921ed190ccddfbb959c2d3d70c470780e27c3f89471047"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1100.pt",
+      "bytes": 4583403,
+      "sha256": "05cdd3aefeb442445b7abc1c992f23eb3a7edca61cabab6a2978717d46bbd785"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1150.pt",
+      "bytes": 4583403,
+      "sha256": "ebd77c3d164147e3fe82001e321079faf3a5520c4c8adcffacdfa6189fcf87e6"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1200.pt",
+      "bytes": 4583403,
+      "sha256": "10648e3a0ce12e88cacc542f536b95c99d138578d7acea48e277458b29d24950"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1250.pt",
+      "bytes": 4583403,
+      "sha256": "fa31e6db90b4d494b9fe80371b84b5bd0135e605a8989aae754a54385f7a38fe"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1300.pt",
+      "bytes": 4583403,
+      "sha256": "454120fcaeefc79190687da7759fcaa988aab7254b446e0ca54efceaa6ae2fd0"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1350.pt",
+      "bytes": 4583403,
+      "sha256": "28458b5c72e26418d88965147827e6a261baf5f3ccd6f62783ba77eb55bc9560"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1400.pt",
+      "bytes": 4583403,
+      "sha256": "a157683dc96b68b8978765a1ee5a89827d897ba2c77cd818ad4f7e11d94fb653"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1450.pt",
+      "bytes": 4583403,
+      "sha256": "34bf0a458dc132210fc65511fa8fa58862ae9841619c65ad2b8f8b4e34b1f962"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_150.pt",
+      "bytes": 4583333,
+      "sha256": "606277099896cafb06277b2f5b241a73585848480ff11181adad9eff7a2f43bf"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_1500.pt",
+      "bytes": 4583403,
+      "sha256": "ec1564fb2e36fb0d1aed8b4a4fc23a1f2df0248ee8208c49b5d3272a5fc1c1db"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_200.pt",
+      "bytes": 4583333,
+      "sha256": "44a99b70864e0a5562f5a1097f175e274edf75e7f05f33f31571bfb88832e96a"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_250.pt",
+      "bytes": 4583333,
+      "sha256": "a4b6878243499456587d91d68fbcaaf224020d86cabbebf955794467fe6d3d59"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_300.pt",
+      "bytes": 4583333,
+      "sha256": "91ed63e3ebe15addf99f077de59ef17abb37c1c229fb90e18bdaabcdc8a6c8fa"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_350.pt",
+      "bytes": 4583333,
+      "sha256": "2abbb05d8a63b2e1dec842d6c0a3b8bc1871b57cea12d657ce235e9818c9d37a"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_400.pt",
+      "bytes": 4583333,
+      "sha256": "3801abaa5d57ce6770499902b3d92df0d4b040976d0402ec83785c8029c61895"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_450.pt",
+      "bytes": 4583333,
+      "sha256": "5666bcf31b4d788420191a78d3a633bb42b33a66c12b49f36d9f6ecec1fc6de9"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_50.pt",
+      "bytes": 4583263,
+      "sha256": "44c70e9c13844b7426bf4706d254d28d6998e415ee3c3ecfebfd6d9c19f3a41d"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_500.pt",
+      "bytes": 4583333,
+      "sha256": "420a6533ed455adfd1a4a89d78bb754f5e6e00ebfb70f8ad16d084dceae570a5"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_550.pt",
+      "bytes": 4583333,
+      "sha256": "56f1b819385e37e21dc36fa4d3473d7ade115b1778f15dbfff727c83ff523ed4"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_600.pt",
+      "bytes": 4583333,
+      "sha256": "761ae319c7a43babce4979687abb6073146eaaedbe88808f7733f87d2ee62d89"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_650.pt",
+      "bytes": 4583333,
+      "sha256": "a68f6fc81ed269fe9309ede74459278416e443950b499af3011458ac9a24c692"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_700.pt",
+      "bytes": 4583333,
+      "sha256": "25ba91c4c295b3f28fe8aecfb4f2cfdab05a15aa0e5ad92a6743e011eb4c18cc"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_750.pt",
+      "bytes": 4583333,
+      "sha256": "20935fea2865b619e944a317bf4533d6c0d0668bc7f8a0c2177902c0feb9cd62"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_800.pt",
+      "bytes": 4583333,
+      "sha256": "3533b05582c2718140f4548cfb933ed9b912728d4ada9889eba3748f4072c915"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_850.pt",
+      "bytes": 4583333,
+      "sha256": "1bc8c3b3a20a0f354aae76f13494dafbbcf127b977c425ce1184291644fecae4"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_900.pt",
+      "bytes": 4583333,
+      "sha256": "297ab7186e8643419ea834ed314afad515bb70cea0f10e7abb3c14680f74501c"
+    },
+    {
+      "path": "logs/rough_go2/Dec14_17-04-26_original_flat/model_950.pt",
+      "bytes": 4583333,
+      "sha256": "11389697f2ec2745fef554cd53bd5546513711317111df431c2b31bcd6a111d3"
+    },
+    {
+      "path": "logs/rough_go2/exported/policies/policy_1.pt",
+      "bytes": 774293,
+      "sha256": "1648d95ccd7e09470b096d99514a8a6cf5a82ea6edf3596916439c17c560b4a9"
+    }
+  ]
+}

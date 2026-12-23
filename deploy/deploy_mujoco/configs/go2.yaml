@@ -4,7 +4,8 @@
 # Then run:
 #   python deploy/deploy_mujoco/deploy_mujoco.py go2.yaml
 
-policy_path: "{LEGGED_GYM_ROOT_DIR}/logs/go2_terrain/Nov12_19-35-04_reconstruction_acceptance/exported/model_3/policy_1.pt"
+# Written by play.py --task go2. Use --policy to pin a particular export.
+policy_path: "{LEGGED_GYM_ROOT_DIR}/logs/rough_go2/exported/policies/policy_1.pt"
 xml_path: "{LEGGED_GYM_ROOT_DIR}/resources/robots/go2/mujoco/scene.xml"
 
 simulation_duration: 60.0

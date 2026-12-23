@@ -16,4 +16,4 @@ setuptools==69.5.1
 wheel==0.45.1
 
 mujoco==3.2.3
-pynput==1.7.7
+glfw==2.11.0

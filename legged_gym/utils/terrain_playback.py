@@ -1,162 +1,164 @@
-"""Frozen ordered-map evaluation; never constructs a PPO optimizer."""
-import argparse
-import hashlib
+"""Terrain-curriculum playback and fixed-command evaluation.
+
+Usage:
+    python legged_gym/scripts/play.py --task go2_terrain --terrain-level 2 \
+        --terrain-family rough --cmd-vx 0.4 --cmd-vy 0.0 --cmd-yaw 0.0 \
+        --play-duration 10 --headless --report report.json
+"""
 import json
-from pathlib import Path
-import sys
+import os
 
 import numpy as np
 import torch
-from rsl_rl.modules import ActorCritic
-from legged_gym import LEGGED_GYM_ROOT_DIR
-from legged_gym.utils.helpers import class_to_dict, get_args, export_policy_as_jit
-from legged_gym.utils.task_registry import task_registry
+
+from legged_gym.utils import get_args, task_registry
 
 
-def terrain_family(column):
-    if column < 2:
-        return 'smooth_slope'
-    if column < 4:
-        return 'rough_slope'
-    if column < 11:
-        return 'stairs_negative_center'
-    if column < 16:
-        return 'stairs_positive_center'
-    return 'obstacles'
+def _summary(values):
+    arr = np.asarray(values, dtype=np.float64)
+    if arr.size == 0:
+        return None
+    return {
+        "mean": float(arr.mean()),
+        "std": float(arr.std()),
+        "min": float(arr.min()),
+        "p5": float(np.percentile(arr, 5)),
+        "p95": float(np.percentile(arr, 95)),
+        "max": float(arr.max()),
+    }
 
 
-def checkpoint_path(args, train_cfg):
-    root = Path(LEGGED_GYM_ROOT_DIR) / 'logs' / (args.experiment_name or train_cfg.runner.experiment_name)
-    if args.load_run and args.load_run != '-1':
-        run = root / args.load_run
-    else:
-        runs = [p for p in root.glob('*') if p.is_dir() and list(p.glob('model_*.pt'))]
-        if not runs:
-            raise FileNotFoundError('No training checkpoints in {}. Train first or import the original run.'.format(root))
-        run = max(runs, key=lambda p: p.stat().st_mtime)
-    if args.checkpoint is not None and args.checkpoint >= 0:
-        path = run / 'model_{}.pt'.format(args.checkpoint)
-    else:
-        models = list(run.glob('model_*.pt'))
-        if not models:
-            raise FileNotFoundError('No checkpoints in ' + str(run))
-        path = max(models, key=lambda p: int(p.stem.split('_')[-1]))
-    if not path.is_file():
-        raise FileNotFoundError(str(path))
-    return path.resolve()
+def run_playback(args):
+    env_cfg, train_cfg = task_registry.get_cfgs(name=args.task)
+    env_cfg.env.num_envs = int(args.num_envs) if args.num_envs is not None else 1
+    env_cfg.terrain.curriculum = False
+    env_cfg.terrain.fixed_level = (int(args.terrain_level) if args.terrain_level is not None
+                                   else int(env_cfg.terrain.init_level))
+    env_cfg.terrain.fixed_family = args.terrain_family or "flat"
+    if args.terrain_seed is not None:
+        env_cfg.terrain.seed = int(args.terrain_seed)
+    env_cfg.env.test = False
+    env_cfg.noise.add_noise = False
+    for attr in ("randomize_friction", "randomize_base_mass", "push_robots"):
+        if hasattr(env_cfg.domain_rand, attr):
+            setattr(env_cfg.domain_rand, attr, False)
 
-
-def load_actor_critic(path, train_cfg, device):
-    checkpoint = torch.load(str(path), map_location=device)
-    model = ActorCritic(48, 48, 12, **class_to_dict(train_cfg.policy)).to(device)
-    model.load_state_dict(checkpoint['model_state_dict'], strict=True)
-    model.eval()
-    if not all(torch.isfinite(p).all() for p in model.parameters()):
-        raise ValueError('Nonfinite checkpoint weights')
-    return model, checkpoint.get('iter')
-
-
-def configure_evaluation(cfg):
-    cfg.noise.add_noise = False
-    cfg.domain_rand.randomize_friction = False
-    cfg.domain_rand.push_robots = False
-    cfg.commands.heading_command = False
-    # Keep curriculum=True during construction to preserve the ordered 10x20 map.
-
-
-def place_environments(env, level, column=None):
-    env.freeze_curriculum = True
-    ids = torch.arange(env.num_envs, device=env.device)
-    if column is not None:
-        env.terrain_types[:] = column
-    env.terrain_levels[:] = ids % env.max_terrain_level if level == -1 else level
-    env.env_origins[:] = env.terrain_origins[env.terrain_levels, env.terrain_types]
-
-
-def play_terrain(args, options):
-    cfg, train_cfg = task_registry.get_cfgs('go2_terrain')
-    if args.seed is not None:
-        cfg.seed = args.seed
-    configure_evaluation(cfg)
-    cfg.env.num_envs = args.num_envs or 100
-    if options.terrain_level < -1 or options.terrain_level >= cfg.terrain.num_rows:
-        raise ValueError('terrain-level must be -1 or 0..9')
-    if options.terrain_column is not None and not 0 <= options.terrain_column < cfg.terrain.num_cols:
-        raise ValueError('terrain-column must be 0..19')
-    if options.duration <= 0:
-        raise ValueError('duration must be positive')
-    path = checkpoint_path(args, train_cfg)  # fail before allocating GPU simulation
-    model, iteration = load_actor_critic(path, train_cfg, args.rl_device)
-    export_dir = path.parent / 'exported' / path.stem
-    export_policy_as_jit(model, str(export_dir))
-    env = None
-    try:
-        env, _ = task_registry.make_env('go2_terrain', args=args, env_cfg=cfg)
-        place_environments(env, options.terrain_level, options.terrain_column)
-        env.fixed_command = torch.tensor(options.cmd, device=env.device)
-        env.capture_evaluation = True
-        env.reset_idx(torch.arange(env.num_envs, device=env.device))
-        env.compute_observations()
-        obs = env.get_observations()
-        if env.viewer:
-            center = env.env_origins[0].cpu().numpy()
-            env.set_camera(center + [-3., -3., 2.], center + [0., 0., 0.3])
-        if options.fast:
-            env.render = lambda *a, **k: type(env).render(env, sync_frame_time=False)
-        n_groups = cfg.terrain.num_rows * cfg.terrain.num_cols
-        groups = env.terrain_levels * cfg.terrain.num_cols + env.terrain_types
-        counts = torch.bincount(groups, minlength=n_groups)
-        totals = torch.zeros(n_groups, 11, device=env.device)
-        reward_totals = {name: torch.zeros(n_groups, device=env.device) for name in env.reward_scales}
-        steps = int(round(options.duration / env.dt))
-        with torch.inference_mode():
-            for _ in range(steps):
-                obs, _, reward, _, _ = env.step(model.act_inference(obs.to(args.rl_device)).to(env.device))
-                state = env.evaluation_state
-                error = state[:, :3] - env.evaluation_command
-                values = torch.cat((state, error**2, env.evaluation_failure[:, None],
-                        env.evaluation_boundary[:, None], env.evaluation_timeout[:, None]), dim=1)
-                totals.index_add_(0, groups, values)
-                for name, values in env.reward_terms.items():
-                    reward_totals[name].index_add_(0, groups, values)
-                if not torch.isfinite(obs).all() or not torch.isfinite(state).all() or not torch.isfinite(reward).all():
-                    raise RuntimeError('Nonfinite simulation state, observation or reward')
-        rows = []
-        for g in (counts > 0).nonzero().flatten().tolist():
-            count = int(counts[g])
-            data = totals[g].cpu().numpy()
-            rows.append(dict(level=g // cfg.terrain.num_cols, column=g % cfg.terrain.num_cols,
-                family='flat' if g // cfg.terrain.num_cols == 0 else terrain_family(g % cfg.terrain.num_cols),
-                num_envs=count, mean_vx_vy_yaw_relative_height_tilt=(data[:5] / (count*steps)).tolist(),
-                rmse_vx_vy_yaw=np.sqrt(data[5:8] / (count*steps)).tolist(),
-                body_failures=int(data[8]), boundary_completions=int(data[9]), timeouts=int(data[10]),
-                reward_per_sim_second={k: float(v[g]) / (count*steps*env.dt) for k,v in reward_totals.items()}))
-        report = dict(checkpoint=str(path), sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-            checkpoint_iter=iteration, seed=cfg.seed, duration=steps*env.dt, num_envs=env.num_envs,
-            command=options.cmd, map_shape=[cfg.terrain.num_rows, cfg.terrain.num_cols],
-            reset_randomness=True, weights_updated=False, groups=rows,
-            note='Events include repeated episodes and startup/reset transients; not independent pass rates.')
-        if options.report:
-            dest = Path(options.report); dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_text(json.dumps(report, indent=2))
-        print(json.dumps({k:v for k,v in report.items() if k != 'groups'}, indent=2))
-        return report
-    finally:
-        if env is not None:
-            if env.viewer:
-                env.gym.destroy_viewer(env.viewer)
-            env.gym.destroy_sim(env.sim)
+    env, _ = task_registry.make_env(name=args.task, args=args, env_cfg=env_cfg)
+    if any(v is not None for v in (args.cmd_vx, args.cmd_vy, args.cmd_yaw)):
+        command = torch.tensor(
+            [[float(args.cmd_vx or 0.0), float(args.cmd_vy or 0.0),
+              float(args.cmd_yaw or 0.0)]], device=env.device)
+        env.fixed_command = command.repeat(env.num_envs, 1)
+    train_cfg.runner.resume = True
+    ppo_runner, train_cfg = task_registry.make_alg_runner(
+        env=env, name=args.task, args=args, train_cfg=train_cfg)
+    policy = ppo_runner.get_inference_policy(device=env.device)
+    if not args.headless:
+        center = env.env_origins[0].detach().cpu().numpy().astype(np.float64)
+        try:
+            env.set_camera(position=center + np.array([2.5, -2.5, 1.5]),
+                           lookat=center + np.array([0.0, 0.0, 0.3]))
+        except Exception as exc:  # camera is best-effort in headless environments
+            print(f"Camera setup skipped: {exc}")
+    obs = env.get_observations()
+    total_steps = max(1, int(round(float(args.play_duration) / env.dt)))
+    stats = {key: [] for key in (
+        "vx", "vy", "yaw", "height", "height_above_ground", "tilt",
+        "foot_clearance", "swing_clearance", "contact_fraction", "slip")}
+    gait_counts = {"diag_a": 0, "diag_b": 0, "all4": 0, "flight": 0, "other": 0}
+    foot_index = {name: int(index) for name, index in env._foot_positions.items()}
+    resets = 0
+    done_physical = 0
+    done_boundary = 0
+    for _ in range(total_steps):
+        with torch.no_grad():
+            actions = policy(obs.detach())
+        obs, _, rews, dones, _ = env.step(actions.detach())
+        with torch.no_grad():
+            lin = env.base_lin_vel[:, :2].detach().cpu().numpy()
+            ang = env.base_ang_vel[:, 2].detach().cpu().numpy()
+            height = env.root_states[:, 2].detach().cpu().numpy()
+            ground = env._base_ground_height().detach().cpu().numpy()
+            rpy = env.rpy.detach().cpu().numpy()
+            foot_clearance = (env.rigid_body_states[:, env.feet_indices, 2] -
+                              env._foot_ground_height() -
+                              float(env.cfg.rewards.foot_radius)).detach().cpu().numpy()
+            contact = (env.contact_forces[:, env.feet_indices, 2] > 1.0)
+            contact_np = contact.detach().cpu().numpy()
+            foot_velocity = env.rigid_body_states[:, env.feet_indices, 7:9]
+            slip = torch.sqrt(foot_velocity.square().sum(dim=-1))
+            slipping = slip[contact].detach().cpu().numpy()
+            clearance_swing = foot_clearance[~contact_np]
+            fl = contact[:, foot_index['FL_foot']]
+            fr = contact[:, foot_index['FR_foot']]
+            rl = contact[:, foot_index['RL_foot']]
+            rr = contact[:, foot_index['RR_foot']]
+            masks = {
+                'diag_a': fl & rr & (~fr) & (~rl),
+                'diag_b': fr & rl & (~fl) & (~rr),
+                'all4': fl & fr & rl & rr,
+                'flight': (~fl) & (~fr) & (~rl) & (~rr),
+            }
+            masks['other'] = ~(masks['diag_a'] | masks['diag_b'] | masks['all4'] | masks['flight'])
+            for key, mask in masks.items():
+                gait_counts[key] += int(mask.sum().item())
+        stats["vx"].extend(lin[:, 0].tolist())
+        stats["vy"].extend(lin[:, 1].tolist())
+        stats["yaw"].extend(ang.tolist())
+        stats["height"].extend(height.tolist())
+        stats["height_above_ground"].extend((height - ground).tolist())
+        stats["tilt"].extend(np.abs(rpy[:, :2]).max(axis=1).tolist())
+        stats["foot_clearance"].extend(foot_clearance.reshape(-1).tolist())
+        stats["swing_clearance"].extend(clearance_swing.reshape(-1).tolist())
+        stats["contact_fraction"].extend(contact_np.reshape(-1).astype(np.float64).tolist())
+        stats["slip"].extend(slipping.reshape(-1).tolist())
+        if bool(dones.bool().any()):
+            n_resets = int(dones.bool().sum().item())
+            resets += n_resets
+            timeout = env.time_out_buf.detach().cpu().numpy().astype(bool)
+            done_np = dones.detach().cpu().numpy().astype(bool)
+            done_boundary += int((done_np & timeout).sum())
+            done_physical += int((done_np & (~timeout)).sum())
+    report = {
+        "task": args.task,
+        "terrain_level": int(env_cfg.terrain.fixed_level),
+        "terrain_family": env_cfg.terrain.fixed_family,
+        "terrain_seed": int(env_cfg.terrain.seed),
+        "policy": str(getattr(args, "checkpoint", None)),
+        "load_run": str(getattr(args, "load_run", None)),
+        "command": {
+            "vx": None if args.cmd_vx is None else float(args.cmd_vx),
+            "vy": None if args.cmd_vy is None else float(args.cmd_vy),
+            "yaw": None if args.cmd_yaw is None else float(args.cmd_yaw),
+        },
+        "duration_s": float(total_steps * env.dt),
+        "num_envs": int(env.num_envs),
+        "steps": total_steps,
+        "resets": resets,
+        "physical_terminations": done_physical,
+        "timeout_or_boundary_resets": done_boundary,
+        "metrics": {key: _summary(value) for key, value in stats.items()},
+        "gait_counts": gait_counts,
+        "gait_fractions": {
+            key: (value / max(1, total_steps * int(env.num_envs)))
+            for key, value in gait_counts.items()
+        },
+    }
+    if args.report:
+        os.makedirs(os.path.dirname(os.path.abspath(args.report)), exist_ok=True)
+        with open(args.report, "w") as f:
+            json.dump(report, f, indent=2)
+        print(f"Wrote playback report: {args.report}")
+    print(json.dumps(report, indent=2))
+    return report
 
 
 def main():
-    parser = argparse.ArgumentParser(description='Go2 ordered terrain playback; standard train CLI options are also accepted.')
-    parser.add_argument('--terrain-level', type=int, default=1)
-    parser.add_argument('--terrain-column', type=int)
-    parser.add_argument('--cmd', type=float, nargs=3, default=[0.4, 0., 0.])
-    parser.add_argument('--duration', type=float, default=20.)
-    parser.add_argument('--fast', action='store_true')
-    parser.add_argument('--report')
-    options, rest = parser.parse_known_args()
-    sys.argv = [sys.argv[0]] + rest
     args = get_args()
-    play_terrain(args, options)
+    if args.task not in ("go2_terrain", "go2_terrain2", "go2_terrain3", "go2_terrain4"):
+        raise ValueError("Use --task go2_terrain, go2_terrain2, go2_terrain3 or go2_terrain4")
+    return run_playback(args)
+
+
+if __name__ == "__main__":
+    main()

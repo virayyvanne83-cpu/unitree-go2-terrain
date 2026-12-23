@@ -1,70 +1,65 @@
-from .go2_config import GO2RoughCfg, GO2RoughCfgPPO
+from legged_gym.terrain_curriculum import TerrainGeometry
+from .go2_flat_v2_config import GO2FlatV2Cfg, GO2FlatV2CfgPPO
 
 
-class GO2TerrainCfg(GO2RoughCfg):
-    """Blind Go2 locomotion: flat qualification, then independent terrain levels."""
+class GO2TerrainCfg(GO2FlatV2Cfg):
+    """Blind 48D Go2 terrain curriculum built from the flat-v2 gait rewards."""
 
-    class env(GO2RoughCfg.env):
-        num_envs = 4096
+    class commands(GO2FlatV2Cfg.commands):
+        resampling_time = 5.0
 
-    class terrain(GO2RoughCfg.terrain):
-        mesh_type = 'trimesh'
+    class terrain(TerrainGeometry, GO2FlatV2Cfg.terrain):
+        mesh_type = "trimesh"
         curriculum = True
+        measure_heights = False
         max_init_terrain_level = 0
-        flat_rows = 1
-        measure_heights = False  # Terrain geometry does not add policy inputs.
-        num_rows = 10
-        num_cols = 20
-        terrain_length = 8.0
-        terrain_width = 8.0
-        horizontal_scale = 0.1
-        vertical_scale = 0.005
-        border_size = 25.0
-        # Smooth slope, rough slope, descending stairs, ascending stairs, obstacles.
-        terrain_proportions = [0.1, 0.1, 0.35, 0.25, 0.2]
-        slope_range = [0.04, 0.32]
-        step_height_range = [0.04, 0.18]
-        obstacle_height_range = [0.03, 0.16]
-        roughness_range = [0.01, 0.04]
-        boundary_margin = 0.5
-        # Metrics use actual simulated time, independent of runner episode phases.
-        flat_success_episodes = 3
-        flat_min_episode_s = 3.0
-        flat_min_command_distance = 2.0
-        flat_tracking_threshold = 0.75
-        terrain_tracking_threshold = 0.60
-        min_progress_ratio = 0.5
+        init_level = 0
+        fixed_level = None
+        fixed_family = None
+        boundary_margin = 0.6
+        spawn_jitter = 0.15
+        # Curriculum promotion/demotion settings.
+        curriculum_success_streak = 3
+        curriculum_min_episode_s = 3.0
+        curriculum_min_active_s = 1.5
+        curriculum_flat_lin_threshold = 0.70
+        curriculum_flat_ang_threshold = 0.60
+        curriculum_terrain_lin_threshold = 0.55
+        curriculum_terrain_ang_threshold = 0.45
+        demote_on_failure = True
+        static_friction = 1.0
+        dynamic_friction = 1.0
+        restitution = 0.0
 
-    class commands(GO2RoughCfg.commands):
-        curriculum = False  # Fixed inherited ranges, no speed curriculum.
-
-    class rewards(GO2RoughCfg.rewards):
+    class rewards(GO2FlatV2Cfg.rewards):
         only_positive_rewards = False
         base_height_target = 0.30
-        # Height error is normalized by 0.1 m, as in the Lain reference.
         height_error_scale = 10.0
         air_time_target = 0.25
+        foot_radius = 0.022
+        feet_clearance_target = 0.055
+        feet_clearance_sigma = 0.028
 
-        class scales(GO2RoughCfg.rewards.scales):
+        class scales(GO2FlatV2Cfg.rewards.scales):
             tracking_lin_vel = 1.5
             tracking_ang_vel = 0.75
-            lin_vel_z = -0.5
-            orientation = -0.2
+            lin_vel_z = -1.0
+            ang_vel_xy = -0.05
+            orientation = -0.3
             base_height = -0.5
-            torques = -0.0001
+            torques = -0.00015
             joint_power = -0.00002
-            action_rate = -0.01
+            dof_acc = -2.5e-7
+            action_rate = -0.015
             smoothness = -0.005
             feet_air_time = 0.2
-            feet_slip = -0.05
-            feet_stumble = -0.1
+            feet_slip = -0.15
+            feet_clearance = 0.25
+            diagonal_gait = 0.2
+            feet_stumble = -0.15
             termination = -2.0
 
-    class viewer(GO2RoughCfg.viewer):
-        pos = [13.0, -9.0, 11.0]
-        lookat = [4.0, 12.0, 0.0]
 
-
-class GO2TerrainCfgPPO(GO2RoughCfgPPO):
-    class runner(GO2RoughCfgPPO.runner):
-        experiment_name = 'go2_terrain'
+class GO2TerrainCfgPPO(GO2FlatV2CfgPPO):
+    class runner(GO2FlatV2CfgPPO.runner):
+        experiment_name = "go2_terrain"

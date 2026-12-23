@@ -3,6 +3,7 @@ import importlib.util
 import json
 from pathlib import Path
 
+import glfw
 import mujoco
 import numpy as np
 import yaml
@@ -31,13 +32,22 @@ def main():
     motion.update(set(),['[']*100); assert motion.scale == 0.1
     motion.update(set(),['p']); assert motion.paused
     motion.update(set(),['p']); assert not motion.paused
-    # Verify the desktop hook can start and close without sending OS key events.
-    native_keyboard = controller.KeyboardState()
-    try:
-        native_keyboard.start()
-        assert native_keyboard.listener.is_alive()
-    finally:
-        native_keyboard.stop()
+    # Exercise the same window-local callbacks without a global keyboard hook.
+    controls = controller.KeyboardState()
+    drive = controller.MotionCommands(cfg)
+    for key, expected in [(glfw.KEY_W, [.4,0,0]), (glfw.KEY_S, [-.4,0,0]),
+                          (glfw.KEY_A, [0,.4,0]), (glfw.KEY_D, [0,-.4,0]),
+                          (glfw.KEY_E, [0,0,1]), (glfw.KEY_Q, [0,0,-1])]:
+        controls.on_key(None, key, 0, glfw.PRESS, 0)
+        np.testing.assert_allclose(drive.update(*controls.snapshot()), expected)
+        controls.on_key(None, key, 0, glfw.RELEASE, 0)
+        np.testing.assert_allclose(drive.update(*controls.snapshot()), [0,0,0])
+    controls.on_key(None, glfw.KEY_PERIOD, 0, glfw.PRESS, 0)
+    controls.on_key(None, glfw.KEY_PERIOD, 0, glfw.REPEAT, 0)
+    assert controls.snapshot()[1] == ['.']
+    controls.on_key(None, glfw.KEY_W, 0, glfw.PRESS, 0)
+    controls.on_focus(None, False)
+    assert controls.snapshot() == (set(), [])
 
     simulation = controller.Go2Simulation(cfg, controller.resolve(cfg['policy_path']))
     np.testing.assert_allclose(simulation.torque_limits, [23.7,23.7,35.55]*4)
@@ -72,10 +82,10 @@ def main():
     np.testing.assert_allclose(simulation.action,0.)
     report = dict(passed=True, weights_updated=False, checks=[
         'press/release command', 'space blocks held keys until repress', 'speed bounds',
-        'pause toggle', 'native X11 keyboard hook lifecycle', '48-D observation slices',
+        'pause toggle', 'GLFW direction keys, repeat and focus loss', '48-D observation slices',
         'COM velocity agrees with native mj_objectVelocity', '23.7/35.55 torque saturation',
         '50 Hz policy timing', 'finite MuJoCo state', 'reset clears actions and joints'])
-    destination=ROOT/'verification/source_alignment/controller_checks.json'
+    destination=ROOT/'verification/go2_controller_checks.json'
     destination.parent.mkdir(parents=True,exist_ok=True)
     destination.write_text(json.dumps(report,indent=2))
     print(json.dumps(report,indent=2))

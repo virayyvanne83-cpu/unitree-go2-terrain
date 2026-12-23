@@ -1,0 +1,5841 @@
+{
+  "snapshot": "snapshot-20261223",
+  "repository": "https://github.com/virayyvanne83-cpu/unitree-go2-terrain",
+  "visibility": "public",
+  "models": 463,
+  "groups": {
+    "training": {
+      "roots": [
+        "logs"
+      ],
+      "regular_file_count": 3231,
+      "bytes_before_compression": 2439979990,
+      "symlinks": [
+        {
+          "path": "logs/go2_terrain2/Dec15_21-00-06_from_L7_1024/exported/selected.pt",
+          "target": "model_1650/policy_1.pt"
+        },
+        {
+          "path": "logs/go2_terrain3/Dec16_01-57-50_terrain3_v4_ramp/exported/selected.pt",
+          "target": "model_2600/policy_1.pt"
+        },
+        {
+          "path": "logs/go2_terrain4/Dec16_02-40-20_terrain4_v2_clearance28/exported/selected.pt",
+          "target": "model_2700/policy_1.pt"
+        }
+      ]
+    },
+    "runtime": {
+      "roots": [
+        ".venv"
+      ],
+      "regular_file_count": 45738,
+      "bytes_before_compression": 5925638912,
+      "symlinks": [
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-g++",
+          "target": "x86_64-conda-linux-gnu-g++"
+        },
+        {
+          "path": ".venv/bin/lzgrep",
+          "target": "xzgrep"
+        },
+        {
+          "path": ".venv/bin/tclsh",
+          "target": "tclsh8.6"
+        },
+        {
+          "path": ".venv/bin/infotocap",
+          "target": "tic"
+        },
+        {
+          "path": ".venv/bin/lzless",
+          "target": "xzless"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-cc",
+          "target": "x86_64-conda-linux-gnu-gcc"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-gcc",
+          "target": "x86_64-conda-linux-gnu-gcc"
+        },
+        {
+          "path": ".venv/bin/bzcmp",
+          "target": "bzdiff"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-strings",
+          "target": "x86_64-conda-linux-gnu-strings"
+        },
+        {
+          "path": ".venv/bin/pydoc3",
+          "target": "pydoc3.8"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-objdump",
+          "target": "x86_64-conda-linux-gnu-objdump"
+        },
+        {
+          "path": ".venv/bin/python3",
+          "target": "python3.8"
+        },
+        {
+          "path": ".venv/bin/wish",
+          "target": "wish8.6"
+        },
+        {
+          "path": ".venv/bin/idle3",
+          "target": "idle3.8"
+        },
+        {
+          "path": ".venv/bin/lzdiff",
+          "target": "xzdiff"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-dwp",
+          "target": "x86_64-conda-linux-gnu-dwp"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-size",
+          "target": "x86_64-conda-linux-gnu-size"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda-linux-gnu-cc",
+          "target": "x86_64-conda-linux-gnu-gcc"
+        },
+        {
+          "path": ".venv/bin/reset",
+          "target": "tset"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-addr2line",
+          "target": "x86_64-conda-linux-gnu-addr2line"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-gcov-dump",
+          "target": "x86_64-conda-linux-gnu-gcov-dump"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-nm",
+          "target": "x86_64-conda-linux-gnu-nm"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-strip",
+          "target": "x86_64-conda-linux-gnu-strip"
+        },
+        {
+          "path": ".venv/bin/bzless",
+          "target": "bzmore"
+        },
+        {
+          "path": ".venv/bin/unlzma",
+          "target": "xz"
+        },
+        {
+          "path": ".venv/bin/xzcmp",
+          "target": "xzdiff"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-c++filt",
+          "target": "x86_64-conda-linux-gnu-c++filt"
+        },
+        {
+          "path": ".venv/bin/lzmore",
+          "target": "xzmore"
+        },
+        {
+          "path": ".venv/bin/lzfgrep",
+          "target": "xzgrep"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-gcc-ranlib",
+          "target": "x86_64-conda-linux-gnu-gcc-ranlib"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-ranlib",
+          "target": "x86_64-conda-linux-gnu-ranlib"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-gcc-ar",
+          "target": "x86_64-conda-linux-gnu-gcc-ar"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-readelf",
+          "target": "x86_64-conda-linux-gnu-readelf"
+        },
+        {
+          "path": ".venv/bin/unxz",
+          "target": "xz"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-ld",
+          "target": "x86_64-conda-linux-gnu-ld"
+        },
+        {
+          "path": ".venv/bin/lzcat",
+          "target": "xz"
+        },
+        {
+          "path": ".venv/bin/lzma",
+          "target": "xz"
+        },
+        {
+          "path": ".venv/bin/python",
+          "target": "python3.8"
+        },
+        {
+          "path": ".venv/bin/captoinfo",
+          "target": "tic"
+        },
+        {
+          "path": ".venv/bin/xzegrep",
+          "target": "xzgrep"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-as",
+          "target": "x86_64-conda-linux-gnu-as"
+        },
+        {
+          "path": ".venv/bin/bzfgrep",
+          "target": "bzgrep"
+        },
+        {
+          "path": ".venv/bin/python3-config",
+          "target": "python3.8-config"
+        },
+        {
+          "path": ".venv/bin/xzfgrep",
+          "target": "xzgrep"
+        },
+        {
+          "path": ".venv/bin/xzcat",
+          "target": "xz"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-objcopy",
+          "target": "x86_64-conda-linux-gnu-objcopy"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-c89",
+          "target": "x86_64-conda-linux-gnu-c89"
+        },
+        {
+          "path": ".venv/bin/lzcmp",
+          "target": "xzdiff"
+        },
+        {
+          "path": ".venv/bin/bzegrep",
+          "target": "bzgrep"
+        },
+        {
+          "path": ".venv/bin/2to3",
+          "target": "2to3-3.8"
+        },
+        {
+          "path": ".venv/bin/lzegrep",
+          "target": "xzgrep"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-cpp",
+          "target": "x86_64-conda-linux-gnu-cpp"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-ld.gold",
+          "target": "x86_64-conda-linux-gnu-ld.gold"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-gcc-nm",
+          "target": "x86_64-conda-linux-gnu-gcc-nm"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-c99",
+          "target": "x86_64-conda-linux-gnu-c99"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-gcov",
+          "target": "x86_64-conda-linux-gnu-gcov"
+        },
+        {
+          "path": ".venv/bin/pydoc",
+          "target": "pydoc3.8"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-elfedit",
+          "target": "x86_64-conda-linux-gnu-elfedit"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-c++",
+          "target": "x86_64-conda-linux-gnu-c++"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-ld.bfd",
+          "target": "x86_64-conda-linux-gnu-ld.bfd"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-gcov-tool",
+          "target": "x86_64-conda-linux-gnu-gcov-tool"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-gprof",
+          "target": "x86_64-conda-linux-gnu-gprof"
+        },
+        {
+          "path": ".venv/bin/x86_64-conda_cos6-linux-gnu-ar",
+          "target": "x86_64-conda-linux-gnu-ar"
+        },
+        {
+          "path": ".venv/include/ncurses.h",
+          "target": "curses.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/cursesf.h",
+          "target": "../cursesf.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/eti.h",
+          "target": "../eti.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/ncurses.h",
+          "target": "../curses.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/panel.h",
+          "target": "../panel.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/curses.h",
+          "target": "../curses.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/cursesp.h",
+          "target": "../cursesp.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/term_entry.h",
+          "target": "../term_entry.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/form.h",
+          "target": "../form.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/cursslk.h",
+          "target": "../cursslk.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/cursesapp.h",
+          "target": "../cursesapp.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/term.h",
+          "target": "../term.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/cursesm.h",
+          "target": "../cursesm.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/unctrl.h",
+          "target": "../unctrl.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/etip.h",
+          "target": "../etip.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/ncurses_dll.h",
+          "target": "../ncurses_dll.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/cursesw.h",
+          "target": "../cursesw.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/termcap.h",
+          "target": "../termcap.h"
+        },
+        {
+          "path": ".venv/include/ncursesw/menu.h",
+          "target": "../menu.h"
+        },
+        {
+          "path": ".venv/include/ncurses/cursesf.h",
+          "target": "../cursesf.h"
+        },
+        {
+          "path": ".venv/include/ncurses/eti.h",
+          "target": "../eti.h"
+        },
+        {
+          "path": ".venv/include/ncurses/ncurses.h",
+          "target": "../curses.h"
+        },
+        {
+          "path": ".venv/include/ncurses/panel.h",
+          "target": "../panel.h"
+        },
+        {
+          "path": ".venv/include/ncurses/curses.h",
+          "target": "../curses.h"
+        },
+        {
+          "path": ".venv/include/ncurses/cursesp.h",
+          "target": "../cursesp.h"
+        },
+        {
+          "path": ".venv/include/ncurses/term_entry.h",
+          "target": "../term_entry.h"
+        },
+        {
+          "path": ".venv/include/ncurses/form.h",
+          "target": "../form.h"
+        },
+        {
+          "path": ".venv/include/ncurses/cursslk.h",
+          "target": "../cursslk.h"
+        },
+        {
+          "path": ".venv/include/ncurses/cursesapp.h",
+          "target": "../cursesapp.h"
+        },
+        {
+          "path": ".venv/include/ncurses/term.h",
+          "target": "../term.h"
+        },
+        {
+          "path": ".venv/include/ncurses/cursesm.h",
+          "target": "../cursesm.h"
+        },
+        {
+          "path": ".venv/include/ncurses/unctrl.h",
+          "target": "../unctrl.h"
+        },
+        {
+          "path": ".venv/include/ncurses/etip.h",
+          "target": "../etip.h"
+        },
+        {
+          "path": ".venv/include/ncurses/ncurses_dll.h",
+          "target": "../ncurses_dll.h"
+        },
+        {
+          "path": ".venv/include/ncurses/cursesw.h",
+          "target": "../cursesw.h"
+        },
+        {
+          "path": ".venv/include/ncurses/termcap.h",
+          "target": "../termcap.h"
+        },
+        {
+          "path": ".venv/include/ncurses/menu.h",
+          "target": "../menu.h"
+        },
+        {
+          "path": ".venv/share/man/fr/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/fr/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/fr/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/fr/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/fr/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/fr/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/fr/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/xzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzmore.1",
+          "target": "xzmore.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzdiff.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/xzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sv/man1/xzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/xzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzmore.1",
+          "target": "xzmore.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzdiff.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/xzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ar/man1/xzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/xzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzmore.1",
+          "target": "xzmore.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzdiff.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/xzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/de/man1/xzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/xzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzmore.1",
+          "target": "xzmore.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzdiff.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/xzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ko/man1/xzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/xzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzmore.1",
+          "target": "xzmore.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzdiff.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/xzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/it/man1/xzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/xzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzmore.1",
+          "target": "xzmore.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzdiff.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/xzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/sr/man1/xzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/xzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzmore.1",
+          "target": "xzmore.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzdiff.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/xzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/uk/man1/xzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/pt_BR/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/pt_BR/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/pt_BR/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/pt_BR/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/pt_BR/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/pt_BR/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/pt_BR/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/xzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzmore.1",
+          "target": "xzmore.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzdiff.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/xzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/ro/man1/xzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/man1/xzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzless.1",
+          "target": "xzless.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/man1/xzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/man1/unlzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzmadec.1",
+          "target": "xzdec.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzmore.1",
+          "target": "xzmore.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzfgrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzdiff.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/man/man1/xzegrep.1",
+          "target": "xzgrep.1"
+        },
+        {
+          "path": ".venv/share/man/man1/unxz.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzcat.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/man1/python3.1",
+          "target": "python3.8.1"
+        },
+        {
+          "path": ".venv/share/man/man1/lzma.1",
+          "target": "xz.1"
+        },
+        {
+          "path": ".venv/share/man/man1/xzcmp.1",
+          "target": "xzdiff.1"
+        },
+        {
+          "path": ".venv/share/terminfo/45/Eterm-color",
+          "target": ".././45/Eterm"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/n7900",
+          "target": ".././6e/ncr7900i"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news40-a",
+          "target": ".././6e/nwp512-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp513-o",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-acs-m",
+          "target": ".././6e/nsterm-m-acs"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news31",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-7-m-s",
+          "target": ".././6e/nsterm-m-s-7"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ncrvt100wpp",
+          "target": ".././6e/ncrvt100wan"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp-517-w",
+          "target": ".././6e/nwp517-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp514",
+          "target": ".././6e/nwp512"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ncsa-vt220-8",
+          "target": ".././6e/ncsa-m"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp512-o",
+          "target": ".././6e/nwp512"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news33",
+          "target": ".././6e/nwp513-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/newscbm33",
+          "target": ".././6e/nwp513-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-50",
+          "target": ".././6f/opennt-50"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwe501-o",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole",
+          "target": ".././69/interix"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-50-nti",
+          "target": ".././6f/opennt-50-nti"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-25",
+          "target": ".././69/interix"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp518-a",
+          "target": ".././6e/nwp513-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-w",
+          "target": ".././6f/opennt-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news-a",
+          "target": ".././6e/nwp512-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news31-a",
+          "target": ".././6e/nwp513-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp518",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-c-7",
+          "target": ".././6e/nsterm-7-c"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nansisysk",
+          "target": ".././6e/nansi.sysk"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nansisys",
+          "target": ".././6e/nansi.sys"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-25-w-vt",
+          "target": ".././6f/opennt-w-vt"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news28-a",
+          "target": ".././6e/news29"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-60",
+          "target": ".././6f/opennt-60"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-35-w",
+          "target": ".././6f/opennt-35-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news40-o",
+          "target": ".././6e/nwp512"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-acs-c-s",
+          "target": ".././6e/nsterm-c-s-acs"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-25-w",
+          "target": ".././6f/opennt-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-acs-s",
+          "target": ".././6e/nsterm-s-acs"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-7-c-s",
+          "target": ".././6e/nsterm-c-s-7"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news31-o",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/newscbm-o",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-35-nti",
+          "target": ".././6f/opennt-35-nti"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp-511",
+          "target": ".././6e/nwp511"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwe501-a",
+          "target": ".././6e/nwp513-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-acs-m-s",
+          "target": ".././6e/nsterm-m-s-acs"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp251-o",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-7-s",
+          "target": ".././6e/nsterm-s-7"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nec",
+          "target": ".././6e/nec5520"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-7-m",
+          "target": ".././6e/nsterm-m-7"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp518-o",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news-o",
+          "target": ".././6e/nwp512"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/newscbm",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-acs-c",
+          "target": ".././6e/nsterm-c-acs"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nxterm",
+          "target": ".././78/xterm-color"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-100",
+          "target": ".././6f/opennt-100"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-35",
+          "target": ".././6f/opennt-35"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-w-vt",
+          "target": ".././6f/opennt-w-vt"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-60-nti",
+          "target": ".././6f/opennt-60-nti"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwe501",
+          "target": ".././6e/nwp513"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ncrvt100pp",
+          "target": ".././6e/ncrvt100an"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news40",
+          "target": ".././6e/nwp512"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news42",
+          "target": ".././6e/nwp512-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-100-nti",
+          "target": ".././6f/opennt-100-nti"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp514-a",
+          "target": ".././6e/nwp512-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/news",
+          "target": ".././6e/nwp512"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp514-o",
+          "target": ".././6e/nwp512"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nd9500",
+          "target": ".././6e/ndr9500"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nsterm-256color",
+          "target": ".././6e/nsterm"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ncr7900",
+          "target": ".././6e/ncr7900i"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp-517",
+          "target": ".././6e/nwp517"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/nwp251-a",
+          "target": ".././6e/nwp513-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-60-w",
+          "target": ".././6f/opennt-60-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-50-w",
+          "target": ".././6f/opennt-50-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/newscbm-a",
+          "target": ".././6e/nwp513-a"
+        },
+        {
+          "path": ".venv/share/terminfo/6e/ntconsole-25-nti",
+          "target": ".././69/interix-nti"
+        },
+        {
+          "path": ".venv/share/terminfo/41/Apple_Terminal",
+          "target": ".././6e/nsterm"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P12-M",
+          "target": ".././70/prism12-m"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P9",
+          "target": ".././70/prism9"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P14-M",
+          "target": ".././70/prism14-m"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P4",
+          "target": ".././70/prism4"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P12",
+          "target": ".././70/prism12"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P7",
+          "target": ".././70/prism7"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P5",
+          "target": ".././70/prism5"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P12-M-W",
+          "target": ".././70/prism12-m-w"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P14",
+          "target": ".././70/prism14"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P12-W",
+          "target": ".././70/prism12-w"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P9-8",
+          "target": ".././70/prism9-8"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P9-W",
+          "target": ".././70/prism9-w"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P9-8-W",
+          "target": ".././70/prism9-8-w"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P14-W",
+          "target": ".././70/prism14-w"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P8",
+          "target": ".././70/prism8"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P8-W",
+          "target": ".././70/prism8-w"
+        },
+        {
+          "path": ".venv/share/terminfo/50/P14-M-W",
+          "target": ".././70/prism14-m-w"
+        },
+        {
+          "path": ".venv/share/terminfo/31/1178",
+          "target": ".././61/adm1178"
+        },
+        {
+          "path": ".venv/share/terminfo/31/1730-lm",
+          "target": ".././64/diablo1740-lm"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt108",
+          "target": ".././71/qvt101"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qnx4",
+          "target": ".././71/qnx"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt101p",
+          "target": ".././71/qvt101+"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt119-w",
+          "target": ".././71/qvt119+-w"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qdcons",
+          "target": ".././71/qdss"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt119p",
+          "target": ".././71/qvt119+"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qume",
+          "target": ".././71/qume5"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt119-25-w",
+          "target": ".././71/qvt119+-25-w"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt119",
+          "target": ".././71/qvt119+"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt203-w-am",
+          "target": ".././71/qvt203-w"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qnxt4",
+          "target": ".././71/qnxt"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt119p-25",
+          "target": ".././71/qvt119+-25"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt203+",
+          "target": ".././71/qvt203"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt119p-w",
+          "target": ".././71/qvt119+-w"
+        },
+        {
+          "path": ".venv/share/terminfo/71/qvt119p-25-w",
+          "target": ".././71/qvt119+-25-w"
+        },
+        {
+          "path": ".venv/share/terminfo/58/X-hpterm",
+          "target": ".././68/hpterm"
+        },
+        {
+          "path": ".venv/share/terminfo/58/X-hpterm-color2",
+          "target": ".././68/hpterm-color2"
+        },
+        {
+          "path": ".venv/share/terminfo/34/4025ex",
+          "target": ".././74/tek4025ex"
+        },
+        {
+          "path": ".venv/share/terminfo/34/4410-w",
+          "target": ".././61/att5410-w"
+        },
+        {
+          "path": ".venv/share/terminfo/34/4027ex",
+          "target": ".././74/tek4025ex"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/o4112-nd",
+          "target": ".././6f/otek4112"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/oldibmpc3",
+          "target": ".././6f/oldpc3"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/os9LII",
+          "target": ".././63/coco3"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/opennt-25-w-vt",
+          "target": ".././6f/opennt-w-vt"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/opennt-25",
+          "target": ".././69/interix"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/oconcept",
+          "target": ".././6f/oc100"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/ojerq",
+          "target": ".././6f/oblit"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/osborne1-w",
+          "target": ".././6f/osborne-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/otek4114",
+          "target": ".././6f/otek4112"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/opennt-25-nti",
+          "target": ".././69/interix-nti"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/otek4113",
+          "target": ".././6f/otek4112"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/opennt-nti",
+          "target": ".././69/interix-nti"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/oabm85h",
+          "target": ".././61/abm85h-old"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/opennt",
+          "target": ".././69/interix"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/old-st",
+          "target": ".././73/simpleterm"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/opennt-25-w",
+          "target": ".././6f/opennt-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/o85h",
+          "target": ".././61/abm85h-old"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/o31",
+          "target": ".././61/adm31-old"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/origibmpc3",
+          "target": ".././6f/origpc3"
+        },
+        {
+          "path": ".venv/share/terminfo/6f/osborne1",
+          "target": ".././6f/osborne"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bg2.0nv",
+          "target": ".././62/bitgraph"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bct510a",
+          "target": ".././61/att510a"
+        },
+        {
+          "path": ".venv/share/terminfo/62/beehiveIIIm",
+          "target": ".././62/beehive3"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bh3m",
+          "target": ".././62/beehive3"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bct510d",
+          "target": ".././61/att510d"
+        },
+        {
+          "path": ".venv/share/terminfo/62/b-128",
+          "target": ".././63/commodore"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bg3.10rv",
+          "target": ".././62/bg2.0rv"
+        },
+        {
+          "path": ".venv/share/terminfo/62/basic4",
+          "target": ".././6d/mai"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bsdos-pc-mono",
+          "target": ".././62/bsdos-pc-m"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bee",
+          "target": ".././62/beehive"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bh4",
+          "target": ".././62/beehive4"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bg3.10",
+          "target": ".././62/bg2.0"
+        },
+        {
+          "path": ".venv/share/terminfo/62/bg3.10nv",
+          "target": ".././62/bitgraph"
+        },
+        {
+          "path": ".venv/share/terminfo/32/2621",
+          "target": ".././68/hp2621"
+        },
+        {
+          "path": ".venv/share/terminfo/32/2621A",
+          "target": ".././68/hp2621"
+        },
+        {
+          "path": ".venv/share/terminfo/32/2621a",
+          "target": ".././68/hp2621"
+        },
+        {
+          "path": ".venv/share/terminfo/32/2621-wl",
+          "target": ".././68/hp2621"
+        },
+        {
+          "path": ".venv/share/terminfo/61/atari-color",
+          "target": ".././73/st52-color"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5420-rv",
+          "target": ".././61/att4415-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansiw",
+          "target": ".././63/cons25w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/atari-m",
+          "target": ".././73/st52"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aaa-s",
+          "target": ".././61/aaa-30-s"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansil-mono",
+          "target": ".././63/cons50-m"
+        },
+        {
+          "path": ".venv/share/terminfo/61/atari_st-color",
+          "target": ".././73/st52-color"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x60",
+          "target": ".././63/cons60"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5320",
+          "target": ".././61/att5310"
+        },
+        {
+          "path": ".venv/share/terminfo/61/altos-2",
+          "target": ".././61/altos2"
+        },
+        {
+          "path": ".venv/share/terminfo/61/altoheath",
+          "target": ".././61/alto-h19"
+        },
+        {
+          "path": ".venv/share/terminfo/61/avt-w-rv-s",
+          "target": ".././61/avt-w-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att4425",
+          "target": ".././61/att5425"
+        },
+        {
+          "path": ".venv/share/terminfo/61/alt7pc",
+          "target": ".././61/altos7pc"
+        },
+        {
+          "path": ".venv/share/terminfo/61/alt2",
+          "target": ".././61/altos2"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ambassador",
+          "target": ".././61/aaa"
+        },
+        {
+          "path": ".venv/share/terminfo/61/apl",
+          "target": ".././69/ibm-apl"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x30",
+          "target": ".././63/cons30"
+        },
+        {
+          "path": ".venv/share/terminfo/61/adm1",
+          "target": ".././61/adm1a"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aaa-rv-ctxt",
+          "target": ".././61/aaa-30-rv-ctxt"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5410v1-w",
+          "target": ".././61/att4410v1-w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi-mono",
+          "target": ".././61/ansi-m"
+        },
+        {
+          "path": ".venv/share/terminfo/61/arm100-am",
+          "target": ".././61/arm100"
+        },
+        {
+          "path": ".venv/share/terminfo/61/alt7",
+          "target": ".././61/altos7"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x30-mono",
+          "target": ".././63/cons30-m"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att4410v1",
+          "target": ".././61/att5410v1"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ambas",
+          "target": ".././61/aaa"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x25",
+          "target": ".././63/cons25"
+        },
+        {
+          "path": ".venv/share/terminfo/61/amp219",
+          "target": ".././61/ampex219"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5420-w-nl",
+          "target": ".././61/att4415-w-nl"
+        },
+        {
+          "path": ".venv/share/terminfo/61/altos-3",
+          "target": ".././61/altos3"
+        },
+        {
+          "path": ".venv/share/terminfo/61/atari_st",
+          "target": ".././73/st52"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aa4080",
+          "target": ".././61/annarbor4080"
+        },
+        {
+          "path": ".venv/share/terminfo/61/adds200",
+          "target": ".././72/regent60"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5420+nl",
+          "target": ".././61/att4415+nl"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ampex-219",
+          "target": ".././61/ampex219"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aaa-30-s-rv-ct",
+          "target": ".././61/aaa-s-rv-ctxt"
+        },
+        {
+          "path": ".venv/share/terminfo/61/at-m",
+          "target": ".././73/st52"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aj",
+          "target": ".././61/aj830"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x43-mono",
+          "target": ".././63/cons43-m"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi43m",
+          "target": ".././70/pcansi-43-m"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansiterm",
+          "target": ".././61/ansi-generic"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x43",
+          "target": ".././63/cons43"
+        },
+        {
+          "path": ".venv/share/terminfo/61/appleIIe",
+          "target": ".././61/appleIIgs"
+        },
+        {
+          "path": ".venv/share/terminfo/61/a80",
+          "target": ".././61/ampex80"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aaa-ctxt",
+          "target": ".././61/aaa-30-ctxt"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x25-raw",
+          "target": ".././63/cons25w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/alt5",
+          "target": ".././61/altos3"
+        },
+        {
+          "path": ".venv/share/terminfo/61/avt-s",
+          "target": ".././61/avt"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x25-mono",
+          "target": ".././63/cons25-m"
+        },
+        {
+          "path": ".venv/share/terminfo/61/addsvp60",
+          "target": ".././76/vp60"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x50",
+          "target": ".././63/cons50"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5418",
+          "target": ".././61/att4418"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att4410-w",
+          "target": ".././61/att5410-w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/avt-w-s",
+          "target": ".././61/avt-w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/arm100-wam",
+          "target": ".././61/arm100-w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/a210",
+          "target": ".././61/ampex210"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansil",
+          "target": ".././63/cons50"
+        },
+        {
+          "path": ".venv/share/terminfo/61/atarist-m",
+          "target": ".././73/st52"
+        },
+        {
+          "path": ".venv/share/terminfo/61/alt4",
+          "target": ".././61/altos4"
+        },
+        {
+          "path": ".venv/share/terminfo/61/altos5",
+          "target": ".././61/altos3"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5418-w",
+          "target": ".././61/att4418-w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x50-mono",
+          "target": ".././63/cons50-m"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aaa-30-s-ctxt",
+          "target": ".././61/aaa-s-ctxt"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aj832",
+          "target": ".././61/aj830"
+        },
+        {
+          "path": ".venv/share/terminfo/61/altos-4",
+          "target": ".././61/altos4"
+        },
+        {
+          "path": ".venv/share/terminfo/61/at386",
+          "target": ".././61/att6386"
+        },
+        {
+          "path": ".venv/share/terminfo/61/appleIIc",
+          "target": ".././61/appleIIgs"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aaa-unk",
+          "target": ".././61/aaa+unk"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aaa-rv",
+          "target": ".././61/aaa-30-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aaa-30",
+          "target": ".././61/aaa"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5420-w",
+          "target": ".././61/att4415-w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/alto-heath",
+          "target": ".././61/alto-h19"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansis",
+          "target": ".././63/cons25"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ampex-219w",
+          "target": ".././61/ampex219w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ap-vm80",
+          "target": ".././61/apple-vm80"
+        },
+        {
+          "path": ".venv/share/terminfo/61/amp219w",
+          "target": ".././61/ampex219w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5410",
+          "target": ".././61/att4410"
+        },
+        {
+          "path": ".venv/share/terminfo/61/avatar1",
+          "target": ".././61/avatar"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansisysk",
+          "target": ".././61/ansi.sysk"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5420",
+          "target": ".././61/att4415"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att4425-w",
+          "target": ".././61/att5425-w"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5420-nl",
+          "target": ".././61/att4415-nl"
+        },
+        {
+          "path": ".venv/share/terminfo/61/atari",
+          "target": ".././73/st52"
+        },
+        {
+          "path": ".venv/share/terminfo/61/altoh19",
+          "target": ".././61/alto-h19"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att513",
+          "target": ".././61/att500"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansis-mono",
+          "target": ".././63/cons25-m"
+        },
+        {
+          "path": ".venv/share/terminfo/61/aaa-s-rv",
+          "target": ".././61/aaa-30-s-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/61/alt3",
+          "target": ".././61/altos3"
+        },
+        {
+          "path": ".venv/share/terminfo/61/altos-5",
+          "target": ".././61/altos3"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ansi80x60-mono",
+          "target": ".././63/cons60-m"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5420-w-rv-n",
+          "target": ".././61/att4415-w-rv-n"
+        },
+        {
+          "path": ".venv/share/terminfo/61/ampex-232",
+          "target": ".././61/ampex232"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5420-rv-nl",
+          "target": ".././61/att4415-rv-nl"
+        },
+        {
+          "path": ".venv/share/terminfo/61/avt-rv-s",
+          "target": ".././61/avt-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5420-w-rv",
+          "target": ".././61/att4415-w-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/61/at-color",
+          "target": ".././73/st52-color"
+        },
+        {
+          "path": ".venv/share/terminfo/61/addsviewpoint",
+          "target": ".././76/viewpoint"
+        },
+        {
+          "path": ".venv/share/terminfo/61/at",
+          "target": ".././73/st52"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att4425-nl",
+          "target": ".././61/att5425-nl"
+        },
+        {
+          "path": ".venv/share/terminfo/61/att5430",
+          "target": ".././61/att505"
+        },
+        {
+          "path": ".venv/share/terminfo/61/a980",
+          "target": ".././61/adds980"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sun-ss5",
+          "target": ".././73/sun-cgsix"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sun2",
+          "target": ".././73/sun"
+        },
+        {
+          "path": ".venv/share/terminfo/73/screen.xterm-new",
+          "target": ".././73/screen.xterm-xfree86"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sb3",
+          "target": ".././73/sb2"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sun-s-e",
+          "target": ".././73/sun-e-s"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sun1",
+          "target": ".././73/sun"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sv80",
+          "target": ".././61/att2300"
+        },
+        {
+          "path": ".venv/share/terminfo/73/st52-m",
+          "target": ".././73/st52"
+        },
+        {
+          "path": ".venv/share/terminfo/73/synertek380",
+          "target": ".././73/synertek"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sun-cmd",
+          "target": ".././73/sun-c"
+        },
+        {
+          "path": ".venv/share/terminfo/73/stterm",
+          "target": ".././73/st"
+        },
+        {
+          "path": ".venv/share/terminfo/73/screen.linux-s",
+          "target": ".././73/screen.linux"
+        },
+        {
+          "path": ".venv/share/terminfo/73/soroc",
+          "target": ".././73/soroc120"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sune",
+          "target": ".././73/sun-e"
+        },
+        {
+          "path": ".venv/share/terminfo/73/stterm-16color",
+          "target": ".././73/st-16color"
+        },
+        {
+          "path": ".venv/share/terminfo/73/screen.minitel2-80",
+          "target": ".././73/screen.minitel1b-80"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sun-nic",
+          "target": ".././73/sun-e"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sc415",
+          "target": ".././73/scanset"
+        },
+        {
+          "path": ".venv/share/terminfo/73/system1",
+          "target": ".././69/ibm-system1"
+        },
+        {
+          "path": ".venv/share/terminfo/73/s4",
+          "target": ".././61/att7300"
+        },
+        {
+          "path": ".venv/share/terminfo/73/superbee",
+          "target": ".././73/sbi"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sbobcat",
+          "target": ".././62/bobcat"
+        },
+        {
+          "path": ".venv/share/terminfo/73/stterm-256color",
+          "target": ".././73/st-256color"
+        },
+        {
+          "path": ".venv/share/terminfo/73/spinwriter",
+          "target": ".././6e/nec5520"
+        },
+        {
+          "path": ".venv/share/terminfo/73/sc410",
+          "target": ".././73/scanset"
+        },
+        {
+          "path": ".venv/share/terminfo/73/screen.minitel12-80",
+          "target": ".././73/screen.minitel1b-80"
+        },
+        {
+          "path": ".venv/share/terminfo/73/securecrt",
+          "target": ".././73/scrt"
+        },
+        {
+          "path": ".venv/share/terminfo/4c/LFT-PC850",
+          "target": ".././6c/lft"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/zenith39-ansi",
+          "target": ".././7a/z39-a"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/ztx-1-a",
+          "target": ".././7a/ztx"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z30",
+          "target": ".././7a/zen30"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/zenith39-a",
+          "target": ".././7a/z39-a"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z29b",
+          "target": ".././7a/z29"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z110",
+          "target": ".././7a/z100"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z50",
+          "target": ".././7a/zen50"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/zt-1",
+          "target": ".././7a/ztx"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z8001",
+          "target": ".././63/cci"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/ztx11",
+          "target": ".././7a/ztx"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z110bw",
+          "target": ".././7a/z100bw"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z29a-kc-bc",
+          "target": ".././7a/z29a"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z39a",
+          "target": ".././7a/z39-a"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/zenith",
+          "target": ".././68/h19"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z19",
+          "target": ".././68/h19"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/zen8001",
+          "target": ".././63/cci"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z-100bw",
+          "target": ".././7a/z100bw"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/z-100",
+          "target": ".././7a/z100"
+        },
+        {
+          "path": ".venv/share/terminfo/7a/zenith29",
+          "target": ".././7a/z29"
+        },
+        {
+          "path": ".venv/share/terminfo/38/8510",
+          "target": ".././63/citoh"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dialogue",
+          "target": ".././61/ampex80"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d412+w",
+          "target": ".././64/d412-unix-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d460-7b-w",
+          "target": ".././64/d410-7b-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/datapoint",
+          "target": ".././64/dp3360"
+        },
+        {
+          "path": ".venv/share/terminfo/64/ds40",
+          "target": ".././74/tty40"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix-s-ccc",
+          "target": ".././64/d430c-unix-s-ccc"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dg6134",
+          "target": ".././64/dg450"
+        },
+        {
+          "path": ".venv/share/terminfo/64/datamedia2500",
+          "target": ".././64/dm2500"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-200x75",
+          "target": ".././78/xnuppc-200x75"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d470-dg",
+          "target": ".././64/d470c-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-f2",
+          "target": ".././78/xnuppc-f2"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-m-f2",
+          "target": ".././78/xnuppc-m-f2"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-256x96-m",
+          "target": ".././78/xnuppc-256x96-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d412+",
+          "target": ".././64/d412-unix"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d461",
+          "target": ".././64/d410"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d460",
+          "target": ".././64/d410"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dt-100",
+          "target": ".././64/dt100"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-dg-ccc",
+          "target": ".././64/d430c-dg-ccc"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d464-unix-25",
+          "target": ".././64/d414-unix-25"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dt80w",
+          "target": ".././64/dm80w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-dg",
+          "target": ".././64/d430c-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/diablo450",
+          "target": ".././64/diablo1620"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462+25",
+          "target": ".././64/d412-unix-25"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d411-w",
+          "target": ".././64/d410-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d400-dg",
+          "target": ".././64/d400"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dku7102-sna",
+          "target": ".././74/tws2102-sna"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d463-unix",
+          "target": ".././64/d413-unix"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d450",
+          "target": ".././64/d400"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d412+sr",
+          "target": ".././64/d412-unix-sr"
+        },
+        {
+          "path": ".venv/share/terminfo/64/diablo",
+          "target": ".././64/diablo1640"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462e-dg",
+          "target": ".././64/d412-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dmdt80",
+          "target": ".././64/dm80"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix-sr",
+          "target": ".././64/d430c-unix-sr"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d461-w",
+          "target": ".././64/d410-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/ds40-2",
+          "target": ".././74/tty40"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d460-w",
+          "target": ".././64/d410-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-128x40-m",
+          "target": ".././78/xnuppc-128x40-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-160x64",
+          "target": ".././78/xnuppc-160x64"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d215-dg",
+          "target": ".././64/d211-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d200-dg",
+          "target": ".././64/d200"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d214",
+          "target": ".././64/d210"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dt80",
+          "target": ".././64/dm80"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dwk-vt",
+          "target": ".././64/dwk"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dmdt80w",
+          "target": ".././64/dm80w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin",
+          "target": ".././78/xnuppc"
+        },
+        {
+          "path": ".venv/share/terminfo/64/diablo-lm",
+          "target": ".././64/diablo1640-lm"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-b",
+          "target": ".././78/xnuppc-b"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix-w",
+          "target": ".././64/d430c-unix-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462+w",
+          "target": ".././64/d412-unix-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dd5000",
+          "target": ".././64/delta"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462-unix-s",
+          "target": ".././64/d412-unix-s"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d2-dg",
+          "target": ".././64/dg6053"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462+sr",
+          "target": ".././64/d412-unix-sr"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix-ccc",
+          "target": ".././64/d430c-unix-ccc"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-128x48",
+          "target": ".././78/xnuppc-128x48"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-80x30",
+          "target": ".././78/xnuppc-80x30"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-80x25",
+          "target": ".././78/xnuppc-80x25"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dm1521",
+          "target": ".././64/dm1520"
+        },
+        {
+          "path": ".venv/share/terminfo/64/ddr3180",
+          "target": ".././64/ddr"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dialogue80",
+          "target": ".././61/ampex80"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dg-ansi",
+          "target": ".././64/dg210"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d461-dg",
+          "target": ".././64/d410-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d216e+dg",
+          "target": ".././64/d216-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d460-7b",
+          "target": ".././64/d410-7b"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-90x30-m",
+          "target": ".././78/xnuppc-90x30-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d461-7b",
+          "target": ".././64/d410-7b"
+        },
+        {
+          "path": ".venv/share/terminfo/64/datagraphix",
+          "target": ".././64/d132"
+        },
+        {
+          "path": ".venv/share/terminfo/64/decwriter",
+          "target": ".././64/dw2"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dmd",
+          "target": ".././61/att5620"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d230-dg",
+          "target": ".././64/d230c-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/decpro",
+          "target": ".././70/pro350"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462-unix-w",
+          "target": ".././64/d412-unix-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/diablo1720",
+          "target": ".././64/diablo1620"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d464-unix",
+          "target": ".././64/d414-unix"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-160x64-m",
+          "target": ".././78/xnuppc-160x64-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dw",
+          "target": ".././64/dw2"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dmd-24",
+          "target": ".././61/att5620-24"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d215-7b",
+          "target": ".././64/d211-7b"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dg605x",
+          "target": ".././64/dg6053"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix",
+          "target": ".././64/d430c-unix"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d216e+",
+          "target": ".././64/d216-unix"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dec-vt330",
+          "target": ".././76/vt340"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d216+25",
+          "target": ".././64/d216-unix-25"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d216+dg",
+          "target": ".././64/d216-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dg100",
+          "target": ".././64/dg6053-old"
+        },
+        {
+          "path": ".venv/share/terminfo/64/diablo1730",
+          "target": ".././64/diablo1640"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d411-7b-w",
+          "target": ".././64/d410-7b-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d470-7b",
+          "target": ".././64/d470c-7b"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix-s",
+          "target": ".././64/d430c-unix-s"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d463-unix-sr",
+          "target": ".././64/d413-unix-sr"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462-unix-25",
+          "target": ".././64/d412-unix-25"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-f",
+          "target": ".././78/xnuppc-f"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d230",
+          "target": ".././64/d230c"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d450-dg",
+          "target": ".././64/d400"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-m-f",
+          "target": ".././78/xnuppc-m-f"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d464-unix-sr",
+          "target": ".././64/d414-unix-sr"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d412+dg",
+          "target": ".././64/d412-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-128x40",
+          "target": ".././78/xnuppc-128x40"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d216+",
+          "target": ".././64/d216-unix"
+        },
+        {
+          "path": ".venv/share/terminfo/64/diablo630",
+          "target": ".././64/diablo1640"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d215",
+          "target": ".././64/d211"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d463-unix-s",
+          "target": ".././64/d413-unix-s"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-128x48-m",
+          "target": ".././78/xnuppc-128x48-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-90x30",
+          "target": ".././78/xnuppc-90x30"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-200x64",
+          "target": ".././78/xnuppc-200x64"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462-dg",
+          "target": ".././64/d412-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d460-dg",
+          "target": ".././64/d410-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dec-vt340",
+          "target": ".././76/vt340"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix-25",
+          "target": ".././64/d430c-unix-25"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462+s",
+          "target": ".././64/d412-unix-s"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d578-dg",
+          "target": ".././64/d577-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dku7103-sna",
+          "target": ".././74/tws2103-sna"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dt-100w",
+          "target": ".././64/dt100w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d2",
+          "target": ".././64/dg6053"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d463-unix-w",
+          "target": ".././64/d413-unix-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-112x37-m",
+          "target": ".././78/xnuppc-112x37-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d463-unix-25",
+          "target": ".././64/d413-unix-25"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d411-7b",
+          "target": ".././64/d410-7b"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d214-dg",
+          "target": ".././64/d210-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d411",
+          "target": ".././64/d410"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d461-7b-w",
+          "target": ".././64/d410-7b-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-144x48",
+          "target": ".././78/xnuppc-144x48"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d412+s",
+          "target": ".././64/d412-unix-s"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-100x37",
+          "target": ".././78/xnuppc-100x37"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-256x96",
+          "target": ".././78/xnuppc-256x96"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix-sr-ccc",
+          "target": ".././64/d430c-unix-sr-ccc"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d216e-unix",
+          "target": ".././64/d216-unix"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462+dg",
+          "target": ".././64/d412-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462-unix",
+          "target": ".././64/d412-unix"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d464-unix-s",
+          "target": ".././64/d414-unix-s"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix-w-ccc",
+          "target": ".././64/d430c-unix-w-ccc"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d464-unix-w",
+          "target": ".././64/d414-unix-w"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dataspeed40",
+          "target": ".././74/tty40"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d413-dg",
+          "target": ".././64/d412-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dmd1",
+          "target": ".././61/att5620-1"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462-unix-sr",
+          "target": ".././64/d412-unix-sr"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d412+25",
+          "target": ".././64/d412-unix-25"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-200x64-m",
+          "target": ".././78/xnuppc-200x64-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d217-dg",
+          "target": ".././64/d216-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dku7102",
+          "target": ".././74/tws-generic"
+        },
+        {
+          "path": ".venv/share/terminfo/64/diablo1740",
+          "target": ".././64/diablo1640"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d80",
+          "target": ".././61/ampex80"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d470",
+          "target": ".././64/d470c"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d216e-dg",
+          "target": ".././64/d216-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/diablo1640-m8",
+          "target": ".././64/diablo1620-m8"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-112x37",
+          "target": ".././78/xnuppc-112x37"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d462+",
+          "target": ".././64/d412-unix"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-m-b",
+          "target": ".././78/xnuppc-m-b"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d430-unix-25-ccc",
+          "target": ".././64/d430c-unix-25-ccc"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-100x37-m",
+          "target": ".././78/xnuppc-100x37-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-144x48-m",
+          "target": ".././78/xnuppc-144x48-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-m",
+          "target": ".././78/xnuppc-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dmd-34",
+          "target": ".././61/att5620-34"
+        },
+        {
+          "path": ".venv/share/terminfo/64/dec-vt400",
+          "target": ".././76/vt400"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-80x30-m",
+          "target": ".././78/xnuppc-80x30-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-200x75-m",
+          "target": ".././78/xnuppc-200x75-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/darwin-80x25-m",
+          "target": ".././78/xnuppc-80x25-m"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d463-dg",
+          "target": ".././64/d412-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/64/d411-dg",
+          "target": ".././64/d410-dg"
+        },
+        {
+          "path": ".venv/share/terminfo/39/955-w",
+          "target": ".././74/tvi955-w"
+        },
+        {
+          "path": ".venv/share/terminfo/39/955-hb",
+          "target": ".././74/tvi955-hb"
+        },
+        {
+          "path": ".venv/share/terminfo/6b/kterm-co",
+          "target": ".././6b/kterm-color"
+        },
+        {
+          "path": ".venv/share/terminfo/6b/kds6402",
+          "target": ".././69/icl6404"
+        },
+        {
+          "path": ".venv/share/terminfo/6b/kds7372-w",
+          "target": ".././69/icl6404-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6b/kds7372",
+          "target": ".././69/icl6404"
+        },
+        {
+          "path": ".venv/share/terminfo/6b/k45",
+          "target": ".././68/hp2621-k45"
+        },
+        {
+          "path": ".venv/share/terminfo/6b/kaypro2",
+          "target": ".././6b/kaypro"
+        },
+        {
+          "path": ".venv/share/terminfo/6b/ktm",
+          "target": ".././73/synertek"
+        },
+        {
+          "path": ".venv/share/terminfo/6b/kon2",
+          "target": ".././6b/kon"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c100-rv-4p",
+          "target": ".././63/c100-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cgc2",
+          "target": ".././63/cad68-2"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons25-iso8859",
+          "target": ".././63/cons25l1"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons50-koi8r-m",
+          "target": ".././63/cons50r-m"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c321",
+          "target": ".././63/contel301"
+        },
+        {
+          "path": ".venv/share/terminfo/63/citc",
+          "target": ".././63/cit101"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept108-w8p",
+          "target": ".././63/c108-w"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept108",
+          "target": ".././63/c108"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons25-koi8r-m",
+          "target": ".././63/cons25r-m"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c108-w-8p",
+          "target": ".././63/c108-w"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cops",
+          "target": ".././63/cops10"
+        },
+        {
+          "path": ".venv/share/terminfo/63/contel321",
+          "target": ".././63/contel301"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c100-1p",
+          "target": ".././6f/oc100"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cx",
+          "target": ".././63/color_xterm"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept108-w-8",
+          "target": ".././63/c108-w"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c108-rv-8p",
+          "target": ".././63/c108-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cci1",
+          "target": ".././63/cci"
+        },
+        {
+          "path": ".venv/share/terminfo/63/coherent",
+          "target": ".././70/pc-coherent"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c100-4p",
+          "target": ".././63/c100"
+        },
+        {
+          "path": ".venv/share/terminfo/63/ci8510",
+          "target": ".././63/citoh"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons25-iso-m",
+          "target": ".././63/cons25l1-m"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept100-rv",
+          "target": ".././63/c100-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons50-koi8r",
+          "target": ".././63/cons50r"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept-avt",
+          "target": ".././61/avt"
+        },
+        {
+          "path": ".venv/share/terminfo/63/colorscan",
+          "target": ".././63/cs10"
+        },
+        {
+          "path": ".venv/share/terminfo/63/citoh-ps",
+          "target": ".././63/citoh-prop"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cops-10",
+          "target": ".././63/cops10"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept100",
+          "target": ".././63/c100"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept108-8p",
+          "target": ".././63/c108"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c301",
+          "target": ".././63/contel301"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c108-8p",
+          "target": ".././63/c108"
+        },
+        {
+          "path": ".venv/share/terminfo/63/chromatics",
+          "target": ".././63/cg7900"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cit-80",
+          "target": ".././63/cit80"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons60-iso-m",
+          "target": ".././63/cons60l1-m"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons60-koi8r",
+          "target": ".././63/cons60r"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept108rv4p",
+          "target": ".././63/c108-rv-4p"
+        },
+        {
+          "path": ".venv/share/terminfo/63/contour-latest",
+          "target": ".././63/contour"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons60-koi8r-m",
+          "target": ".././63/cons60r-m"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons50-iso-m",
+          "target": ".././63/cons50l1-m"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons50-iso8859",
+          "target": ".././63/cons50l1"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept108-4p",
+          "target": ".././63/c108-4p"
+        },
+        {
+          "path": ".venv/share/terminfo/63/ct82",
+          "target": ".././73/swtp"
+        },
+        {
+          "path": ".venv/share/terminfo/63/concept",
+          "target": ".././63/c100"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c300",
+          "target": ".././63/contel300"
+        },
+        {
+          "path": ".venv/share/terminfo/63/c104",
+          "target": ".././63/c100"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons60-iso",
+          "target": ".././63/cons60l1"
+        },
+        {
+          "path": ".venv/share/terminfo/63/crt-vt220",
+          "target": ".././63/crt"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cons25-koi8-r",
+          "target": ".././63/cons25r"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cx100",
+          "target": ".././63/color_xterm"
+        },
+        {
+          "path": ".venv/share/terminfo/63/contel320",
+          "target": ".././63/contel300"
+        },
+        {
+          "path": ".venv/share/terminfo/63/cgc3",
+          "target": ".././63/cad68-3"
+        },
+        {
+          "path": ".venv/share/terminfo/37/730MTG-41r",
+          "target": ".././61/att730r-41"
+        },
+        {
+          "path": ".venv/share/terminfo/37/730MTG-24",
+          "target": ".././61/att730-24"
+        },
+        {
+          "path": ".venv/share/terminfo/37/730MTGr-24",
+          "target": ".././61/att730r-24"
+        },
+        {
+          "path": ".venv/share/terminfo/37/730MTG-41",
+          "target": ".././61/att730-41"
+        },
+        {
+          "path": ".venv/share/terminfo/37/730MTGr",
+          "target": ".././61/att730r"
+        },
+        {
+          "path": ".venv/share/terminfo/67/guru-lp",
+          "target": ".././67/guru-76-lp"
+        },
+        {
+          "path": ".venv/share/terminfo/67/gt100a",
+          "target": ".././69/i100"
+        },
+        {
+          "path": ".venv/share/terminfo/67/guru-33",
+          "target": ".././67/guru"
+        },
+        {
+          "path": ".venv/share/terminfo/67/guru-33-s",
+          "target": ".././67/guru-s"
+        },
+        {
+          "path": ".venv/share/terminfo/67/gt100",
+          "target": ".././69/i100"
+        },
+        {
+          "path": ".venv/share/terminfo/67/gs5430",
+          "target": ".././61/att505"
+        },
+        {
+          "path": ".venv/share/terminfo/67/guru+unk",
+          "target": ".././67/guru"
+        },
+        {
+          "path": ".venv/share/terminfo/67/guru-33-rv",
+          "target": ".././67/guru-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/67/gs5430-24",
+          "target": ".././61/att505-24"
+        },
+        {
+          "path": ".venv/share/terminfo/67/gs5430-22",
+          "target": ".././61/att505-22"
+        },
+        {
+          "path": ".venv/share/terminfo/67/go-225",
+          "target": ".././67/go225"
+        },
+        {
+          "path": ".venv/share/terminfo/6a/jerq",
+          "target": ".././62/blit"
+        },
+        {
+          "path": ".venv/share/terminfo/75/ultima2",
+          "target": ".././69/ims-ansi"
+        },
+        {
+          "path": ".venv/share/terminfo/75/unixpc",
+          "target": ".././61/att7300"
+        },
+        {
+          "path": ".venv/share/terminfo/75/uniterm49",
+          "target": ".././75/uniterm"
+        },
+        {
+          "path": ".venv/share/terminfo/75/ultimaII",
+          "target": ".././69/ims-ansi"
+        },
+        {
+          "path": ".venv/share/terminfo/6c/la120",
+          "target": ".././64/dw3"
+        },
+        {
+          "path": ".venv/share/terminfo/6c/layer",
+          "target": ".././61/att5620-s"
+        },
+        {
+          "path": ".venv/share/terminfo/6c/luna68k",
+          "target": ".././6c/luna"
+        },
+        {
+          "path": ".venv/share/terminfo/6c/lft-pc850",
+          "target": ".././6c/lft"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vk100",
+          "target": ".././67/gigi"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt200-old",
+          "target": ".././76/vt220-old"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt220-8",
+          "target": ".././76/vt220-8bit"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-bot-s",
+          "target": ".././76/vt100-s-bot"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt200",
+          "target": ".././76/vt220"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-s-top",
+          "target": ".././76/vt100-s"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vip7800-w",
+          "target": ".././76/vip-w"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-w-nav",
+          "target": ".././76/vt100-nav-w"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-bm-o",
+          "target": ".././6e/nwp512"
+        },
+        {
+          "path": ".venv/share/terminfo/76/v200-nam",
+          "target": ".././76/vt220-nam"
+        },
+        {
+          "path": ".venv/share/terminfo/76/v320n",
+          "target": ".././76/vt320nam"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt220-js",
+          "target": ".././76/vt200-js"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vtnt",
+          "target": ".././6d/ms-vt100-color"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-bm",
+          "target": ".././6e/nwp512"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt330",
+          "target": ".././76/vt340"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vv100",
+          "target": ".././6d/mvterm"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-nam",
+          "target": ".././76/vt100nam"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt-61",
+          "target": ".././76/vt61"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vs100-x10",
+          "target": ".././78/x10term"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vip7800-H",
+          "target": ".././76/vip-H"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vip7800-Hw",
+          "target": ".././76/vip-Hw"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vitty",
+          "target": ".././61/att5620-s"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100+",
+          "target": ".././6d/ms-vt100+"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt300-nam",
+          "target": ".././76/vt320-nam"
+        },
+        {
+          "path": ".venv/share/terminfo/76/venix",
+          "target": ".././70/pc-venix"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vc203",
+          "target": ".././76/vc303"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-w-am",
+          "target": ".././76/vt100-w"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt300-w",
+          "target": ".././76/vt320-w"
+        },
+        {
+          "path": ".venv/share/terminfo/76/viewpoint3a+",
+          "target": ".././76/vp3a+"
+        },
+        {
+          "path": ".venv/share/terminfo/76/viewpoint90",
+          "target": ".././76/vp90"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-nam-w",
+          "target": ".././76/vt100-w-nam"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vc403a",
+          "target": ".././76/vc303a"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vc103",
+          "target": ".././76/vc303"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-top-s",
+          "target": ".././76/vt100-s"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt200-8",
+          "target": ".././76/vt220-8bit"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt200-w",
+          "target": ".././76/vt220-w"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt100-am",
+          "target": ".././76/vt100"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vs100",
+          "target": ".././78/xterm-24"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vc414h",
+          "target": ".././76/vc414"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt400-24",
+          "target": ".././76/vt400"
+        },
+        {
+          "path": ".venv/share/terminfo/76/visual603",
+          "target": ".././76/vi603"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt300",
+          "target": ".././76/vt320"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt-utf8",
+          "target": ".././6d/ms-vt-utf8"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt300-w-nam",
+          "target": ".././76/vt320-w-nam"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vapple",
+          "target": ".././61/apple-videx3"
+        },
+        {
+          "path": ".venv/share/terminfo/76/viewpoint60",
+          "target": ".././76/vp60"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt61.5",
+          "target": ".././76/vt61"
+        },
+        {
+          "path": ".venv/share/terminfo/76/vt200-8bit",
+          "target": ".././76/vt220-8bit"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p12-m-w",
+          "target": ".././70/prism12-m-w"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pe550",
+          "target": ".././62/bantam"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pt505-24",
+          "target": ".././61/att505-24"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p14-m",
+          "target": ".././70/prism14-m"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p8",
+          "target": ".././70/prism8"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pcansi33m",
+          "target": ".././70/pcansi-33-m"
+        },
+        {
+          "path": ".venv/share/terminfo/70/psterm-basic",
+          "target": ".././70/psterm"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pc3r-m",
+          "target": ".././63/cons25r-m"
+        },
+        {
+          "path": ".venv/share/terminfo/70/prism8gl",
+          "target": ".././70/p8gl"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pt505",
+          "target": ".././61/att505"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pc3-bold",
+          "target": ".././69/ibmpc3"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p5",
+          "target": ".././70/prism5"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p9-8-w",
+          "target": ".././70/prism9-8-w"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pc7300",
+          "target": ".././61/att7300"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p8-w",
+          "target": ".././70/prism8-w"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pc3r",
+          "target": ".././63/cons25r"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pcansi25m",
+          "target": ".././70/pcansi-25-m"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pcansi43",
+          "target": ".././70/pcansi-43"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pe6300",
+          "target": ".././70/pe1251"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p14-m-w",
+          "target": ".././70/prism14-m-w"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pcansi-mono",
+          "target": ".././70/pcansi-m"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p9-8",
+          "target": ".././70/prism9-8"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pmconsole",
+          "target": ".././70/pmcons"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pt200",
+          "target": ".././70/pt100"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pe1100",
+          "target": ".././66/fox"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pcansi33",
+          "target": ".././70/pcansi-33"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p7",
+          "target": ".././70/prism7"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pcansi25",
+          "target": ".././70/pcansi-25"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pt200w",
+          "target": ".././70/pt100w"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pe6100",
+          "target": ".././62/bantam"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p12-w",
+          "target": ".././70/prism12-w"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p12",
+          "target": ".././70/prism12"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pcconsole",
+          "target": ".././70/pccons"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p14",
+          "target": ".././70/prism14"
+        },
+        {
+          "path": ".venv/share/terminfo/70/psx_ansi",
+          "target": ".././61/ansi-nt"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pcz19",
+          "target": ".././70/pc-coherent"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p9",
+          "target": ".././70/prism9"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p9-w",
+          "target": ".././70/prism9-w"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p4",
+          "target": ".././70/prism4"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p14-w",
+          "target": ".././70/prism14-w"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pe1200",
+          "target": ".././6f/owl"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pt505-22",
+          "target": ".././61/att505-22"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pckermit12",
+          "target": ".././70/pckermit"
+        },
+        {
+          "path": ".venv/share/terminfo/70/p12-m",
+          "target": ".././70/prism12-m"
+        },
+        {
+          "path": ".venv/share/terminfo/70/pe6312",
+          "target": ".././70/pe1251"
+        },
+        {
+          "path": ".venv/share/terminfo/70/printer",
+          "target": ".././6c/lpr"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tn1200",
+          "target": ".././74/terminet1200"
+        },
+        {
+          "path": ".venv/share/terminfo/74/teken-vt",
+          "target": ".././74/teken"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty4424",
+          "target": ".././61/att4424"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-mc-2p",
+          "target": ".././74/tvi920b-2p-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ti916-220-8",
+          "target": ".././74/ti916-8"
+        },
+        {
+          "path": ".venv/share/terminfo/74/trs80II",
+          "target": ".././74/trs2"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-unk-2p",
+          "target": ".././74/tvi920b-2p-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5410v1-w",
+          "target": ".././61/att4410v1-w"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty4420",
+          "target": ".././61/att4420"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920b-p-2p",
+          "target": ".././74/tvi920b-2p-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912b-mc-2p",
+          "target": ".././74/tvi912b-2p-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5420-rv-nl",
+          "target": ".././61/att4415-rv-nl"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tek4012",
+          "target": ".././74/tek"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ti916-220-7",
+          "target": ".././74/ti916"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-p-vb",
+          "target": ".././74/tvi912b-vb-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5425-w",
+          "target": ".././61/att5425-w"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-vb-unk",
+          "target": ".././74/tvi912b-vb-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi914",
+          "target": ".././74/tvi912"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ti707",
+          "target": ".././74/ti703"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tw52-color",
+          "target": ".././74/tw52"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5420-nl",
+          "target": ".././61/att4415-nl"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5420",
+          "target": ".././61/att4415"
+        },
+        {
+          "path": ".venv/share/terminfo/74/terminet300",
+          "target": ".././74/terminet1200"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-unk",
+          "target": ".././74/tvi920b-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-2p",
+          "target": ".././74/tvi920b-2p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty4424m",
+          "target": ".././61/att4424m"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5620-34",
+          "target": ".././61/att5620-34"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912b-p-2p",
+          "target": ".././74/tvi912b-2p-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-2p-p",
+          "target": ".././74/tvi912b-2p-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-2p-p",
+          "target": ".././74/tvi920b-2p-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c",
+          "target": ".././74/tvi912b"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-vb",
+          "target": ".././74/tvi912b-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920b-p-vb",
+          "target": ".././74/tvi920b-vb-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ti733",
+          "target": ".././74/ti700"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-mc-vb",
+          "target": ".././74/tvi920b-vb-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty4424-1",
+          "target": ".././61/att4424-1"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920b-mc-vb",
+          "target": ".././74/tvi920b-vb-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-2p-unk",
+          "target": ".././74/tvi912b-2p-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ts1p",
+          "target": ".././66/falco-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5410",
+          "target": ".././61/att4410"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tek4107brl",
+          "target": ".././74/tek4106brl"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5425",
+          "target": ".././61/att5425"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tek4027-ex",
+          "target": ".././74/tek4025-ex"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-2p",
+          "target": ".././74/tvi912b-2p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-unk-vb",
+          "target": ".././74/tvi912b-vb-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tab",
+          "target": ".././74/tab132"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty4426",
+          "target": ".././61/att4426"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5620-24",
+          "target": ".././61/att5620-24"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ttydmd",
+          "target": ".././61/att5620"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-p-2p",
+          "target": ".././74/tvi912b-2p-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-vb-p",
+          "target": ".././74/tvi912b-vb-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920b-unk-2p",
+          "target": ".././74/tvi920b-2p-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5420+nl",
+          "target": ".././61/att4415+nl"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ti735",
+          "target": ".././74/ti700"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920",
+          "target": ".././74/tvi912"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-vb-mc",
+          "target": ".././74/tvi920b-vb-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tab132-15",
+          "target": ".././74/tab132"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5420-rv",
+          "target": ".././61/att4415-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-mc",
+          "target": ".././74/tvi912b-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ti800",
+          "target": ".././74/ti700"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-unk-vb",
+          "target": ".././74/tvi920b-vb-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ts1",
+          "target": ".././66/falco"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-p-vb",
+          "target": ".././74/tvi920b-vb-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5620",
+          "target": ".././61/att5620"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-mc-2p",
+          "target": ".././74/tvi912b-2p-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912b-unk-vb",
+          "target": ".././74/tvi912b-vb-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5420-w",
+          "target": ".././61/att4415-w"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-2p-unk",
+          "target": ".././74/tvi920b-2p-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/terminet",
+          "target": ".././74/terminet1200"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-vb-p",
+          "target": ".././74/tvi920b-vb-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-p",
+          "target": ".././74/tvi920b-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-vb-unk",
+          "target": ".././74/tvi920b-vb-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/t653x",
+          "target": ".././74/tandem653"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-unk-2p",
+          "target": ".././74/tvi912b-2p-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-2p-mc",
+          "target": ".././74/tvi912b-2p-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tek4025",
+          "target": ".././74/tek4024"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ts-1",
+          "target": ".././66/falco"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-p-2p",
+          "target": ".././74/tvi920b-2p-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c",
+          "target": ".././74/tvi920b"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5420-w-nl",
+          "target": ".././61/att4415-w-nl"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ts-1p",
+          "target": ".././66/falco-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tek4109brl",
+          "target": ".././74/tek4106brl"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tek4109",
+          "target": ".././74/tek4107"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920b-mc-2p",
+          "target": ".././74/tvi920b-2p-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/trsII",
+          "target": ".././74/trs2"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tgtelnet",
+          "target": ".././70/pilot"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-vb-mc",
+          "target": ".././74/tvi912b-vb-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5425-nl",
+          "target": ".././61/att5425-nl"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912b-mc-vb",
+          "target": ".././74/tvi912b-vb-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5410-w",
+          "target": ".././61/att5410-w"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-mc",
+          "target": ".././74/tvi920b-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5420-w-rv-n",
+          "target": ".././61/att4415-w-rv-n"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-2p-mc",
+          "target": ".././74/tvi920b-2p-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tek4114",
+          "target": ".././74/tek4112"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ti745",
+          "target": ".././74/ti700"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920c-vb",
+          "target": ".././74/tvi920b-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-mc-vb",
+          "target": ".././74/tvi912b-vb-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tek4027",
+          "target": ".././74/tek4024"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5620-s",
+          "target": ".././61/att5620-s"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912b-unk-2p",
+          "target": ".././74/tvi912b-2p-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ts100-sp",
+          "target": ".././74/ts100"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tkterm",
+          "target": ".././74/tt"
+        },
+        {
+          "path": ".venv/share/terminfo/74/ti707-w",
+          "target": ".././74/ti703-w"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-unk",
+          "target": ".././74/tvi912b-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5420-w-rv",
+          "target": ".././61/att4415-w-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty35",
+          "target": ".././74/tty33"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tn300",
+          "target": ".././74/terminet1200"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912b-p-vb",
+          "target": ".././74/tvi912b-vb-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi920b-unk-vb",
+          "target": ".././74/tvi920b-vb-unk"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5620-1",
+          "target": ".././61/att5620-1"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tvi912c-p",
+          "target": ".././74/tvi912b-p"
+        },
+        {
+          "path": ".venv/share/terminfo/74/teleray",
+          "target": ".././74/t1061"
+        },
+        {
+          "path": ".venv/share/terminfo/74/tty5410v1",
+          "target": ".././61/att5410v1"
+        },
+        {
+          "path": ".venv/share/terminfo/33/386at",
+          "target": ".././61/att6386"
+        },
+        {
+          "path": ".venv/share/terminfo/33/3b1",
+          "target": ".././61/att7300"
+        },
+        {
+          "path": ".venv/share/terminfo/51/Q310-vip-w",
+          "target": ".././76/vip-w"
+        },
+        {
+          "path": ".venv/share/terminfo/51/Q310-vip-H-am",
+          "target": ".././76/vip-H"
+        },
+        {
+          "path": ".venv/share/terminfo/51/Q310-vip-H",
+          "target": ".././76/vip-H"
+        },
+        {
+          "path": ".venv/share/terminfo/51/Q310-vip-w-am",
+          "target": ".././76/vip-w"
+        },
+        {
+          "path": ".venv/share/terminfo/51/Q310-vip-Hw",
+          "target": ".././76/vip-Hw"
+        },
+        {
+          "path": ".venv/share/terminfo/51/Q306-8-pc",
+          "target": ".././62/bq300-8-pc"
+        },
+        {
+          "path": ".venv/share/terminfo/72/rxvt-color",
+          "target": ".././72/rxvt"
+        },
+        {
+          "path": ".venv/share/terminfo/72/regent200",
+          "target": ".././72/regent60"
+        },
+        {
+          "path": ".venv/share/terminfo/72/rebus3180",
+          "target": ".././64/ddr"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp98720",
+          "target": ".././68/hp9837"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2621k45",
+          "target": ".././68/hp2621-k45"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp45",
+          "target": ".././68/hp2645"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2624a-10p",
+          "target": ".././68/hp2624-10p"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp700",
+          "target": ".././68/hpansi"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h19a",
+          "target": ".././68/h19-a"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp98550a-color",
+          "target": ".././68/hp98550-color"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h19-b",
+          "target": ".././68/h19"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h-100",
+          "target": ".././7a/z100"
+        },
+        {
+          "path": ".venv/share/terminfo/68/he80",
+          "target": ".././68/hazel"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2624b-10p",
+          "target": ".././68/hp2624-10p"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2647a",
+          "target": ".././68/hp2641a"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2626a",
+          "target": ".././68/hp2626"
+        },
+        {
+          "path": ".venv/share/terminfo/68/heathkit",
+          "target": ".././68/h19"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2621-wl",
+          "target": ".././68/hp2621"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2397",
+          "target": ".././68/hp2397a"
+        },
+        {
+          "path": ".venv/share/terminfo/68/heath-ansi",
+          "target": ".././68/h19-a"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h29a-kc-uc",
+          "target": ".././7a/z29a-kc-uc"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hft",
+          "target": ".././69/ibm5081"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2621A",
+          "target": ".././68/hp2621"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2623a",
+          "target": ".././68/hp2623"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp98721",
+          "target": ".././68/hp9837"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2622a",
+          "target": ".././68/hp2622"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2621a-a",
+          "target": ".././68/hp2621-a"
+        },
+        {
+          "path": ".venv/share/terminfo/68/htx11",
+          "target": ".././7a/ztx"
+        },
+        {
+          "path": ".venv/share/terminfo/68/heath-19",
+          "target": ".././68/h19"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2624b-4p",
+          "target": ".././68/hp2624"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h19kermit",
+          "target": ".././68/h19k"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2626p",
+          "target": ".././68/hp2626"
+        },
+        {
+          "path": ".venv/share/terminfo/68/heath",
+          "target": ".././68/h19"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hpex2",
+          "target": ".././68/hp2"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2644a",
+          "target": ".././68/hp2640b"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2382",
+          "target": ".././68/hp2382a"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h100bw",
+          "target": ".././7a/z100bw"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h19g",
+          "target": ".././68/h19-g"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h29a-kc-bc",
+          "target": ".././7a/z29a"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2621a",
+          "target": ".././68/hp2621"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp98550a",
+          "target": ".././68/hp98550"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp70092A",
+          "target": ".././68/hp70092"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2624b",
+          "target": ".././68/hp2624"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp70092a",
+          "target": ".././68/hp70092"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h19-smul",
+          "target": ".././68/h19-us"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h80",
+          "target": ".././68/hazel"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2645a",
+          "target": ".././68/hp2641a"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2648a",
+          "target": ".././68/hp2648"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h100",
+          "target": ".././7a/z100"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h19us",
+          "target": ".././68/h19-us"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2624a",
+          "target": ".././68/hp2624"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp",
+          "target": ".././68/hpgeneric"
+        },
+        {
+          "path": ".venv/share/terminfo/68/hp2624b-4p-p",
+          "target": ".././68/hp2624b-p"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h-100bw",
+          "target": ".././7a/z100bw"
+        },
+        {
+          "path": ".venv/share/terminfo/68/heathkit-a",
+          "target": ".././68/h19-a"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h29a-nkc-uc",
+          "target": ".././7a/z29a-nkc-uc"
+        },
+        {
+          "path": ".venv/share/terminfo/68/h29a-nkc-bc",
+          "target": ".././7a/z29a-nkc-bc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60",
+          "target": ".././77/wy60"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160-43-w",
+          "target": ".././77/wy160-43-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse350-w",
+          "target": ".././77/wy350-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160-w",
+          "target": ".././77/wy160-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy325w-24",
+          "target": ".././77/wy325-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse85-w",
+          "target": ".././77/wy85-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy325-80",
+          "target": ".././77/wy325-25"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-24",
+          "target": ".././77/wy520-24"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse185-wvb",
+          "target": ".././77/wy185-wvb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse30",
+          "target": ".././77/wy30"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse150-w",
+          "target": ".././77/wy120-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse185-w",
+          "target": ".././77/wy185-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325-42",
+          "target": ".././77/wy325-42"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse99gt-wvb",
+          "target": ".././77/wy99gt-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse50-mc",
+          "target": ".././77/wy50-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-pc-vb",
+          "target": ".././77/wy520-epc-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse75ap",
+          "target": ".././77/wy75ap"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse50-w",
+          "target": ".././77/wy50-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse350-vb",
+          "target": ".././77/wy350-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse120-25-w",
+          "target": ".././77/wy120-25-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325-43",
+          "target": ".././77/wy325-43"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse50-wvb",
+          "target": ".././77/wy50-wvb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse30-vb",
+          "target": ".././77/wy30-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-w",
+          "target": ".././77/wy520-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse99gt",
+          "target": ".././77/wy99gt"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-48pc",
+          "target": ".././77/wy520-48pc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse85",
+          "target": ".././77/wy85"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy99fgt",
+          "target": ".././77/wy99f"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-PC",
+          "target": ".././69/ibmpc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse150-25-w",
+          "target": ".././77/wy120-25-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse120-wvb",
+          "target": ".././77/wy120-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325-25w",
+          "target": ".././77/wy325-25w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy99fgta",
+          "target": ".././77/wy99fa"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse75-wvb",
+          "target": ".././77/wy75-wvb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-316X",
+          "target": ".././69/ibm3161"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160-42-w",
+          "target": ".././77/wy160-42-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse85-vb",
+          "target": ".././77/wy85-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy-99fgta",
+          "target": ".././77/wy99fa"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse120-vb",
+          "target": ".././77/wy120-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325-25",
+          "target": ".././77/wy325-25"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-vb",
+          "target": ".././77/wy60-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy150-25-w",
+          "target": ".././77/wy120-25-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse150",
+          "target": ".././77/wy120"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-wvb",
+          "target": ".././77/wy60-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-pc-24",
+          "target": ".././77/wy520-epc-24"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy60-AT",
+          "target": ".././69/ibm5151"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-vb",
+          "target": ".././77/wy520-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160-wvb",
+          "target": ".././77/wy160-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy-75ap",
+          "target": ".././77/wy75ap"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse50",
+          "target": ".././77/wy50"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse99gt-25",
+          "target": ".././77/wy99gt-25"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325-43w",
+          "target": ".././77/wy325-43w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse350",
+          "target": ".././77/wy350"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse185-24",
+          "target": ".././77/wy185-24"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-epc",
+          "target": ".././77/wy520-epc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy60-316X",
+          "target": ".././69/ibm3161"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse120-25",
+          "target": ".././77/wy120-25"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325",
+          "target": ".././77/wy325"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse75-w",
+          "target": ".././77/wy75-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse185",
+          "target": ".././77/wy185"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse50-vb",
+          "target": ".././77/wy50-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325-w",
+          "target": ".././77/wy325-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-48wpc",
+          "target": ".././77/wy520-48wpc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-48",
+          "target": ".././77/wy520-48"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse75-mc",
+          "target": ".././77/wy75-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-AT",
+          "target": ".././69/ibm5151"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy325-wvb",
+          "target": ".././77/wy325-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse120-w",
+          "target": ".././77/wy120-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy150-vb",
+          "target": ".././77/wy120-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325-wvb",
+          "target": ".././77/wy325-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520",
+          "target": ".././77/wy520"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse99gt-w",
+          "target": ".././77/wy99gt-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-36w",
+          "target": ".././77/wy520-36w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse185-vb",
+          "target": ".././77/wy185-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-25-w",
+          "target": ".././77/wy60-25-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse85-wvb",
+          "target": ".././77/wy85-wvb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse75-vb",
+          "target": ".././77/wy75-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy99gt-wvb",
+          "target": ".././77/wy99gt-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-42-w",
+          "target": ".././77/wy60-42-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-36wpc",
+          "target": ".././77/wy520-36wpc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy325-42wvb",
+          "target": ".././77/wy325-42w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160",
+          "target": ".././77/wy160"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse150-25",
+          "target": ".././77/wy120-25"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160-25-w",
+          "target": ".././77/wy160-25-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse99gt-vb",
+          "target": ".././77/wy99gt-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse370",
+          "target": ".././77/wy370"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-36",
+          "target": ".././77/wy520-36"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy160-wvb",
+          "target": ".././77/wy160-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse85-8bit",
+          "target": ".././77/wy85-8bit"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy60-PC",
+          "target": ".././69/ibmpc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy120-wvb",
+          "target": ".././77/wy120-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy-99fgt",
+          "target": ".././77/wy99f"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-36pc",
+          "target": ".././77/wy520-36pc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse150-w-vb",
+          "target": ".././77/wy120-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160-vb",
+          "target": ".././77/wy160-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse30-mc",
+          "target": ".././77/wy30-mc"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy150",
+          "target": ".././77/wy120"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse120",
+          "target": ".././77/wy120"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325-42w",
+          "target": ".././77/wy325-42w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy150-w-vb",
+          "target": ".././77/wy120-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse99gt-25-w",
+          "target": ".././77/wy99gt-25-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy150-25",
+          "target": ".././77/wy120-25"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse-325",
+          "target": ".././77/wy325-25"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-43",
+          "target": ".././77/wy60-43"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-epc-w",
+          "target": ".././77/wy520-epc-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-25",
+          "target": ".././77/wy60-25"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse325-vb",
+          "target": ".././77/wy325-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-48w",
+          "target": ".././77/wy520-48w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160-42",
+          "target": ".././77/wy160-42"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-43-w",
+          "target": ".././77/wy60-43-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-p-wvb",
+          "target": ".././77/wy520-epc-wvb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-w",
+          "target": ".././77/wy60-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy150-w",
+          "target": ".././77/wy120-w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy370-101k",
+          "target": ".././77/wy370"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wrenw",
+          "target": ".././70/pt100w"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy325-43wvb",
+          "target": ".././77/wy325-43w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse-75ap",
+          "target": ".././77/wy75ap"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse150-vb",
+          "target": ".././77/wy120-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse350-wvb",
+          "target": ".././77/wy350-wvb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse60-42",
+          "target": ".././77/wy60-42"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse520-wvb",
+          "target": ".././77/wy520-wvb"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wren",
+          "target": ".././70/pt100"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160-25",
+          "target": ".././77/wy160-25"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse75",
+          "target": ".././77/wy75"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wyse160-43",
+          "target": ".././77/wy160-43"
+        },
+        {
+          "path": ".venv/share/terminfo/77/wy60-wvb",
+          "target": ".././77/wy60-w-vb"
+        },
+        {
+          "path": ".venv/share/terminfo/66/freedom110",
+          "target": ".././66/f110"
+        },
+        {
+          "path": ".venv/share/terminfo/66/f1720a",
+          "target": ".././66/f1720"
+        },
+        {
+          "path": ".venv/share/terminfo/66/freedom200",
+          "target": ".././66/f200"
+        },
+        {
+          "path": ".venv/share/terminfo/66/fortune",
+          "target": ".././66/fos"
+        },
+        {
+          "path": ".venv/share/terminfo/66/freedom100",
+          "target": ".././66/f100"
+        },
+        {
+          "path": ".venv/share/terminfo/66/freedom",
+          "target": ".././66/f100"
+        },
+        {
+          "path": ".venv/share/terminfo/66/freedom-rv",
+          "target": ".././66/f100-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/66/fenixw",
+          "target": ".././70/pt100w"
+        },
+        {
+          "path": ".venv/share/terminfo/66/fixterm",
+          "target": ".././63/cbblit"
+        },
+        {
+          "path": ".venv/share/terminfo/66/fenix",
+          "target": ".././70/pt100"
+        },
+        {
+          "path": ".venv/share/terminfo/36/605x",
+          "target": ".././64/dg6053"
+        },
+        {
+          "path": ".venv/share/terminfo/36/605x-dg",
+          "target": ".././64/dg6053"
+        },
+        {
+          "path": ".venv/share/terminfo/36/6053",
+          "target": ".././64/dg6053"
+        },
+        {
+          "path": ".venv/share/terminfo/36/6053-dg",
+          "target": ".././64/dg6053"
+        },
+        {
+          "path": ".venv/share/terminfo/36/630MTG-24",
+          "target": ".././61/att630-24"
+        },
+        {
+          "path": ".venv/share/terminfo/36/630-lm",
+          "target": ".././64/diablo1740-lm"
+        },
+        {
+          "path": ".venv/share/terminfo/65/ep4080",
+          "target": ".././65/ep48"
+        },
+        {
+          "path": ".venv/share/terminfo/65/excel64-w",
+          "target": ".././65/excel62-w"
+        },
+        {
+          "path": ".venv/share/terminfo/65/exec80",
+          "target": ".././68/hazel"
+        },
+        {
+          "path": ".venv/share/terminfo/65/excel64-rv",
+          "target": ".././65/excel62-rv"
+        },
+        {
+          "path": ".venv/share/terminfo/65/excel64",
+          "target": ".././65/excel62"
+        },
+        {
+          "path": ".venv/share/terminfo/65/envision230",
+          "target": ".././65/env230"
+        },
+        {
+          "path": ".venv/share/terminfo/65/emots",
+          "target": ".././67/gs6300"
+        },
+        {
+          "path": ".venv/share/terminfo/65/ep4000",
+          "target": ".././65/ep40"
+        },
+        {
+          "path": ".venv/share/terminfo/4e/NCRVT100WPP",
+          "target": ".././6e/ncrvt100wan"
+        },
+        {
+          "path": ".venv/share/terminfo/4e/NCR260VT300WPP",
+          "target": ".././6e/ncr260vt300wpp"
+        },
+        {
+          "path": ".venv/share/terminfo/69/iterm2",
+          "target": ".././69/iTerm2.app"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibmx",
+          "target": ".././69/ibmpcx"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibm8604",
+          "target": ".././69/ibm8503"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibm5154-c",
+          "target": ".././69/ibmega-c"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibmpc3r",
+          "target": ".././63/cons25r"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ipsi",
+          "target": ".././64/diablo1620"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibmpc3r-mono",
+          "target": ".././63/cons25r-m"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibmapa16",
+          "target": ".././72/rtpc"
+        },
+        {
+          "path": ".venv/share/terminfo/69/intextii",
+          "target": ".././69/intext2"
+        },
+        {
+          "path": ".venv/share/terminfo/69/i3101",
+          "target": ".././69/ibm3101"
+        },
+        {
+          "path": ".venv/share/terminfo/69/icl6402",
+          "target": ".././69/icl6404"
+        },
+        {
+          "path": ".venv/share/terminfo/69/iq120",
+          "target": ".././73/soroc120"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibmmpel-c",
+          "target": ".././69/ibm5081-c"
+        },
+        {
+          "path": ".venv/share/terminfo/69/iris40",
+          "target": ".././77/wsiris"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ips",
+          "target": ".././63/citoh-prop"
+        },
+        {
+          "path": ".venv/share/terminfo/69/intertec",
+          "target": ".././69/intertube"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibm8513",
+          "target": ".././69/ibm8512"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibm6154-c",
+          "target": ".././69/ibmapa8c-c"
+        },
+        {
+          "path": ".venv/share/terminfo/69/i3164",
+          "target": ".././69/ibm3164"
+        },
+        {
+          "path": ".venv/share/terminfo/69/iterm",
+          "target": ".././69/iTerm.app"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibm8507",
+          "target": ".././69/ibm8503"
+        },
+        {
+          "path": ".venv/share/terminfo/69/iq140",
+          "target": ".././73/soroc140"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibmapa8",
+          "target": ".././69/ibmapa8c"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibm3163",
+          "target": ".././69/ibm3161"
+        },
+        {
+          "path": ".venv/share/terminfo/69/ibm5051",
+          "target": ".././69/ibm-pc"
+        },
+        {
+          "path": ".venv/share/terminfo/69/iris-ansi-net",
+          "target": ".././69/iris-ansi"
+        },
+        {
+          "path": ".venv/share/terminfo/78/xenix",
+          "target": ".././69/ibmpcx"
+        },
+        {
+          "path": ".venv/share/terminfo/78/x1700-lm",
+          "target": ".././64/diablo1740-lm"
+        },
+        {
+          "path": ".venv/share/terminfo/78/xl83",
+          "target": ".././63/cyb83"
+        },
+        {
+          "path": ".venv/share/terminfo/78/xerox",
+          "target": ".././64/diablo1640"
+        },
+        {
+          "path": ".venv/share/terminfo/78/x1750",
+          "target": ".././78/xerox1720"
+        },
+        {
+          "path": ".venv/share/terminfo/78/x1700",
+          "target": ".././64/diablo1640"
+        },
+        {
+          "path": ".venv/share/terminfo/78/x1720",
+          "target": ".././78/xerox1720"
+        },
+        {
+          "path": ".venv/share/terminfo/78/xterm.js",
+          "target": ".././76/vscode"
+        },
+        {
+          "path": ".venv/share/terminfo/78/xterms",
+          "target": ".././78/xterm-24"
+        },
+        {
+          "path": ".venv/share/terminfo/78/xerox-lm",
+          "target": ".././64/diablo1640-lm"
+        },
+        {
+          "path": ".venv/share/terminfo/78/x68k-ite",
+          "target": ".././78/x68k"
+        },
+        {
+          "path": ".venv/share/terminfo/78/xdku",
+          "target": ".././74/tws2103"
+        },
+        {
+          "path": ".venv/share/terminfo/78/xwsh",
+          "target": ".././69/iris-color"
+        },
+        {
+          "path": ".venv/share/terminfo/78/x820",
+          "target": ".././78/xerox820"
+        },
+        {
+          "path": ".venv/share/terminfo/35/5630-24",
+          "target": ".././61/att630-24"
+        },
+        {
+          "path": ".venv/share/terminfo/35/5410-w",
+          "target": ".././61/att5410-w"
+        },
+        {
+          "path": ".venv/share/terminfo/35/5630DMD-24",
+          "target": ".././61/att630-24"
+        },
+        {
+          "path": ".venv/share/terminfo/35/5051",
+          "target": ".././69/ibm-pc"
+        },
+        {
+          "path": ".venv/share/terminfo/35/5620",
+          "target": ".././61/att5620"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mimei",
+          "target": ".././6d/mime"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mod24",
+          "target": ".././6d/modgraph"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mime-3ax",
+          "target": ".././6d/mime3ax"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mime1",
+          "target": ".././6d/mime"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mime2",
+          "target": ".././6d/mime"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mod",
+          "target": ".././6d/modgraph48"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mskermit22714",
+          "target": ".././6d/msk22714"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/microterm5",
+          "target": ".././61/act5"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/microbee",
+          "target": ".././6d/microb"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/macterminal-w",
+          "target": ".././6d/mac-w"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mime340",
+          "target": ".././6d/mm340"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mskermit227am",
+          "target": ".././6d/msk227am"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mm314",
+          "target": ".././6d/mime314"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mskermit227",
+          "target": ".././6d/msk227"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/minitel",
+          "target": ".././6d/m2-nam"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mdl110",
+          "target": ".././63/cyb110"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/minitel-2",
+          "target": ".././6d/m2-nam"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/macintosh",
+          "target": ".././6d/mac"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mouse-sun",
+          "target": ".././6d/mterm"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/minitel-2-nam",
+          "target": ".././6d/m2-nam"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/minix-1.5",
+          "target": ".././6d/minix-old"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/microterm",
+          "target": ".././61/act4"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mime2a-v",
+          "target": ".././6d/mime2a"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mt-70",
+          "target": ".././6d/mt70"
+        },
+        {
+          "path": ".venv/share/terminfo/6d/mimeii",
+          "target": ".././6d/mime"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/dwp",
+          "target": "../../bin/x86_64-conda-linux-gnu-dwp"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/elfedit",
+          "target": "../../bin/x86_64-conda-linux-gnu-elfedit"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/ld.bfd",
+          "target": "../../bin/x86_64-conda-linux-gnu-ld.bfd"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/size",
+          "target": "../../bin/x86_64-conda-linux-gnu-size"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/as",
+          "target": "../../bin/x86_64-conda-linux-gnu-as"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/readelf",
+          "target": "../../bin/x86_64-conda-linux-gnu-readelf"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/nm",
+          "target": "../../bin/x86_64-conda-linux-gnu-nm"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/ranlib",
+          "target": "../../bin/x86_64-conda-linux-gnu-ranlib"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/ar",
+          "target": "../../bin/x86_64-conda-linux-gnu-ar"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/objdump",
+          "target": "../../bin/x86_64-conda-linux-gnu-objdump"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/c++filt",
+          "target": "../../bin/x86_64-conda-linux-gnu-c++filt"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/ld.gold",
+          "target": "../../bin/x86_64-conda-linux-gnu-ld.gold"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/objcopy",
+          "target": "../../bin/x86_64-conda-linux-gnu-objcopy"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/strings",
+          "target": "../../bin/x86_64-conda-linux-gnu-strings"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/strip",
+          "target": "../../bin/x86_64-conda-linux-gnu-strip"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/addr2line",
+          "target": "../../bin/x86_64-conda-linux-gnu-addr2line"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/ld",
+          "target": "../../bin/x86_64-conda-linux-gnu-ld"
+        },
+        {
+          "path": ".venv/x86_64-conda_cos6-linux-gnu/bin/gprof",
+          "target": "../../bin/x86_64-conda-linux-gnu-gprof"
+        },
+        {
+          "path": ".venv/compiler_compat/ld",
+          "target": "../bin/x86_64-conda-linux-gnu-ld"
+        },
+        {
+          "path": ".venv/lib/libuuid.so.1",
+          "target": "libuuid.so.1.3.0"
+        },
+        {
+          "path": ".venv/lib/libgomp.so.1",
+          "target": "libgomp.so.1.0.0"
+        },
+        {
+          "path": ".venv/lib/libubsan.so",
+          "target": "libubsan.so.1.0.0"
+        },
+        {
+          "path": ".venv/lib/libatomic.so",
+          "target": "libatomic.so.1.2.0"
+        },
+        {
+          "path": ".venv/lib/libquadmath.so.0",
+          "target": "libquadmath.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/libgomp.so",
+          "target": "libgomp.so.1.0.0"
+        },
+        {
+          "path": ".venv/lib/libatomic.so.1",
+          "target": "libatomic.so.1.2.0"
+        },
+        {
+          "path": ".venv/lib/liblsan.so",
+          "target": "liblsan.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/libtinfo.so.6",
+          "target": "libtinfo.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libpanel.so",
+          "target": "libpanel.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libssl.so",
+          "target": "libssl.so.3"
+        },
+        {
+          "path": ".venv/lib/libsqlite3.so.0",
+          "target": "libsqlite3.so.3.54.1"
+        },
+        {
+          "path": ".venv/lib/libsqlite3.so",
+          "target": "libsqlite3.so.3.54.1"
+        },
+        {
+          "path": ".venv/lib/libhistory.so",
+          "target": "libhistory.so.8.3"
+        },
+        {
+          "path": ".venv/lib/libcrypt.so.2",
+          "target": "libcrypt.so.2.0.0"
+        },
+        {
+          "path": ".venv/lib/libmenuw.so",
+          "target": "libmenuw.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libnsl.so.3",
+          "target": "libnsl.so.3.0.0"
+        },
+        {
+          "path": ".venv/lib/libtinfow.so",
+          "target": "libtinfow.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libhistory.so.8",
+          "target": "libhistory.so.8.3"
+        },
+        {
+          "path": ".venv/lib/libffi.so",
+          "target": "libffi.so.8.4.0"
+        },
+        {
+          "path": ".venv/lib/libform.so",
+          "target": "libform.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libtsan.so",
+          "target": "libtsan.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/libbz2.so",
+          "target": "libbz2.so.1.0.8"
+        },
+        {
+          "path": ".venv/lib/libtsan.so.0",
+          "target": "libtsan.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/liblsan.so.0",
+          "target": "liblsan.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/libstdc++.so.6",
+          "target": "libstdc++.so.6.0.36"
+        },
+        {
+          "path": ".venv/lib/libpanelw.so.6",
+          "target": "libpanelw.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libcrypt.so",
+          "target": "libcrypt.so.2.0.0"
+        },
+        {
+          "path": ".venv/lib/libtinfow.so.6",
+          "target": "libtinfow.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libasan.so",
+          "target": "libasan.so.6.0.0"
+        },
+        {
+          "path": ".venv/lib/libform.so.6",
+          "target": "libform.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libcc1.so.0",
+          "target": "libcc1.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/libstdc++.so",
+          "target": "libstdc++.so.6.0.36"
+        },
+        {
+          "path": ".venv/lib/libcrypto.so",
+          "target": "libcrypto.so.3"
+        },
+        {
+          "path": ".venv/lib/libubsan.so.1",
+          "target": "libubsan.so.1.0.0"
+        },
+        {
+          "path": ".venv/lib/libitm.so.1",
+          "target": "libitm.so.1.0.0"
+        },
+        {
+          "path": ".venv/lib/libtinfo.so",
+          "target": "libtinfo.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libncursesw.so.6",
+          "target": "libncursesw.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libcc1.so",
+          "target": "libcc1.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/libpython3.8.so",
+          "target": "libpython3.8.so.1.0"
+        },
+        {
+          "path": ".venv/lib/libffi.so.8",
+          "target": "libffi.so.8.4.0"
+        },
+        {
+          "path": ".venv/lib/libformw.so",
+          "target": "libformw.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libnsl.so",
+          "target": "libnsl.so.3.0.0"
+        },
+        {
+          "path": ".venv/lib/libz.so.1",
+          "target": "libz.so.1.3.2"
+        },
+        {
+          "path": ".venv/lib/libasan.so.6",
+          "target": "libasan.so.6.0.0"
+        },
+        {
+          "path": ".venv/lib/libpanelw.so",
+          "target": "libpanelw.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libncurses.so.6",
+          "target": "libncurses.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libmenu.so",
+          "target": "libmenu.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libpanel.so.6",
+          "target": "libpanel.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libmenuw.so.6",
+          "target": "libmenuw.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libitm.so",
+          "target": "libitm.so.1.0.0"
+        },
+        {
+          "path": ".venv/lib/libmenu.so.6",
+          "target": "libmenu.so.6.6"
+        },
+        {
+          "path": ".venv/lib/libquadmath.so",
+          "target": "libquadmath.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/libreadline.so.8",
+          "target": "libreadline.so.8.3"
+        },
+        {
+          "path": ".venv/lib/libuuid.so",
+          "target": "libuuid.so.1.3.0"
+        },
+        {
+          "path": ".venv/lib/libreadline.so",
+          "target": "libreadline.so.8.3"
+        },
+        {
+          "path": ".venv/lib/libformw.so.6",
+          "target": "libformw.so.6.6"
+        },
+        {
+          "path": ".venv/lib/liblzma.so",
+          "target": "liblzma.so.5.8.3"
+        },
+        {
+          "path": ".venv/lib/libbz2.so.1.0",
+          "target": "libbz2.so.1.0.8"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libubsan.so",
+          "target": "../../../libubsan.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libatomic.so",
+          "target": "../../../libatomic.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libgomp.so",
+          "target": "../../../libgomp.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/liblsan.so",
+          "target": "../../../liblsan.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libtsan.so",
+          "target": "../../../libtsan.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libstdc++.so.6",
+          "target": "../../../libstdc++.so.6"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libasan.so",
+          "target": "../../../libasan.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libgcc_s.so",
+          "target": "../../../libgcc_s.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libstdc++.so",
+          "target": "../../../libstdc++.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libitm.so",
+          "target": "../../../libitm.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/libquadmath.so",
+          "target": "../../../libquadmath.so"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/plugin/libcp1plugin.so",
+          "target": "libcp1plugin.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/plugin/libcc1plugin.so",
+          "target": "libcc1plugin.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/plugin/libcp1plugin.so.0",
+          "target": "libcp1plugin.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/gcc/x86_64-conda-linux-gnu/11.4.0/plugin/libcc1plugin.so.0",
+          "target": "libcc1plugin.so.0.0.0"
+        },
+        {
+          "path": ".venv/lib/pkgconfig/python3.pc",
+          "target": "python-3.8.pc"
+        },
+        {
+          "path": ".venv/lib/pkgconfig/python3-embed.pc",
+          "target": "python-3.8-embed.pc"
+        },
+        {
+          "path": ".venv/lib/pkgconfig/libcrypt.pc",
+          "target": "libxcrypt.pc"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/dwp",
+          "target": "../../bin/x86_64-conda-linux-gnu-dwp"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/elfedit",
+          "target": "../../bin/x86_64-conda-linux-gnu-elfedit"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/ld.bfd",
+          "target": "../../bin/x86_64-conda-linux-gnu-ld.bfd"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/size",
+          "target": "../../bin/x86_64-conda-linux-gnu-size"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/as",
+          "target": "../../bin/x86_64-conda-linux-gnu-as"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/readelf",
+          "target": "../../bin/x86_64-conda-linux-gnu-readelf"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/nm",
+          "target": "../../bin/x86_64-conda-linux-gnu-nm"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/ranlib",
+          "target": "../../bin/x86_64-conda-linux-gnu-ranlib"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/ar",
+          "target": "../../bin/x86_64-conda-linux-gnu-ar"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/objdump",
+          "target": "../../bin/x86_64-conda-linux-gnu-objdump"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/c++filt",
+          "target": "../../bin/x86_64-conda-linux-gnu-c++filt"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/ld.gold",
+          "target": "../../bin/x86_64-conda-linux-gnu-ld.gold"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/objcopy",
+          "target": "../../bin/x86_64-conda-linux-gnu-objcopy"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/strings",
+          "target": "../../bin/x86_64-conda-linux-gnu-strings"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/strip",
+          "target": "../../bin/x86_64-conda-linux-gnu-strip"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/addr2line",
+          "target": "../../bin/x86_64-conda-linux-gnu-addr2line"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/ld",
+          "target": "../../bin/x86_64-conda-linux-gnu-ld"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/bin/gprof",
+          "target": "../../bin/x86_64-conda-linux-gnu-gprof"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/sysroot/usr/bin/ld.so",
+          "target": "../../lib64/ld-linux-x86-64.so.2"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/sysroot/usr/lib64/libanl.so",
+          "target": "../../lib64/libanl.so.1"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/sysroot/usr/lib64/libBrokenLocale.so",
+          "target": "../../lib64/libBrokenLocale.so.1"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/sysroot/usr/lib64/libthread_db.so",
+          "target": "../../lib64/libthread_db.so.1"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/sysroot/usr/lib64/libresolv.so",
+          "target": "../../lib64/libresolv.so.2"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/sysroot/usr/lib64/libmvec.so",
+          "target": "../../lib64/libmvec.so.1"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libubsan.so",
+          "target": "../../lib/libubsan.so"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libatomic.so",
+          "target": "../../lib/libatomic.so"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libquadmath.so.0",
+          "target": "../../lib/libquadmath.so.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libgomp.so",
+          "target": "../../lib/libgomp.so"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libasan.so.6.0.0",
+          "target": "../../lib/libasan.so.6.0.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libgfortran.so.5",
+          "target": "../../lib/libgfortran.so.5"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libatomic.so.1",
+          "target": "../../lib/libatomic.so.1"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/liblsan.so",
+          "target": "../../lib/liblsan.so"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libubsan.so.1.0.0",
+          "target": "../../lib/libubsan.so.1.0.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libtsan.so",
+          "target": "../../lib/libtsan.so"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libtsan.so.0",
+          "target": "../../lib/libtsan.so.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/liblsan.so.0",
+          "target": "../../lib/liblsan.so.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libstdc++.so.6",
+          "target": "libstdc++.so.6.0.29"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/liblsan.so.0.0.0",
+          "target": "../../lib/liblsan.so.0.0.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libgfortran.so",
+          "target": "../../lib/libgfortran.so"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libasan.so",
+          "target": "../../lib/libasan.so"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libitm.so.1.0.0",
+          "target": "../../lib/libitm.so.1.0.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libstdc++.so",
+          "target": "libstdc++.so.6.0.29"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libtsan.so.0.0.0",
+          "target": "../../lib/libtsan.so.0.0.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libubsan.so.1",
+          "target": "../../lib/libubsan.so.1"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libitm.so.1",
+          "target": "../../lib/libitm.so.1"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libatomic.so.1.2.0",
+          "target": "../../lib/libatomic.so.1.2.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libgfortran.so.5.0.0",
+          "target": "../../lib/libgfortran.so.5.0.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libasan.so.6",
+          "target": "../../lib/libasan.so.6"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libquadmath.so.0.0.0",
+          "target": "../../lib/libquadmath.so.0.0.0"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libitm.so",
+          "target": "../../lib/libitm.so"
+        },
+        {
+          "path": ".venv/x86_64-conda-linux-gnu/lib/libquadmath.so",
+          "target": "../../lib/libquadmath.so"
+        },
+        {
+          "path": ".venv/ssl/cert.pem",
+          "target": "cacert.pem"
+        },
+        {
+          "path": ".venv/ssl/misc/tsget",
+          "target": "tsget.pl"
+        }
+      ]
+    },
+    "support": {
+      "roots": [
+        ".cache",
+        ".tools",
+        "vendor",
+        "unitree_rl_gym.egg-info"
+      ],
+      "regular_file_count": 105,
+      "bytes_before_compression": 97502979,
+      "symlinks": []
+    }
+  },
+  "excluded": {
+    "isaacgym/": "NVIDIA proprietary SDK, see ISAACGYM_REQUIRED.json",
+    ".cache/torch_extensions/gymtorch/": "compiled NVIDIA SDK binding",
+    ".github-upload/": "contains local authentication and old publication scratch files",
+    ".git/": "Git internal data, published source has commit history",
+    "nested .git/": "dependency internal Git data"
+  },
+  "source_group": "Published Git tree and source.tar.zst.part-*"
+}
