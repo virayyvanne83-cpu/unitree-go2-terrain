@@ -1,12 +1,15 @@
 """Download, verify and optionally extract this project's GitHub Release snapshot."""
 import argparse
 import hashlib
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import shutil
 import subprocess
 import time
 import urllib.request
+import urllib.error
+import urllib.parse
 
 REPO = 'virayyvanne83-cpu/unitree-go2-terrain'
 TAG = 'snapshot-20261223'
@@ -52,15 +55,40 @@ def main():
         req = urllib.request.Request(
             'https://api.github.com/repos/' + REPO + '/releases/tags/' + args.tag,
             headers={'User-Agent': 'go2-snapshot-restore'})
-        with urllib.request.urlopen(req, timeout=60) as response:
-            release = json.load(response)
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                release = json.load(response)
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (403, 429):
+                raise
+            # Public API quotas can be shared by multiple users behind one IP.
+            # GitHub's public expanded-assets page links the same release files.
+            prefix = '/' + REPO + '/releases/download/' + args.tag + '/'
+            class AssetLinks(HTMLParser):
+                def __init__(self):
+                    super().__init__()
+                    self.assets = {}
+                def handle_starttag(self, tag, attrs):
+                    href = dict(attrs).get('href', '')
+                    if tag == 'a' and href.startswith(prefix):
+                        name = urllib.parse.unquote(href[len(prefix):])
+                        self.assets[name] = {'name': name, 'size': None,
+                                             'browser_download_url': 'https://github.com' + href}
+            listing = 'https://github.com/' + REPO + '/releases/expanded_assets/' + args.tag
+            with urllib.request.urlopen(listing, timeout=60) as response:
+                parser = AssetLinks()
+                parser.feed(response.read().decode('utf-8'))
+            if not parser.assets:
+                raise ValueError('Public release page has no assets') from exc
+            release = {'assets': list(parser.assets.values())}
+            print('Using public asset links after GitHub API rate limit.', flush=True)
         for item in release['assets']:
             name = item['name']
             if Path(name).name != name:
                 raise ValueError('Unsafe asset name')
             if name == 'SHA256SUMS' or any(name.startswith(g + '.tar.zst.part-') for g in groups):
                 path = args.assets / name
-                if not path.is_file() or path.stat().st_size != item['size'] or name == 'SHA256SUMS':
+                if not path.is_file() or (item['size'] is not None and path.stat().st_size != item['size']) or name == 'SHA256SUMS':
                     print('Downloading', name, flush=True)
                     download(item['browser_download_url'], path, item['size'])
     checks = {}
